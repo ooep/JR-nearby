@@ -1,0 +1,454 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00268",
+    "name": {
+      "ja": "東能代",
+      "en": "Higashi-Noshiro",
+      "zh": "东能代"
+    },
+    "line_group": [
+      "五能線",
+      "奥羽本線"
+    ],
+    "pref": "秋田県",
+    "lat": 40.19146,
+    "lon": 140.06562
+  },
+  "generated_at": "2026-12-03T14:20:07Z",
+  "pois": [
+    {
+      "id": "st00268-001",
+      "category": "park",
+      "name": {
+        "ja": "東能代中グラウンド跡地",
+        "en": "東能代中guraundo跡地",
+        "zh": "东能代中グラウンド跡地"
+      },
+      "desc": {
+        "ja": "駅から約498mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 498 m from the station, with paths and benches for a rest.",
+        "zh": "距站约498米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 498,
+      "walk_min": 7,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/738226801",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 40.1922498,
+      "lon": 140.071389
+    },
+    {
+      "id": "st00268-002",
+      "category": "bank_atm",
+      "name": {
+        "ja": "ゆうちょ銀行",
+        "en": "Japan Post Bank",
+        "zh": "邮储银行"
+      },
+      "desc": {
+        "ja": "ゆうちょ銀行のATM。駅から約1496mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 1496 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约1496米的银行网点，可办理存款、取款与ATM业务，方便旅途中管理资金，具体信息以现场为准。"
+      },
+      "distance_m": 1496,
+      "walk_min": 19,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6984192239",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 40.18229,
+      "lon": 140.0527283
+    },
+    {
+      "id": "st00268-003",
+      "category": "post_office",
+      "name": {
+        "ja": "東能代郵便局",
+        "en": "Higashi Noshiro Post Office",
+        "zh": "东能代邮政局"
+      },
+      "desc": {
+        "ja": "駅から約556mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 556 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约556米的邮局，Mo-Fr 09:00-17:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 556,
+      "walk_min": 7,
+      "hours": "Mo-Fr 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/13481338651",
+      "tel": "+81-185-58-2320",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 40.1871374,
+      "lon": 140.0689184
+    },
+    {
+      "id": "st00268-004",
+      "category": "food",
+      "name": {
+        "ja": "ミートファクトリー",
+        "en": "Meat Factory",
+        "zh": "Mi-tofuakutori-"
+      },
+      "desc": {
+        "ja": "駅から約665mにある飲食店。食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 665 m from the station. Handy for a meal between sightseeing.",
+        "zh": "距站约665米的餐馆适合旅途中用餐，菜单与价格以店内展示内容为准，具体信息以现场为准。"
+      },
+      "distance_m": 665,
+      "walk_min": 9,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6984192232",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 40.1867679,
+      "lon": 140.0704783
+    },
+    {
+      "id": "st00268-005",
+      "category": "convenience",
+      "name": {
+        "ja": "ローソン",
+        "en": "Lawson",
+        "zh": "罗森"
+      },
+      "desc": {
+        "ja": "ローソンのコンビニエンスストア。駅から約1009mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 1009 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约1009米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 1009,
+      "walk_min": 13,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1077901097",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 40.1930687,
+      "lon": 140.0773056
+    },
+    {
+      "id": "st00268-006",
+      "category": "medical",
+      "name": {
+        "ja": "ひがし薬局",
+        "en": "higashi薬局",
+        "zh": "Higashi薬局"
+      },
+      "desc": {
+        "ja": "駅から約206mにある薬局。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 206 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约206米的药房，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 206,
+      "walk_min": 3,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/7026172557",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 40.1904437,
+      "lon": 140.0676427
+    },
+    {
+      "id": "st00268-007",
+      "category": "convenience",
+      "name": {
+        "ja": "ファミリーマート",
+        "en": "FamilyMart",
+        "zh": "全家便利店"
+      },
+      "desc": {
+        "ja": "ファミリーマートのコンビニエンスストア。駅から約1174mの場所にあり、24時間営業。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 1174 m from the station. open 24 hours. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约1174米的便利店，全天24小时营业，可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 1174,
+      "walk_min": 15,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/857528087",
+      "tel": "+81 185 70 1110",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 40.1880971,
+      "lon": 140.078715,
+      "official_url_pending": "http://family.co.jp"
+    },
+    {
+      "id": "st00268-008",
+      "category": "cafe",
+      "name": {
+        "ja": "囲炉裏カフェ CoCo",
+        "en": "囲炉裏kafue CoCo",
+        "zh": "囲炉裏カフェ CoCo"
+      },
+      "desc": {
+        "ja": "駅から約485mにあるカフェ。コーヒーや軽食を楽しめ、散策の合間の休憩に向いている。",
+        "en": "Cafe about 485 m from the station for coffee and light meals between sightseeing.",
+        "zh": "距站约485米的咖啡馆，供应咖啡与简餐，适合歇脚小憩，也可以在此稍作休整，具体信息以现场为准。"
+      },
+      "distance_m": 485,
+      "walk_min": 7,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6984189902",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 40.187765,
+      "lon": 140.0686559
+    },
+    {
+      "id": "st00268-009",
+      "category": "shopping",
+      "name": {
+        "ja": "いとく 能代ショッピングセンター",
+        "en": "itoku 能代shiyopingusenta-",
+        "zh": "Itoku 能代shiyopingusenta-"
+      },
+      "desc": {
+        "ja": "駅から約1405mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1405 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1405米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1405,
+      "walk_min": 18,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6984201591",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 40.1828189,
+      "lon": 140.0535595
+    },
+    {
+      "id": "st00268-010",
+      "category": "food",
+      "name": {
+        "ja": "マクドナルド 7号線能代店",
+        "en": "McDonald's",
+        "zh": "マクドナルド 7号线能代店"
+      },
+      "desc": {
+        "ja": "駅から約1435mにある飲食店。食事ができ、旅の合間の休憩にも使いやすい。営業はMo-Su 07:00-23:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1435 m from the station. Handy for a meal between sightseeing.",
+        "zh": "距站约1435米的餐馆适合旅途中用餐，Mo-Su 07:00-23:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1435,
+      "walk_min": 18,
+      "hours": "Mo-Su 07:00-23:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/6984200641",
+      "tel": "+81 185 53 5770",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 40.1845252,
+      "lon": 140.0513675,
+      "official_url_pending": "http://mcdonalds.co.jp"
+    },
+    {
+      "id": "st00268-011",
+      "category": "shopping",
+      "name": {
+        "ja": "イオンタウン能代",
+        "en": "AEON TOWN Noshiro",
+        "zh": "イオンタウン能代"
+      },
+      "desc": {
+        "ja": "駅から約1485mにある商業施設。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Shopping mall about 1485 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1485米的商业设施，可购物用餐，也适合挑选纪念品，商品与价格以店内为准。"
+      },
+      "distance_m": 1485,
+      "walk_min": 19,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1006659323",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 40.1881815,
+      "lon": 140.0825628,
+      "official_url_pending": "https://www.aeontown.co.jp/noshiro/"
+    },
+    {
+      "id": "st00268-012",
+      "category": "medical",
+      "name": {
+        "ja": "ツルハドラッグ 能代店",
+        "en": "tsuruhadoragu 能代店",
+        "zh": "ツルハドラッグ 能代店"
+      },
+      "desc": {
+        "ja": "駅から約1523mにある薬局。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 1523 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1523米的药房，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1523,
+      "walk_min": 20,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6984201606",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 40.1822348,
+      "lon": 140.0523683
+    },
+    {
+      "id": "st00268-013",
+      "category": "shopping",
+      "name": {
+        "ja": "いとく",
+        "en": "itoku",
+        "zh": "Itoku"
+      },
+      "desc": {
+        "ja": "駅から約1409mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1409 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1409米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1409,
+      "walk_min": 18,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/391113010",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 40.1828645,
+      "lon": 140.0534351
+    },
+    {
+      "id": "st00268-014",
+      "category": "food",
+      "name": {
+        "ja": "るんるん",
+        "en": "RunRun",
+        "zh": "Runrun"
+      },
+      "desc": {
+        "ja": "駅から約815mにある飲食店。食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 815 m from the station. Handy for a meal between sightseeing.",
+        "zh": "距站约815米的餐馆适合旅途中用餐，菜单与价格以店内展示内容为准，具体信息以现场为准。"
+      },
+      "distance_m": 815,
+      "walk_min": 11,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6984200568",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 40.1881935,
+      "lon": 140.0742124
+    }
+  ],
+  "coverage": {
+    "poi_count": 14,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到警察设施候选",
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 60,
+    "floor_check": {
+      "medical": {
+        "candidates": 6,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 2,
+        "selected": 1
+      },
+      "convenience": {
+        "candidates": 3,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 1,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
