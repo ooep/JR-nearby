@@ -1,0 +1,173 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00289",
+    "name": {
+      "ja": "上浜",
+      "en": "Kamihama",
+      "zh": "上滨"
+    },
+    "line_group": [
+      "奥羽本線",
+      "羽越本線"
+    ],
+    "pref": "秋田県",
+    "lat": 39.1648,
+    "lon": 139.90284
+  },
+  "generated_at": "2026-12-03T16:17:25Z",
+  "pois": [
+    {
+      "id": "st00289-001",
+      "category": "post_office",
+      "name": {
+        "ja": "洗釜簡易郵便局",
+        "en": "Araigama Summary Post Office",
+        "zh": "洗釜簡易邮政局"
+      },
+      "desc": {
+        "ja": "駅から約44mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 44 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约44米的邮局，Mo-Fr 09:00-17:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 44,
+      "walk_min": 1,
+      "hours": "Mo-Fr 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/13455572997",
+      "tel": "+81-184-46-2250",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 39.164931,
+      "lon": 139.9023625
+    },
+    {
+      "id": "st00289-002",
+      "category": "shrine_temple",
+      "name": {
+        "ja": "才ノ神神社",
+        "en": "才no神神社",
+        "zh": "才ノ神神社"
+      },
+      "desc": {
+        "ja": "駅から約1152mにある神社。街なかにありながら落ち着いた雰囲気で、参拝や散策に立ち寄れる。",
+        "en": "Shinto shrine about 1152 m from the station, a quiet stop for prayer or a stroll amid the town.",
+        "zh": "距站约1152米的神社，闹市中保有清静，可参拜或顺路游览，感受当地的信仰与文化。"
+      },
+      "distance_m": 1152,
+      "walk_min": 15,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/8510073027",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 39.1554979,
+      "lon": 139.8969698
+    },
+    {
+      "id": "st00289-003",
+      "category": "sight",
+      "name": {
+        "ja": "上浜つり堀センター",
+        "en": "上浜tsuri堀senta-",
+        "zh": "上浜tsuri堀senta-"
+      },
+      "desc": {
+        "ja": "駅から約448mにある観光スポット。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Attraction about 448 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约448米的观光景点，是该区域的代表性看点，适合安排进散步路线慢慢参观，具体信息以现场为准。"
+      },
+      "distance_m": 448,
+      "walk_min": 6,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/5168635032",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 39.1622317,
+      "lon": 139.906849
+    },
+    {
+      "id": "st00289-004",
+      "category": "convenience",
+      "name": {
+        "ja": "ローソン",
+        "en": "Lawson",
+        "zh": "罗森"
+      },
+      "desc": {
+        "ja": "ローソンのコンビニエンスストア。駅から約777mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 777 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约777米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 777,
+      "walk_min": 10,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/916300209",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 39.1581734,
+      "lon": 139.8999907
+    }
+  ],
+  "coverage": {
+    "poi_count": 4,
+    "radius_m": 2000,
+    "confidence": "medium",
+    "gaps": [
+      "2公里圈内未检索到医疗机构候选",
+      "2公里圈内未检索到银行/ATM候选",
+      "2公里圈内未检索到警察设施候选",
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 25,
+    "floor_check": {
+      "medical": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "bank_atm": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "convenience": {
+        "candidates": 1,
+        "selected": 1
+      },
+      "post_office": {
+        "candidates": 1,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
