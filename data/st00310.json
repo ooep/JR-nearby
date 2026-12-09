@@ -1,0 +1,624 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00310",
+    "name": {
+      "ja": "青山",
+      "en": "Aoyama",
+      "zh": "青山"
+    },
+    "line_group": [
+      "河和線",
+      "津島線"
+    ],
+    "pref": "愛知県",
+    "lat": 34.87876,
+    "lon": 136.91732
+  },
+  "generated_at": "2026-12-09T06:51:36Z",
+  "pois": [
+    {
+      "id": "st00310-001",
+      "category": "police",
+      "name": {
+        "ja": "末広交番",
+        "en": "末广 Police Box",
+        "zh": "末广交番"
+      },
+      "desc": {
+        "ja": "駅から約1948mにある交番。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 1948 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约1948米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往。"
+      },
+      "distance_m": 1948,
+      "walk_min": 25,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/668589065",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.8935908,
+      "lon": 136.928692
+    },
+    {
+      "id": "st00310-002",
+      "category": "park",
+      "name": {
+        "ja": "きりがおか小公園",
+        "en": "kirigaoka小公園",
+        "zh": "Kirigaoka小公園"
+      },
+      "desc": {
+        "ja": "駅から約1162mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1162 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1162米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1162,
+      "walk_min": 15,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/625806228",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.8892109,
+      "lon": 136.9174141
+    },
+    {
+      "id": "st00310-003",
+      "category": "post_office",
+      "name": {
+        "ja": "半田有楽町郵便局",
+        "en": "Handa Yurakucho Post Office",
+        "zh": "半田有楽町邮政局"
+      },
+      "desc": {
+        "ja": "駅から約133mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 133 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约133米的邮局，Mo-Fr 09:00-17:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 133,
+      "walk_min": 2,
+      "hours": "Mo-Fr 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/1423949224",
+      "tel": "+81-569-22-4207",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.8782439,
+      "lon": 136.9186352
+    },
+    {
+      "id": "st00310-004",
+      "category": "shopping",
+      "name": {
+        "ja": "C-FESTA",
+        "en": "C-FESTA",
+        "zh": "C-FESTA"
+      },
+      "desc": {
+        "ja": "駅から約141mにある商業施設。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Shopping mall about 141 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约141米的商业设施，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 141,
+      "walk_min": 2,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/631581478",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.880031,
+      "lon": 136.9173801
+    },
+    {
+      "id": "st00310-005",
+      "category": "convenience",
+      "name": {
+        "ja": "セブン-イレブン",
+        "en": "7-Eleven",
+        "zh": "7-11便利店"
+      },
+      "desc": {
+        "ja": "セブン-イレブンのコンビニエンスストア。駅から約185mの場所にあり、24時間営業。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 185 m from the station. open 24 hours. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约185米的便利店，全天24小时营业，可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 185,
+      "walk_min": 3,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4819072291",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.8778603,
+      "lon": 136.9156123
+    },
+    {
+      "id": "st00310-006",
+      "category": "medical",
+      "name": {
+        "ja": "スギ薬局",
+        "en": "Sugi Pharmacy",
+        "zh": "スギ薬局"
+      },
+      "desc": {
+        "ja": "駅から約745mにある薬局。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 745 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约745米的药房，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 745,
+      "walk_min": 10,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1051372330",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.8722454,
+      "lon": 136.9192334
+    },
+    {
+      "id": "st00310-007",
+      "category": "bank_atm",
+      "name": {
+        "ja": "東海労働金庫半田支店",
+        "en": "东海労働半田支店 Credit Union",
+        "zh": "东海労働金庫半田支店"
+      },
+      "desc": {
+        "ja": "東海労働金庫半田支店の支店。駅から約372mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 372 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约372米的银行网点，可办理存款、取款与ATM业务，方便旅途中管理资金，具体信息以现场为准。"
+      },
+      "distance_m": 372,
+      "walk_min": 5,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/678178069",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.8762388,
+      "lon": 136.9146382
+    },
+    {
+      "id": "st00310-008",
+      "category": "public_service",
+      "name": {
+        "ja": "成岩児童センター",
+        "en": "成岩児童senta-",
+        "zh": "成岩児童センター"
+      },
+      "desc": {
+        "ja": "駅から約1169mにあるコミュニティ施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Community centre about 1169 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约1169米的社区设施，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 1169,
+      "walk_min": 15,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/674233572",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.8892463,
+      "lon": 136.9182233,
+      "official_url_pending": "https://www.city.handa.lg.jp/kosodateshien/kosodate/kosodate/shienshisetsu/jidocenter/narawa.html"
+    },
+    {
+      "id": "st00310-009",
+      "category": "food",
+      "name": {
+        "ja": "Kspit",
+        "en": "Kspit",
+        "zh": "Kspit"
+      },
+      "desc": {
+        "ja": "駅から約1661mにある飲食店。burger料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1661 m from the station. Serves burger cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1661米的餐馆主营burger，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1661,
+      "walk_min": 21,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/678415858",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.8935462,
+      "lon": 136.9147048,
+      "official_url_pending": "https://www.kspit.com/"
+    },
+    {
+      "id": "st00310-010",
+      "category": "food",
+      "name": {
+        "ja": "松屋",
+        "en": "Matsuya",
+        "zh": "松屋"
+      },
+      "desc": {
+        "ja": "駅から約759mにある飲食店。japanese料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業は24時間営業。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 759 m from the station. Serves japanese cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约759米的餐馆主营japanese，适合旅途中用餐，全天24小时营业，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 759,
+      "walk_min": 10,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/3042288363",
+      "tel": "+81-569-25-2735",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.8826958,
+      "lon": 136.9105227
+    },
+    {
+      "id": "st00310-011",
+      "category": "park",
+      "name": {
+        "ja": "石川ちびっこ広場",
+        "en": "石川chibiko広場",
+        "zh": "石川chibiko広場"
+      },
+      "desc": {
+        "ja": "駅から約1330mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1330 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1330米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1330,
+      "walk_min": 17,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1034305178",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.8668056,
+      "lon": 136.9178258
+    },
+    {
+      "id": "st00310-012",
+      "category": "post_office",
+      "name": {
+        "ja": "半田花園郵便局",
+        "en": "Handa Nahazono Post Office",
+        "zh": "半田花园邮政局"
+      },
+      "desc": {
+        "ja": "駅から約782mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 782 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约782米的邮局，Mo-Fr 09:00-17:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 782,
+      "walk_min": 10,
+      "hours": "Mo-Fr 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/1423949229",
+      "tel": "+81-569-22-6088",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.8753237,
+      "lon": 136.9098352
+    },
+    {
+      "id": "st00310-013",
+      "category": "shopping",
+      "name": {
+        "ja": "イオン半田店",
+        "en": "ion半田店",
+        "zh": "イオン半田店"
+      },
+      "desc": {
+        "ja": "駅から約1064mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1064 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1064米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1064,
+      "walk_min": 14,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/629776370",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.8691961,
+      "lon": 136.9176545
+    },
+    {
+      "id": "st00310-014",
+      "category": "public_service",
+      "name": {
+        "ja": "子育て支援センター「はんだっこ」",
+        "en": "子育te支援senta-「handako」",
+        "zh": "子育te支援senta-「handako」"
+      },
+      "desc": {
+        "ja": "駅から約1890mにあるコミュニティ施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Community centre about 1890 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约1890米的社区设施，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 1890,
+      "walk_min": 24,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6318437376",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.8938238,
+      "lon": 136.9269298,
+      "official_url_pending": "https://www.city.handa.lg.jp/kosodateshien/kosodate/kosodate/shienshisetsu/handakko.html"
+    },
+    {
+      "id": "st00310-015",
+      "category": "food",
+      "name": {
+        "ja": "トンチャンバール知多半田駅前店",
+        "en": "tonchiyanba-ru知多半田駅前店",
+        "zh": "トンチャンバール知多半田站前店"
+      },
+      "desc": {
+        "ja": "駅から約1808mにある飲食店。barbecue料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1808 m from the station. Serves barbecue cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1808米的餐馆主营barbecue，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1808,
+      "walk_min": 23,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6303369061",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.8931387,
+      "lon": 136.9265707,
+      "official_url_pending": "https://tonehan-handa.gorp.jp/"
+    },
+    {
+      "id": "st00310-016",
+      "category": "sight",
+      "name": {
+        "ja": "宮池水利発祥の地碑",
+        "en": "宮池水利発祥no地碑",
+        "zh": "宮池水利発祥no地碑"
+      },
+      "desc": {
+        "ja": "駅から約1180mにある記念碑。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Memorial about 1180 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1180米的纪念碑，是该区域的代表性看点，适合安排进散步路线慢慢参观，具体信息以现场为准。"
+      },
+      "distance_m": 1180,
+      "walk_min": 15,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/3494182693",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.8880068,
+      "lon": 136.91097
+    },
+    {
+      "id": "st00310-017",
+      "category": "sight",
+      "name": {
+        "ja": "半田空の科学館",
+        "en": "半田空no科学館",
+        "zh": "半田空no科学館"
+      },
+      "desc": {
+        "ja": "駅から約1487mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 1487 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1487米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1487,
+      "walk_min": 19,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/625806226",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.8916746,
+      "lon": 136.9130867
+    },
+    {
+      "id": "st00310-018",
+      "category": "cafe",
+      "name": {
+        "ja": "ICHICAFE-HANDA-",
+        "en": "ICHICAFE-HANDA-",
+        "zh": "ICHICAFE-HANDA-"
+      },
+      "desc": {
+        "ja": "駅から約1490mにあるカフェ。コーヒーや軽食を楽しめ、散策の合間の休憩に向いている。",
+        "en": "Cafe about 1490 m from the station for coffee and light meals between sightseeing.",
+        "zh": "距站约1490米的咖啡馆，供应咖啡与简餐，适合歇脚小憩，也可以在此稍作休整，具体信息以现场为准。"
+      },
+      "distance_m": 1490,
+      "walk_min": 19,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6348926229",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.8894861,
+      "lon": 136.9271122,
+      "official_url_pending": "https://hattori-ichicafe.com/handa.html"
+    },
+    {
+      "id": "st00310-019",
+      "category": "shopping",
+      "name": {
+        "ja": "葵ベーカリー",
+        "en": "葵be-kari-",
+        "zh": "葵ベーカリー"
+      },
+      "desc": {
+        "ja": "駅から約1514mにあるベーカリー。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Bakery about 1514 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1514米的面包店，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1514,
+      "walk_min": 19,
+      "hours": "08:00-20:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4819072289",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.891092,
+      "lon": 136.9243489,
+      "official_url_pending": "https://www.aoi-bakery.com/"
+    },
+    {
+      "id": "st00310-020",
+      "category": "medical",
+      "name": {
+        "ja": "ゲンキー",
+        "en": "genki-",
+        "zh": "Genki-"
+      },
+      "desc": {
+        "ja": "駅から約782mにある薬局。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 782 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约782米的药房，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 782,
+      "walk_min": 10,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/846836483",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.8809293,
+      "lon": 136.925477
+    }
+  ],
+  "coverage": {
+    "poi_count": 20,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 300,
+    "floor_check": {
+      "medical": {
+        "candidates": 24,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 11,
+        "selected": 1
+      },
+      "convenience": {
+        "candidates": 21,
+        "selected": 1
+      },
+      "post_office": {
+        "candidates": 4,
+        "selected": 2
+      },
+      "police": {
+        "candidates": 2,
+        "selected": 1
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
