@@ -1,0 +1,536 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00326",
+    "name": {
+      "ja": "見附",
+      "en": "Mitsuke",
+      "zh": "見附"
+    },
+    "line_group": [
+      "上越線",
+      "信越本線",
+      "越後線"
+    ],
+    "pref": "新潟県",
+    "lat": 37.54023,
+    "lon": 138.90484
+  },
+  "generated_at": "2026-12-11T03:31:32Z",
+  "pois": [
+    {
+      "id": "st00326-001",
+      "category": "post_office",
+      "name": {
+        "ja": "見附駅前郵便局",
+        "en": "Mitsuke Ekimae Post Office",
+        "zh": "見附站前邮政局"
+      },
+      "desc": {
+        "ja": "駅から約81mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 81 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约81米的邮局，Mo-Fr 09:00-17:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 81,
+      "walk_min": 2,
+      "hours": "Mo-Fr 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/12998425772",
+      "tel": "+81-258-62-4223",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 37.5400205,
+      "lon": 138.9057194
+    },
+    {
+      "id": "st00326-002",
+      "category": "convenience",
+      "name": {
+        "ja": "セブン-イレブン",
+        "en": "7-Eleven",
+        "zh": "7-11便利店"
+      },
+      "desc": {
+        "ja": "セブン-イレブンのコンビニエンスストア。駅から約354mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 354 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约354米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 354,
+      "walk_min": 5,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/415865811",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 37.5389981,
+      "lon": 138.9085432
+    },
+    {
+      "id": "st00326-003",
+      "category": "medical",
+      "name": {
+        "ja": "マツモトキヨシ",
+        "en": "Matsumoto Kiyoshi",
+        "zh": "Matsumotokiyoshi"
+      },
+      "desc": {
+        "ja": "駅から約1266mにある薬局。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 1266 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1266米的药房，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1266,
+      "walk_min": 16,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/9567916796",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 37.5292163,
+      "lon": 138.908477
+    },
+    {
+      "id": "st00326-004",
+      "category": "food",
+      "name": {
+        "ja": "松屋",
+        "en": "Matsuya",
+        "zh": "松屋"
+      },
+      "desc": {
+        "ja": "駅から約1242mにある飲食店。japanese料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1242 m from the station. Serves japanese cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1242米的餐馆主营japanese，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1242,
+      "walk_min": 16,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/292806653",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 37.5425768,
+      "lon": 138.89107
+    },
+    {
+      "id": "st00326-005",
+      "category": "convenience",
+      "name": {
+        "ja": "ファミリーマート",
+        "en": "FamilyMart",
+        "zh": "全家便利店"
+      },
+      "desc": {
+        "ja": "ファミリーマートのコンビニエンスストア。駅から約1055mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 1055 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约1055米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 1055,
+      "walk_min": 14,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/9565078682",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 37.530824,
+      "lon": 138.9064307
+    },
+    {
+      "id": "st00326-006",
+      "category": "sight",
+      "name": {
+        "ja": "みつけ伝承館",
+        "en": "mitsuke伝承館",
+        "zh": "Mitsuke伝承館"
+      },
+      "desc": {
+        "ja": "駅から約1118mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 1118 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1118米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1118,
+      "walk_min": 14,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1038988090",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 37.5353424,
+      "lon": 138.9159166
+    },
+    {
+      "id": "st00326-007",
+      "category": "food",
+      "name": {
+        "ja": "ガスト",
+        "en": "Gusto",
+        "zh": "Gusto家庭餐厅"
+      },
+      "desc": {
+        "ja": "駅から約1161mにある飲食店。western;japanese料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1161 m from the station. Serves western and japanese cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1161米的餐馆主营western and japanese，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1161,
+      "walk_min": 15,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/890525748",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 37.5303377,
+      "lon": 138.9090418
+    },
+    {
+      "id": "st00326-008",
+      "category": "shopping",
+      "name": {
+        "ja": "ひらせい生鮮広場",
+        "en": "hirasei生鮮広場",
+        "zh": "Hirasei生鮮広場"
+      },
+      "desc": {
+        "ja": "駅から約1433mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1433 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1433米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1433,
+      "walk_min": 18,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/292874980",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 37.5501043,
+      "lon": 138.8943885
+    },
+    {
+      "id": "st00326-009",
+      "category": "medical",
+      "name": {
+        "ja": "ウエルシア薬局",
+        "en": "Welcia Yakkyoku",
+        "zh": "ウエルシア薬局"
+      },
+      "desc": {
+        "ja": "駅から約1215mにある薬局。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 1215 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1215米的药房，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1215,
+      "walk_min": 16,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1038609025",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 37.5418269,
+      "lon": 138.8912078
+    },
+    {
+      "id": "st00326-010",
+      "category": "food",
+      "name": {
+        "ja": "すき家",
+        "en": "Sukiya",
+        "zh": "食其家"
+      },
+      "desc": {
+        "ja": "駅から約1339mにある飲食店。beef_bowl料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1339 m from the station. Serves beef_bowl cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1339米的餐馆主营beef_bowl，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1339,
+      "walk_min": 17,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/9565078684",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 37.5468093,
+      "lon": 138.8921265
+    },
+    {
+      "id": "st00326-011",
+      "category": "police",
+      "name": {
+        "ja": "見附警察署",
+        "en": "見附 Police Station",
+        "zh": "見附警察署"
+      },
+      "desc": {
+        "ja": "駅から約1252mにある警察署。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 1252 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约1252米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往。"
+      },
+      "distance_m": 1252,
+      "walk_min": 16,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/362493962",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 37.5317108,
+      "lon": 138.9141192
+    },
+    {
+      "id": "st00326-012",
+      "category": "sight",
+      "name": {
+        "ja": "ギャラリーみつけ",
+        "en": "giyarari-mitsuke",
+        "zh": "Giyarari-mitsuke"
+      },
+      "desc": {
+        "ja": "駅から約1284mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。入場は有料。",
+        "en": "Museum about 1284 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1284米的博物馆·美术馆，入场收费，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1284,
+      "walk_min": 17,
+      "hours": "Tu-Su,PH 10:00-20:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/362493958",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 37.5311866,
+      "lon": 138.9138886
+    },
+    {
+      "id": "st00326-013",
+      "category": "park",
+      "name": {
+        "ja": "みつけイングリッシュガーデン",
+        "en": "mitsukeingurishiyuga-den",
+        "zh": "Mitsukeingurishiyuga-den"
+      },
+      "desc": {
+        "ja": "駅から約1343mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1343 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1343米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1343,
+      "walk_min": 17,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/465147692",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 37.5365978,
+      "lon": 138.8903135
+    },
+    {
+      "id": "st00326-014",
+      "category": "shopping",
+      "name": {
+        "ja": "PLANT-5 見附店",
+        "en": "PLANT-5 見附店",
+        "zh": "PLANT-5 見附店"
+      },
+      "desc": {
+        "ja": "駅から約1380mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1380 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1380米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1380,
+      "walk_min": 18,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/292806651",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 37.5399045,
+      "lon": 138.8891949
+    },
+    {
+      "id": "st00326-015",
+      "category": "cafe",
+      "name": {
+        "ja": "Meg Cafe 511",
+        "en": "Meg Cafe 511",
+        "zh": "Meg Cafe 511"
+      },
+      "desc": {
+        "ja": "駅から約1483mにあるカフェ。コーヒーや軽食を楽しめ、散策の合間の休憩に向いている。",
+        "en": "Cafe about 1483 m from the station for coffee and light meals between sightseeing.",
+        "zh": "距站约1483米的咖啡馆，供应咖啡与简餐，适合歇脚小憩，也可以在此稍作休整，具体信息以现场为准。"
+      },
+      "distance_m": 1483,
+      "walk_min": 19,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1038609024",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 37.5356507,
+      "lon": 138.8890488
+    },
+    {
+      "id": "st00326-016",
+      "category": "shopping",
+      "name": {
+        "ja": "marui",
+        "en": "marui",
+        "zh": "marui"
+      },
+      "desc": {
+        "ja": "駅から約1628mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1628 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1628米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1628,
+      "walk_min": 21,
+      "hours": "Mo-Su,PH 09:00-23:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/415857554",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 37.5281963,
+      "lon": 138.915354
+    },
+    {
+      "id": "st00326-017",
+      "category": "post_office",
+      "name": {
+        "ja": "見附郵便局",
+        "en": "Mitsuke Post Office",
+        "zh": "見附邮政局"
+      },
+      "desc": {
+        "ja": "駅から約1640mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 1640 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约1640米的邮局，Mo-Fr 09:00-17:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 1640,
+      "walk_min": 21,
+      "hours": "Mo-Fr 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/7230171461",
+      "tel": "+81-800-0800-111",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 37.5315174,
+      "lon": 138.9198424
+    }
+  ],
+  "coverage": {
+    "poi_count": 17,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到银行/ATM候选",
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 44,
+    "floor_check": {
+      "medical": {
+        "candidates": 4,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "convenience": {
+        "candidates": 9,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 4,
+        "selected": 2
+      },
+      "police": {
+        "candidates": 1,
+        "selected": 1
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
