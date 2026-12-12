@@ -1,0 +1,542 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00397",
+    "name": {
+      "ja": "祇園",
+      "en": "Gion",
+      "zh": "祇园"
+    },
+    "line_group": [
+      "久留里線"
+    ],
+    "pref": "千葉県",
+    "lat": 35.39152,
+    "lon": 139.94805
+  },
+  "generated_at": "2026-12-12T11:20:33Z",
+  "pois": [
+    {
+      "id": "st00397-001",
+      "category": "food",
+      "name": {
+        "ja": "吉野家",
+        "en": "Yoshinoya",
+        "zh": "吉野家"
+      },
+      "desc": {
+        "ja": "駅から約1059mにある飲食店。beef_bowl料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1059 m from the station. Serves beef_bowl cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1059米的餐馆主营beef_bowl，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1059,
+      "walk_min": 14,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/11898285489",
+      "tel": "+81 438-97-7829",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.3853268,
+      "lon": 139.9391795,
+      "official_url_pending": "https://stores.yoshinoya.com/yoshinoya/spot/detail?code=ysn_048467"
+    },
+    {
+      "id": "st00397-002",
+      "category": "public_service",
+      "name": {
+        "ja": "木更津市役所",
+        "en": "Kisarazu Townhall",
+        "zh": "木更津市役所"
+      },
+      "desc": {
+        "ja": "駅から約1256mにある役所・行政施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Civic office about 1256 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约1256米的行政机构，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 1256,
+      "walk_min": 16,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/4281858558",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.385563,
+      "lon": 139.9362787
+    },
+    {
+      "id": "st00397-003",
+      "category": "park",
+      "name": {
+        "ja": "みたま公園",
+        "en": "mitama公園",
+        "zh": "Mitama公園"
+      },
+      "desc": {
+        "ja": "駅から約777mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 777 m from the station, with paths and benches for a rest.",
+        "zh": "距站约777米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 777,
+      "walk_min": 10,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/551662183",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.3847392,
+      "lon": 139.9459728
+    },
+    {
+      "id": "st00397-004",
+      "category": "convenience",
+      "name": {
+        "ja": "セブン-イレブン 木更津清見台東一丁目店",
+        "en": "Seven-Eleven Kisarazu Kiyomidai Higashi 2-chome",
+        "zh": "セブン-イレブン 木更津清見台东一丁目店"
+      },
+      "desc": {
+        "ja": "セブン-イレブン 木更津清見台東一丁目店のコンビニエンスストア。駅から約627mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 627 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约627米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 627,
+      "walk_min": 8,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/445840494",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.3858883,
+      "lon": 139.9483239,
+      "official_url_pending": "https://www.sej.co.jp/"
+    },
+    {
+      "id": "st00397-005",
+      "category": "post_office",
+      "name": {
+        "ja": "木更津長須賀郵便局",
+        "en": "Kisarazu Nagasuka Post Office",
+        "zh": "木更津长須賀邮政局"
+      },
+      "desc": {
+        "ja": "駅から約863mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 863 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约863米的邮局，Mo-Fr 09:00-17:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 863,
+      "walk_min": 11,
+      "hours": "Mo-Fr 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/13657609497",
+      "tel": "+81-438-23-7143",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.3866325,
+      "lon": 139.9406618,
+      "official_url_pending": "https://map.japanpost.jp/p/search/dtl/300105351000/"
+    },
+    {
+      "id": "st00397-006",
+      "category": "bank_atm",
+      "name": {
+        "ja": "千葉信用金庫",
+        "en": "千葉 Credit Union",
+        "zh": "千葉信用金庫"
+      },
+      "desc": {
+        "ja": "千葉信用金庫のATM。駅から約1246mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 1246 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约1246米的银行网点，可办理存款、取款与ATM业务，方便旅途中管理资金，具体信息以现场为准。"
+      },
+      "distance_m": 1246,
+      "walk_min": 16,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/12438098685",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.3852927,
+      "lon": 139.936624
+    },
+    {
+      "id": "st00397-007",
+      "category": "food",
+      "name": {
+        "ja": "山麓",
+        "en": "Sanroku",
+        "zh": "山麓"
+      },
+      "desc": {
+        "ja": "駅から約1561mにある飲食店。curry料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1561 m from the station. Serves curry cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1561米的餐馆主营curry，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1561,
+      "walk_min": 20,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/12438170270",
+      "tel": "+81-438-22-3383",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.3826028,
+      "lon": 139.9347482,
+      "official_url_pending": "http://www.c36.jp/index.html"
+    },
+    {
+      "id": "st00397-008",
+      "category": "medical",
+      "name": {
+        "ja": "ドラッグストア　コスモス",
+        "en": "doragusutoa　kosumosu",
+        "zh": "Doragusutoa Kosumosu"
+      },
+      "desc": {
+        "ja": "駅から約779mにある薬局。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 779 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约779米的药房，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 779,
+      "walk_min": 10,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/12468499208",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.3900363,
+      "lon": 139.9396468
+    },
+    {
+      "id": "st00397-009",
+      "category": "shopping",
+      "name": {
+        "ja": "HELLO TOAST",
+        "en": "HELLO TOAST",
+        "zh": "HELLO TOAST"
+      },
+      "desc": {
+        "ja": "駅から約1071mにあるベーカリー。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Bakery about 1071 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1071米的面包店，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1071,
+      "walk_min": 14,
+      "hours": "09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/1280522153",
+      "tel": "+81 438-38-5705",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.3849192,
+      "lon": 139.9394514,
+      "official_url_pending": "https://hello-toast.jp/"
+    },
+    {
+      "id": "st00397-010",
+      "category": "police",
+      "name": {
+        "ja": "木更津警察署長須賀交番",
+        "en": "Kisarazu Police Nagasuga koban",
+        "zh": "木更津警察署长須賀交番"
+      },
+      "desc": {
+        "ja": "駅から約1080mにある交番。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 1080 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约1080米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往。"
+      },
+      "distance_m": 1080,
+      "walk_min": 14,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1102758034",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.385356,
+      "lon": 139.9388416
+    },
+    {
+      "id": "st00397-011",
+      "category": "food",
+      "name": {
+        "ja": "サイゼリヤ",
+        "en": "Saizeriya",
+        "zh": "萨莉亚"
+      },
+      "desc": {
+        "ja": "駅から約1187mにある飲食店。italian料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業は11:00-02:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1187 m from the station. Serves italian cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1187米的餐馆主营italian，适合旅途中用餐，11:00-02:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1187,
+      "walk_min": 15,
+      "hours": "11:00-02:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/445840244",
+      "tel": "+81 0438-22-4151",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.384324,
+      "lon": 139.9383826,
+      "official_url_pending": "https://shop.saizeriya.co.jp/sz_restaurant/spot/detail?code=0339"
+    },
+    {
+      "id": "st00397-012",
+      "category": "convenience",
+      "name": {
+        "ja": "セブン-イレブン",
+        "en": "7-Eleven",
+        "zh": "7-11便利店"
+      },
+      "desc": {
+        "ja": "セブン-イレブンのコンビニエンスストア。駅から約1188mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 1188 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约1188米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 1188,
+      "walk_min": 15,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/445840563",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.3821828,
+      "lon": 139.9544249,
+      "official_url_pending": "https://www.sej.co.jp/"
+    },
+    {
+      "id": "st00397-013",
+      "category": "shopping",
+      "name": {
+        "ja": "イオンタウン木更津朝日",
+        "en": "iontaun木更津朝日",
+        "zh": "イオンタウン木更津朝日"
+      },
+      "desc": {
+        "ja": "駅から約1242mにある商業施設。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Shopping mall about 1242 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1242米的商业设施，可购物用餐，也适合挑选纪念品，商品与价格以店内为准。"
+      },
+      "distance_m": 1242,
+      "walk_min": 16,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/239869430",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.3858103,
+      "lon": 139.9362769
+    },
+    {
+      "id": "st00397-014",
+      "category": "park",
+      "name": {
+        "ja": "太田山公園",
+        "en": "Ōtayama Park",
+        "zh": "太田山公园"
+      },
+      "desc": {
+        "ja": "駅から約1517mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1517 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1517米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1517,
+      "walk_min": 19,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/relation/20362812",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.3800207,
+      "lon": 139.9390432
+    },
+    {
+      "id": "st00397-015",
+      "category": "sight",
+      "name": {
+        "ja": "木更津市郷土博物館金のすず",
+        "en": "Kisarazu Local Museum \"Kin-no-Suzu\"",
+        "zh": "木更津市郷土博物館金nosuzu"
+      },
+      "desc": {
+        "ja": "駅から約1619mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 1619 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1619米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1619,
+      "walk_min": 21,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/207471272",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.3794112,
+      "lon": 139.9381373,
+      "official_url_pending": "https://www.city.kisarazu.lg.jp/13,491,38,262.html"
+    },
+    {
+      "id": "st00397-016",
+      "category": "post_office",
+      "name": {
+        "ja": "木更津東太田郵便局",
+        "en": "Kisarazu Higashiota Post Office",
+        "zh": "木更津东太田邮政局"
+      },
+      "desc": {
+        "ja": "駅から約1720mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 1720 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约1720米的邮局，Mo-Fr 09:00-17:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 1720,
+      "walk_min": 22,
+      "hours": "Mo-Fr 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/13657609495",
+      "tel": "+81-438-98-8615",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.3763231,
+      "lon": 139.9515985,
+      "official_url_pending": "https://map.japanpost.jp/p/search/dtl/300105618000/"
+    },
+    {
+      "id": "st00397-017",
+      "category": "medical",
+      "name": {
+        "ja": "ヤックスドラッグ",
+        "en": "yakusudoragu",
+        "zh": "Yakusudoragu"
+      },
+      "desc": {
+        "ja": "駅から約784mにある薬局。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 784 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约784米的药房，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 784,
+      "walk_min": 10,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/445624370",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.3845656,
+      "lon": 139.9466331
+    }
+  ],
+  "coverage": {
+    "poi_count": 17,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 179,
+    "floor_check": {
+      "medical": {
+        "candidates": 12,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 3,
+        "selected": 1
+      },
+      "convenience": {
+        "candidates": 16,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 6,
+        "selected": 2
+      },
+      "police": {
+        "candidates": 2,
+        "selected": 1
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
