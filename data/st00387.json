@@ -1,0 +1,564 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00387",
+    "name": {
+      "ja": "郡元",
+      "en": "Kōrimoto",
+      "zh": "郡元"
+    },
+    "line_group": [
+      "指宿枕崎線",
+      "鹿児島本線"
+    ],
+    "pref": "鹿児島県",
+    "lat": 31.56557,
+    "lon": 130.54211
+  },
+  "generated_at": "2026-12-13T16:15:35Z",
+  "pois": [
+    {
+      "id": "st00387-001",
+      "category": "cafe",
+      "name": {
+        "ja": "Mikoya134",
+        "en": "Mikoya134",
+        "zh": "Mikoya134"
+      },
+      "desc": {
+        "ja": "駅から約1124mにあるカフェ。コーヒーや軽食を楽しめ、散策の合間の休憩に向いている。",
+        "en": "Cafe about 1124 m from the station for coffee and light meals between sightseeing.",
+        "zh": "距站约1124米的咖啡馆，供应咖啡与简餐，适合歇脚小憩，也可以在此稍作休整，具体信息以现场为准。"
+      },
+      "distance_m": 1124,
+      "walk_min": 15,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1463736031",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 31.5696002,
+      "lon": 130.5529928
+    },
+    {
+      "id": "st00387-002",
+      "category": "food",
+      "name": {
+        "ja": "お好み倶楽部",
+        "en": "o好mi倶楽部",
+        "zh": "O好mi倶楽部"
+      },
+      "desc": {
+        "ja": "駅から約334mにある飲食店。savory_pancakes料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 334 m from the station. Serves savory_pancakes cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约334米的餐馆主营savory_pancakes，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 334,
+      "walk_min": 5,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/13817246274",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 31.5645534,
+      "lon": 130.5454302
+    },
+    {
+      "id": "st00387-003",
+      "category": "shopping",
+      "name": {
+        "ja": "山形屋ストア",
+        "en": "山形屋sutoa",
+        "zh": "山形屋ストア"
+      },
+      "desc": {
+        "ja": "駅から約1994mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1994 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1994米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1994,
+      "walk_min": 25,
+      "hours": "09:00-22:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/13378312168",
+      "tel": "+81 99 230 7220",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 31.5834687,
+      "lon": 130.5407658
+    },
+    {
+      "id": "st00387-004",
+      "category": "convenience",
+      "name": {
+        "ja": "ローソン",
+        "en": "Lawson",
+        "zh": "罗森"
+      },
+      "desc": {
+        "ja": "ローソンのコンビニエンスストア。駅から約614mの場所にあり、24時間営業。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 614 m from the station. open 24 hours. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约614米的便利店，全天24小时营业，可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 614,
+      "walk_min": 8,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/7506919477",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 31.569696,
+      "lon": 130.5378086
+    },
+    {
+      "id": "st00387-005",
+      "category": "sight",
+      "name": {
+        "ja": "鹿児島大学総合研究博物館",
+        "en": "The Kagoshima University Museum",
+        "zh": "鹿児岛大学総合研究博物馆"
+      },
+      "desc": {
+        "ja": "駅から約625mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 625 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约625米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 625,
+      "walk_min": 8,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423936704",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 31.5703,
+      "lon": 130.545683
+    },
+    {
+      "id": "st00387-006",
+      "category": "police",
+      "name": {
+        "ja": "鹿児島中央警察署鴨池交番",
+        "en": "鹿児岛中央鴨池交番 Police Station",
+        "zh": "鹿児岛中央警察署鴨池交番"
+      },
+      "desc": {
+        "ja": "駅から約842mにある交番。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 842 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约842米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往，具体信息以现场为准。"
+      },
+      "distance_m": 842,
+      "walk_min": 11,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423936487",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 31.5639145,
+      "lon": 130.550784
+    },
+    {
+      "id": "st00387-007",
+      "category": "bank_atm",
+      "name": {
+        "ja": "鹿児島銀行",
+        "en": "Kagoshima Bank",
+        "zh": "鹿児岛银行"
+      },
+      "desc": {
+        "ja": "鹿児島銀行のATM。駅から約739mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 739 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约739米的银行网点，Mo-Su, PH 07:00-23:00（JST），可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 739,
+      "walk_min": 10,
+      "hours": "Mo-Su,PH 07:00-23:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/9569628539",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 31.5707747,
+      "lon": 130.5469563
+    },
+    {
+      "id": "st00387-008",
+      "category": "shopping",
+      "name": {
+        "ja": "L'hedonie",
+        "en": "L'hedonie",
+        "zh": "L'hedonie"
+      },
+      "desc": {
+        "ja": "駅から約742mにあるベーカリー。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Bakery about 742 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约742米的面包店，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 742,
+      "walk_min": 10,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1744384220",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 31.5691854,
+      "lon": 130.5486972
+    },
+    {
+      "id": "st00387-009",
+      "category": "food",
+      "name": {
+        "ja": "福とり",
+        "en": "福tori",
+        "zh": "福tori"
+      },
+      "desc": {
+        "ja": "駅から約582mにある飲食店。yakitori料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 582 m from the station. Serves yakitori cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约582米的餐馆主营yakitori，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 582,
+      "walk_min": 8,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/13839750261",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 31.5707474,
+      "lon": 130.5412251
+    },
+    {
+      "id": "st00387-010",
+      "category": "shrine_temple",
+      "name": {
+        "ja": "鴨池日枝神社",
+        "en": "Kamoikehie-jinja Shrine",
+        "zh": "鴨池日枝神社"
+      },
+      "desc": {
+        "ja": "駅から約786mにある神社。街なかにありながら落ち着いた雰囲気で、参拝や散策に立ち寄れる。",
+        "en": "Shinto shrine about 786 m from the station, a quiet stop for prayer or a stroll amid the town.",
+        "zh": "距站约786米的神社，闹市中保有清静，可参拜或顺路游览，感受当地的信仰与文化，具体信息以现场为准。"
+      },
+      "distance_m": 786,
+      "walk_min": 10,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/8367318067",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 31.5680979,
+      "lon": 130.5498622
+    },
+    {
+      "id": "st00387-011",
+      "category": "sight",
+      "name": {
+        "ja": "市電センターポール事業竣工碑",
+        "en": "市電senta-po-ru事業竣工碑",
+        "zh": "市电センターポール事業竣工碑"
+      },
+      "desc": {
+        "ja": "駅から約793mにある記念碑。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Memorial about 793 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约793米的纪念碑，是该区域的代表性看点，适合安排进散步路线慢慢参观，具体信息以现场为准。"
+      },
+      "distance_m": 793,
+      "walk_min": 10,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/13258192566",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 31.5725999,
+      "lon": 130.5407102
+    },
+    {
+      "id": "st00387-012",
+      "category": "convenience",
+      "name": {
+        "ja": "ファミリーマート",
+        "en": "FamilyMart",
+        "zh": "全家便利店"
+      },
+      "desc": {
+        "ja": "ファミリーマートのコンビニエンスストア。駅から約854mの場所にあり、24時間営業。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 854 m from the station. open 24 hours. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约854米的便利店，全天24小时营业，可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 854,
+      "walk_min": 11,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/7160255937",
+      "tel": "+81 99 214 7250",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 31.5653422,
+      "lon": 130.5511235,
+      "official_url_pending": "https://store.family.co.jp/points/73612"
+    },
+    {
+      "id": "st00387-013",
+      "category": "bank_atm",
+      "name": {
+        "ja": "セブン銀行",
+        "en": "Seven Bank",
+        "zh": "セブン银行"
+      },
+      "desc": {
+        "ja": "セブン銀行のATM。駅から約871mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 871 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约871米的银行网点，全天24小时营业，可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 871,
+      "walk_min": 11,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/10598525537",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 31.5691458,
+      "lon": 130.5502855
+    },
+    {
+      "id": "st00387-014",
+      "category": "medical",
+      "name": {
+        "ja": "鹿児島市保健急病センター",
+        "en": "鹿児島市保健急病senta-",
+        "zh": "鹿児岛市保健急病センター"
+      },
+      "desc": {
+        "ja": "駅から約877mにある病院。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Hospital about 877 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约877米的医院，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 877,
+      "walk_min": 11,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6417957158",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 31.5637598,
+      "lon": 130.5511143
+    },
+    {
+      "id": "st00387-015",
+      "category": "food",
+      "name": {
+        "ja": "ラーメン専門 天満",
+        "en": "Ramen Temma",
+        "zh": "ラーメン専门 天満"
+      },
+      "desc": {
+        "ja": "駅から約1117mにある飲食店。ramen料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1117 m from the station. Serves ramen cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1117米的餐馆主营ramen，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1117,
+      "walk_min": 14,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/11530264962",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 31.5756031,
+      "lon": 130.5427885,
+      "official_url_pending": "https://tabelog.com/kagoshima/A4601/A460101/46013936/"
+    },
+    {
+      "id": "st00387-016",
+      "category": "medical",
+      "name": {
+        "ja": "セイムス",
+        "en": "Seims",
+        "zh": "Seimusu"
+      },
+      "desc": {
+        "ja": "駅から約34mにある薬局。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 34 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约34米的药房，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 34,
+      "walk_min": 1,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/5831105486",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 31.5656565,
+      "lon": 130.541767
+    },
+    {
+      "id": "st00387-017",
+      "category": "post_office",
+      "name": {
+        "ja": "鹿児島荒田一郵便局",
+        "en": "Kagoshima Arata Ichi Post Office",
+        "zh": "鹿児岛荒田一邮政局"
+      },
+      "desc": {
+        "ja": "駅から約1187mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 1187 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约1187米的邮局，可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片，具体信息以现场为准。"
+      },
+      "distance_m": 1187,
+      "walk_min": 15,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423937149",
+      "tel": "+81 99 254 4965",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 31.5750282,
+      "lon": 130.5479292
+    },
+    {
+      "id": "st00387-018",
+      "category": "shopping",
+      "name": {
+        "ja": "業務スーパー",
+        "en": "Gyomu Super",
+        "zh": "業務スーパー"
+      },
+      "desc": {
+        "ja": "駅から約1188mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1188 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1188米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1188,
+      "walk_min": 15,
+      "hours": "Mo-Su 09:00-21:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/10537791642",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 31.5567613,
+      "lon": 130.5491972
+    }
+  ],
+  "coverage": {
+    "poi_count": 18,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 386,
+    "floor_check": {
+      "medical": {
+        "candidates": 69,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 32,
+        "selected": 2
+      },
+      "convenience": {
+        "candidates": 31,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 4,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 3,
+        "selected": 1
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
