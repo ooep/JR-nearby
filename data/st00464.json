@@ -1,0 +1,633 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00464",
+    "name": {
+      "ja": "千歳町",
+      "en": "Chitosechō",
+      "zh": "千歳町"
+    },
+    "line_group": [
+      "宝来・谷地頭線",
+      "湯の川線"
+    ],
+    "pref": "北海道",
+    "lat": 41.77606,
+    "lon": 140.73853
+  },
+  "generated_at": "2026-12-16T19:58:48Z",
+  "pois": [
+    {
+      "id": "st00464-001",
+      "category": "shopping",
+      "name": {
+        "ja": "丸井今井 函館店",
+        "en": "MaruI Imai Hakodate Store",
+        "zh": "丸井今井 函馆店"
+      },
+      "desc": {
+        "ja": "駅から約1815mにある百貨店。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Department store about 1815 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1815米的百货店，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1815,
+      "walk_min": 23,
+      "hours": "10:00-19:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2664624322",
+      "tel": "+81 138 32 1151",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7889162,
+      "lon": 140.7520113,
+      "official_url_pending": "http://www.marui-imai.jp/hakodate/h_top/index.html/"
+    },
+    {
+      "id": "st00464-002",
+      "category": "post_office",
+      "name": {
+        "ja": "函館堀川郵便局",
+        "en": "Hakodate Horikawa Post Office",
+        "zh": "函馆堀川邮政局"
+      },
+      "desc": {
+        "ja": "駅から約314mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 314 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约314米的邮局，Mo-Fr 09:00-17:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 314,
+      "walk_min": 4,
+      "hours": "Mo-Fr 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2666409273",
+      "tel": "+81 138 53 4704",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7778539,
+      "lon": 140.7414563,
+      "official_url_pending": "http://map.japanpost.jp/p/search/dtl/300194065000/"
+    },
+    {
+      "id": "st00464-003",
+      "category": "medical",
+      "name": {
+        "ja": "函館赤十字病院",
+        "en": "Hakodate Red Cross Hospital",
+        "zh": "函馆赤十字病院"
+      },
+      "desc": {
+        "ja": "駅から約332mにある病院。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Hospital about 332 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约332米的医院，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 332,
+      "walk_min": 5,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/261020510",
+      "tel": "+81 138 51 5315",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7784713,
+      "lon": 140.7408883,
+      "official_url_pending": "http://www.hakodate.jrc.or.jp/"
+    },
+    {
+      "id": "st00464-004",
+      "category": "convenience",
+      "name": {
+        "ja": "ローソン",
+        "en": "Lawson",
+        "zh": "罗森"
+      },
+      "desc": {
+        "ja": "ローソンのコンビニエンスストア。駅から約394mの場所にあり、24時間営業。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 394 m from the station. open 24 hours. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约394米的便利店，全天24小时营业，可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 394,
+      "walk_min": 5,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2667953851",
+      "tel": "+81 138 22 6031",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7729434,
+      "lon": 140.7362813,
+      "official_url_pending": "http://www.e-map.ne.jp/p/lawson/dtl/055969/"
+    },
+    {
+      "id": "st00464-005",
+      "category": "bank_atm",
+      "name": {
+        "ja": "北陸銀行 函館支店",
+        "en": "Hokuriku Bank Hakodate Branch",
+        "zh": "北陆银行 函馆支店"
+      },
+      "desc": {
+        "ja": "北陸銀行 函館支店の支店。駅から約914mにあり、預け入れ・引き出しやATMの利用に対応する。窓口はMo-Fr 09:00-15:00（JST）。",
+        "en": "Bank about 914 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约914米的银行网点，Mo-Fr 09:00-15:00（JST），可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 914,
+      "walk_min": 12,
+      "hours": "Mo-Fr 09:00-15:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2337917041",
+      "tel": "+81 138 26 5001",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7727778,
+      "lon": 140.72843,
+      "official_url_pending": "https://www.hokugin.co.jp/"
+    },
+    {
+      "id": "st00464-006",
+      "category": "post_office",
+      "name": {
+        "ja": "函館中央郵便局",
+        "en": "Hakodate Chuo Post Office",
+        "zh": "函馆中央邮政局"
+      },
+      "desc": {
+        "ja": "駅から約447mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。24時間営業。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 447 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约447米的邮局，全天24小时营业，可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 447,
+      "walk_min": 6,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2664640426",
+      "tel": "+81 138 22 9125",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7739571,
+      "lon": 140.7339376
+    },
+    {
+      "id": "st00464-007",
+      "category": "shopping",
+      "name": {
+        "ja": "函館自由市場協同組合",
+        "en": "Hakodate Jiyūichiba",
+        "zh": "函馆自由市场協同組合"
+      },
+      "desc": {
+        "ja": "駅から約453mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 453 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约453米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 453,
+      "walk_min": 6,
+      "hours": "Mo-Sa 08:00-17:30 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2664648154",
+      "tel": "+81 138 27 2200",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7733164,
+      "lon": 140.7344879
+    },
+    {
+      "id": "st00464-008",
+      "category": "convenience",
+      "name": {
+        "ja": "セブン-イレブン",
+        "en": "7-Eleven",
+        "zh": "7-11便利店"
+      },
+      "desc": {
+        "ja": "セブン-イレブンのコンビニエンスストア。駅から約546mの場所にあり、24時間営業。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 546 m from the station. open 24 hours. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约546米的便利店，全天24小时营业，可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 546,
+      "walk_min": 7,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2664593479",
+      "tel": "+81 138 22 7001",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7756081,
+      "lon": 140.7319795,
+      "official_url_pending": "https://www.sej.co.jp/"
+    },
+    {
+      "id": "st00464-009",
+      "category": "medical",
+      "name": {
+        "ja": "共愛会病院",
+        "en": "Kyoakai Hospital",
+        "zh": "共爱会病院"
+      },
+      "desc": {
+        "ja": "駅から約1052mにある病院。体調を崩した際の受診や薬の購入に対応する。受付はMo-Fr 08:00-11:30, 17:00-18:30; Sa 08:00-23:30（JST）。旅先でも頼れる医療施設。",
+        "en": "Hospital about 1052 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1052米的医院，Mo-Fr 08:00-11:30, 17:00-18:30, Sa 08:00-23:30（JST），旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1052,
+      "walk_min": 14,
+      "hours": "Mo-Fr 08:00-11:30, 17:00-18:30; Sa 08:00-23:30 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/260876839",
+      "tel": "+81 138 51 2111",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.785425,
+      "lon": 140.7403508,
+      "official_url_pending": "https://www.kyoaikai-hosp.com/"
+    },
+    {
+      "id": "st00464-010",
+      "category": "food",
+      "name": {
+        "ja": "マクドナルド",
+        "en": "McDonald's",
+        "zh": "麦当劳"
+      },
+      "desc": {
+        "ja": "駅から約670mにある飲食店。burger料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業はMo-Su 07:00-23:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 670 m from the station. Serves burger cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约670米的餐馆主营burger，适合旅途中用餐，Mo-Su 07:00-23:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 670,
+      "walk_min": 9,
+      "hours": "Mo-Su 07:00-23:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4659387006",
+      "tel": "+81 138-85-6769",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7717529,
+      "lon": 140.7328812,
+      "official_url_pending": "https://www.mcdonalds.co.jp/shop/map/map.php?strcode=01635"
+    },
+    {
+      "id": "st00464-011",
+      "category": "food",
+      "name": {
+        "ja": "勇旬 いか太郎",
+        "en": "Yūshun Ikatarou",
+        "zh": "勇旬 Ika太郎"
+      },
+      "desc": {
+        "ja": "駅から約832mにある飲食店。食事ができ、旅の合間の休憩にも使いやすい。営業はMo-Sa 17:00-01:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 832 m from the station. Handy for a meal between sightseeing.",
+        "zh": "距站约832米的餐馆适合旅途中用餐，Mo-Sa 17:00-01:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 832,
+      "walk_min": 11,
+      "hours": "Mo-Sa 17:00-01:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/3125181529",
+      "tel": "+81 138-27-2282",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7724976,
+      "lon": 140.729701,
+      "official_url_pending": "https://ikatarou.jp/"
+    },
+    {
+      "id": "st00464-012",
+      "category": "food",
+      "name": {
+        "ja": "はこ民食堂",
+        "en": "Hakotami-Shokudo",
+        "zh": "Hako民食堂"
+      },
+      "desc": {
+        "ja": "駅から約841mにある飲食店。食事ができ、旅の合間の休憩にも使いやすい。営業はMo-Su 16:30-00:30（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 841 m from the station. Handy for a meal between sightseeing.",
+        "zh": "距站约841米的餐馆适合旅途中用餐，Mo-Su 16:30-00:30（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 841,
+      "walk_min": 11,
+      "hours": "Mo-Su 16:30-00:30 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2509425185",
+      "tel": "+81 138 23 0333",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7724187,
+      "lon": 140.7296411,
+      "official_url_pending": "https://www.ikatarou.jp/"
+    },
+    {
+      "id": "st00464-013",
+      "category": "cafe",
+      "name": {
+        "ja": "珈琲焙煎工房 函館美鈴 大門店",
+        "en": "Misuzu Coffee Hakodate",
+        "zh": "珈琲焙煎工房 函馆美鈴 大门店"
+      },
+      "desc": {
+        "ja": "駅から約817mにあるカフェ。コーヒーや軽食を楽しめ、散策の合間の休憩に向いている。Mo-Su 10:00-18:00（JST）。",
+        "en": "Cafe about 817 m from the station for coffee and light meals between sightseeing.",
+        "zh": "距站约817米的咖啡馆，供应咖啡与简餐，适合歇脚小憩，也可以在此稍作休整，具体信息以现场为准。"
+      },
+      "distance_m": 817,
+      "walk_min": 11,
+      "hours": "Mo-Su 10:00-18:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4740900321",
+      "tel": "+81 138 23 7676",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7721521,
+      "lon": 140.7301908,
+      "official_url_pending": "http://www.misuzucoffee.com"
+    },
+    {
+      "id": "st00464-014",
+      "category": "bank_atm",
+      "name": {
+        "ja": "渡島信用金庫 函館支店",
+        "en": "Oshima Shinkin Bank Hakodate Branch",
+        "zh": "渡岛信用金庫 函馆支店"
+      },
+      "desc": {
+        "ja": "渡島信用金庫 函館支店の支店。駅から約818mにあり、預け入れ・引き出しやATMの利用に対応する。窓口はMo-Fr 09:00-16:00（JST）。",
+        "en": "Bank about 818 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约818米的银行网点，Mo-Fr 09:00-16:00（JST），可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 818,
+      "walk_min": 11,
+      "hours": "Mo-Fr 09:00-16:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2337916891",
+      "tel": "+81 138 23 7191",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7717045,
+      "lon": 140.7305743,
+      "official_url_pending": "http://www.oshima-shinkin.jp/"
+    },
+    {
+      "id": "st00464-015",
+      "category": "sight",
+      "name": {
+        "ja": "土方歳三最期の地碑",
+        "en": "Site of Hijikata Toshizo's Last Stand Monument",
+        "zh": "土方岁三地碑"
+      },
+      "desc": {
+        "ja": "駅から約608mにある記念碑。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Monument about 608 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约608米的纪念碑，是该区域的代表性看点，适合安排进散步路线慢慢参观，具体信息以现场为准。"
+      },
+      "distance_m": 608,
+      "walk_min": 8,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/5841570286",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7772799,
+      "lon": 140.7313788
+    },
+    {
+      "id": "st00464-016",
+      "category": "police",
+      "name": {
+        "ja": "函館西警察署 函館駅前交番",
+        "en": "Hakodate Ekimae Police Box",
+        "zh": "函馆西警察署 函馆站前交番"
+      },
+      "desc": {
+        "ja": "駅から約984mにある交番。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 984 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约984米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往，具体信息以现场为准。"
+      },
+      "distance_m": 984,
+      "walk_min": 13,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2651640317",
+      "tel": "+81 138-22-4736",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7726,
+      "lon": 140.7276111
+    },
+    {
+      "id": "st00464-017",
+      "category": "police",
+      "name": {
+        "ja": "函館西警察署",
+        "en": "Hakodate-Nishi Police Station",
+        "zh": "函馆西警察署"
+      },
+      "desc": {
+        "ja": "駅から約1068mにある警察署。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 1068 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约1068米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往。"
+      },
+      "distance_m": 1068,
+      "walk_min": 14,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/261185629",
+      "tel": "+81-138-42-0110",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7841464,
+      "lon": 140.7315734,
+      "official_url_pending": "https://www.police.pref.hokkaido.lg.jp/00ps/h-nishi-syo/"
+    },
+    {
+      "id": "st00464-018",
+      "category": "park",
+      "name": {
+        "ja": "千代台公園",
+        "en": "Chiyogadai Park",
+        "zh": "千代台公园"
+      },
+      "desc": {
+        "ja": "駅から約1268mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1268 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1268米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1268,
+      "walk_min": 16,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/573595625",
+      "tel": "+81 138 55 1900",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7855078,
+      "lon": 140.7470987
+    },
+    {
+      "id": "st00464-019",
+      "category": "sight",
+      "name": {
+        "ja": "函館市青函連絡船記念館 摩周丸",
+        "en": "Ferry Memorial Ship Mashu-maru",
+        "zh": "摩周丸號"
+      },
+      "desc": {
+        "ja": "駅から約1420mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。入場は有料。",
+        "en": "Museum about 1420 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1420米的博物馆·美术馆，入场收费，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1420,
+      "walk_min": 18,
+      "hours": "Mo-Su 08:30-18:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/263925780",
+      "tel": "+81 138 27 2500",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7729563,
+      "lon": 140.7219166,
+      "official_url_pending": "https://mashumaru.com/"
+    },
+    {
+      "id": "st00464-020",
+      "category": "shrine_temple",
+      "name": {
+        "ja": "成田山函館別院",
+        "en": "Naritasan Hakodate Branch Temple",
+        "zh": "成田山函馆別院"
+      },
+      "desc": {
+        "ja": "駅から約588mにある寺院。街なかにありながら落ち着いた雰囲気で、参拝や散策に立ち寄れる。",
+        "en": "Buddhist temple about 588 m from the station, a quiet stop for prayer or a stroll amid the town.",
+        "zh": "距站约588米的寺院，闹市中保有清静，可参拜或顺路游览，感受当地的信仰与文化，具体信息以现场为准。"
+      },
+      "distance_m": 588,
+      "walk_min": 8,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/4745733628",
+      "tel": "+81 138-22-0862",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7718655,
+      "lon": 140.7342162,
+      "official_url_pending": "https://naritasan-hakodate.jimdo.com/"
+    }
+  ],
+  "coverage": {
+    "poi_count": 20,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 348,
+    "floor_check": {
+      "medical": {
+        "candidates": 14,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 11,
+        "selected": 2
+      },
+      "convenience": {
+        "candidates": 31,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 11,
+        "selected": 2
+      },
+      "police": {
+        "candidates": 5,
+        "selected": 2
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
