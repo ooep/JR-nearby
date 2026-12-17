@@ -1,0 +1,90 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00510",
+    "name": {
+      "ja": "丹治部",
+      "en": "Tajibe",
+      "zh": "丹治部"
+    },
+    "line_group": [
+      "姫新線"
+    ],
+    "pref": "岡山県",
+    "lat": 35.04678,
+    "lon": 133.55406
+  },
+  "generated_at": "2026-12-17T02:49:31Z",
+  "pois": [
+    {
+      "id": "st00510-001",
+      "category": "post_office",
+      "name": {
+        "ja": "田治部郵便局",
+        "en": "Tajibe Post Office",
+        "zh": "田治部邮政局"
+      },
+      "desc": {
+        "ja": "駅から約136mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 136 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约136米的邮局，Mo-Fr 09:00-17:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 136,
+      "walk_min": 2,
+      "hours": "Mo-Fr 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/1423617234",
+      "tel": "+81-867-98-2301",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.0465569,
+      "lon": 133.5525953
+    }
+  ],
+  "coverage": {
+    "poi_count": 1,
+    "radius_m": 2000,
+    "confidence": "low",
+    "gaps": [
+      "2公里圈内未检索到医疗机构候选",
+      "2公里圈内未检索到银行/ATM候选",
+      "2公里圈内未检索到便利店候选",
+      "2公里圈内未检索到警察设施候选",
+      "2公里圈内未检索到观光案内所候选",
+      "站周边候选稀少，仅收录上述条目，商业与餐饮需前往邻近车站周边"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 2,
+    "floor_check": {
+      "medical": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "bank_atm": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "convenience": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "post_office": {
+        "candidates": 1,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
