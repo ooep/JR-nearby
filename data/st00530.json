@@ -1,0 +1,62 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00530",
+    "name": {
+      "ja": "美作河井",
+      "en": "Mimasaka-Kawai",
+      "zh": "美作河井"
+    },
+    "line_group": [
+      "因美線"
+    ],
+    "pref": "岡山県",
+    "lat": 35.20531,
+    "lon": 134.10701
+  },
+  "generated_at": "2026-12-17T03:07:55Z",
+  "pois": [],
+  "coverage": {
+    "poi_count": 0,
+    "radius_m": 2000,
+    "confidence": "low",
+    "gaps": [
+      "2公里圈内未检索到医疗机构候选",
+      "2公里圈内未检索到银行/ATM候选",
+      "2公里圈内未检索到便利店候选",
+      "2公里圈内未检索到邮局候选",
+      "2公里圈内未检索到警察设施候选",
+      "2公里圈内未检索到观光案内所候选",
+      "站周边候选稀少，仅收录上述条目，商业与餐饮需前往邻近车站周边"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 1,
+    "floor_check": {
+      "medical": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "bank_atm": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "convenience": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "post_office": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "police": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
