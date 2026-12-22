@@ -1,0 +1,536 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00626",
+    "name": {
+      "ja": "二日市",
+      "en": "Futsukaichi",
+      "zh": "二日市"
+    },
+    "line_group": [
+      "大村線",
+      "鹿児島本線"
+    ],
+    "pref": "福岡県",
+    "lat": 33.49424,
+    "lon": 130.51909
+  },
+  "generated_at": "2026-12-22T21:22:49Z",
+  "pois": [
+    {
+      "id": "st00626-001",
+      "category": "convenience",
+      "name": {
+        "ja": "ファミリーマート",
+        "en": "FamilyMart",
+        "zh": "全家便利店"
+      },
+      "desc": {
+        "ja": "ファミリーマートのコンビニエンスストア。駅から約105mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 105 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约105米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 105,
+      "walk_min": 2,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/2104549784",
+      "tel": "092-918-1610",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.4951032,
+      "lon": 130.5186294
+    },
+    {
+      "id": "st00626-002",
+      "category": "food",
+      "name": {
+        "ja": "ラーメンはかたや",
+        "en": "ra-menhakataya",
+        "zh": "Ra-menhakataya"
+      },
+      "desc": {
+        "ja": "駅から約123mにある飲食店。ramen料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 123 m from the station. Serves ramen cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约123米的餐馆主营ramen，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 123,
+      "walk_min": 2,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/14073205085",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.4952299,
+      "lon": 130.5185016
+    },
+    {
+      "id": "st00626-003",
+      "category": "police",
+      "name": {
+        "ja": "筑紫野警察署西鉄前交番",
+        "en": "筑紫野西铁前交番 Police Station",
+        "zh": "筑紫野警察署西铁前交番"
+      },
+      "desc": {
+        "ja": "駅から約880mにある交番。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 880 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约880米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往，具体信息以现场为准。"
+      },
+      "distance_m": 880,
+      "walk_min": 11,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423782160",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.5020023,
+      "lon": 130.5172623
+    },
+    {
+      "id": "st00626-004",
+      "category": "bank_atm",
+      "name": {
+        "ja": "福岡中央銀行 二日市支店",
+        "en": "福冈中央 二日市支店 Bank",
+        "zh": "福冈中央银行 二日市支店"
+      },
+      "desc": {
+        "ja": "福岡中央銀行 二日市支店の支店。駅から約227mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 227 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约227米的银行网点，可办理存款、取款与ATM业务，方便旅途中管理资金，具体信息以现场为准。"
+      },
+      "distance_m": 227,
+      "walk_min": 3,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1157838742",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.4962642,
+      "lon": 130.5193866
+    },
+    {
+      "id": "st00626-005",
+      "category": "post_office",
+      "name": {
+        "ja": "二日市温泉郵便局",
+        "en": "二日市温泉 Post Office",
+        "zh": "二日市温泉邮政局"
+      },
+      "desc": {
+        "ja": "駅から約376mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 376 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约376米的邮局，可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片，具体信息以现场为准。"
+      },
+      "distance_m": 376,
+      "walk_min": 5,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1151602575",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.4948405,
+      "lon": 130.5150953
+    },
+    {
+      "id": "st00626-006",
+      "category": "public_service",
+      "name": {
+        "ja": "二日市東コミュニティセンター",
+        "en": "二日市東komiyuniteisenta-",
+        "zh": "二日市东コミュニティセンター"
+      },
+      "desc": {
+        "ja": "駅から約897mにあるコミュニティ施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Community centre about 897 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约897米的社区设施，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 897,
+      "walk_min": 12,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1153361934",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.4884634,
+      "lon": 130.5258379
+    },
+    {
+      "id": "st00626-007",
+      "category": "medical",
+      "name": {
+        "ja": "スーパードラッグ コスモス 二日市駅店",
+        "en": "su-pa-doragu kosumosu 二日市駅店",
+        "zh": "スーパードラッグ コスモス 二日市站店"
+      },
+      "desc": {
+        "ja": "駅から約103mにある薬局。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 103 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约103米的药房，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 103,
+      "walk_min": 2,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/449283429",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.4940486,
+      "lon": 130.5201717
+    },
+    {
+      "id": "st00626-008",
+      "category": "police",
+      "name": {
+        "ja": "筑紫野警察署",
+        "en": "筑紫野 Police Station",
+        "zh": "筑紫野警察署"
+      },
+      "desc": {
+        "ja": "駅から約717mにある警察署。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 717 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约717米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往，具体信息以现场为准。"
+      },
+      "distance_m": 717,
+      "walk_min": 9,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/766973808",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.4878887,
+      "lon": 130.520399
+    },
+    {
+      "id": "st00626-009",
+      "category": "shopping",
+      "name": {
+        "ja": "マルキョウ 二日市店",
+        "en": "marukiyou 二日市店",
+        "zh": "マルキョウ 二日市店"
+      },
+      "desc": {
+        "ja": "駅から約774mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 774 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约774米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 774,
+      "walk_min": 10,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/306130775",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.4899263,
+      "lon": 130.5256462,
+      "official_url_pending": "https://www.marukyo-web.co.jp/"
+    },
+    {
+      "id": "st00626-010",
+      "category": "food",
+      "name": {
+        "ja": "Pino",
+        "en": "Pino",
+        "zh": "Pino"
+      },
+      "desc": {
+        "ja": "駅から約813mにある飲食店。italian料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業は17:30-24:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 813 m from the station. Serves italian cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约813米的餐馆主营italian，适合旅途中用餐，17:30-24:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 813,
+      "walk_min": 11,
+      "hours": "17:30-24:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/12495535662",
+      "tel": "+81 92-9218-822",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.5014124,
+      "lon": 130.5173989
+    },
+    {
+      "id": "st00626-011",
+      "category": "food",
+      "name": {
+        "ja": "小林カレー",
+        "en": "小林kare-",
+        "zh": "小林カレー"
+      },
+      "desc": {
+        "ja": "駅から約173mにある飲食店。indian料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 173 m from the station. Serves indian cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约173米的餐馆主营indian，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 173,
+      "walk_min": 3,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/10728752881",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.4956713,
+      "lon": 130.5183527
+    },
+    {
+      "id": "st00626-012",
+      "category": "shopping",
+      "name": {
+        "ja": "イオン 二日市",
+        "en": "ion 二日市",
+        "zh": "イオン 二日市"
+      },
+      "desc": {
+        "ja": "駅から約942mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 942 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约942米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 942,
+      "walk_min": 12,
+      "hours": "Mo-Su 08:00-09:00, 21:00-22:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/306132540",
+      "tel": "0929241581",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.5027075,
+      "lon": 130.5186858
+    },
+    {
+      "id": "st00626-013",
+      "category": "public_service",
+      "name": {
+        "ja": "星ケ丘公民館",
+        "en": "星ke丘公民館",
+        "zh": "星ケ丘公民馆"
+      },
+      "desc": {
+        "ja": "駅から約1869mにあるコミュニティ施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Community centre about 1869 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约1869米的社区设施，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 1869,
+      "walk_min": 24,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1151101549",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.5031856,
+      "lon": 130.5361565
+    },
+    {
+      "id": "st00626-014",
+      "category": "park",
+      "name": {
+        "ja": "みどり公園",
+        "en": "midori公園",
+        "zh": "Midori公園"
+      },
+      "desc": {
+        "ja": "駅から約1249mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1249 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1249米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1249,
+      "walk_min": 16,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1338789984",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.4897383,
+      "lon": 130.5314267
+    },
+    {
+      "id": "st00626-015",
+      "category": "park",
+      "name": {
+        "ja": "家の前公園",
+        "en": "家no前公園",
+        "zh": "家no前公園"
+      },
+      "desc": {
+        "ja": "駅から約1702mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1702 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1702米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1702,
+      "walk_min": 22,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1151069772",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.4987017,
+      "lon": 130.5366442
+    },
+    {
+      "id": "st00626-016",
+      "category": "shopping",
+      "name": {
+        "ja": "イオンモール筑紫野",
+        "en": "AEON Mall",
+        "zh": "イオンモール筑紫野"
+      },
+      "desc": {
+        "ja": "駅から約1653mにある商業施設。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Shopping mall about 1653 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1653米的商业设施，可购物用餐，也适合挑选纪念品，商品与价格以店内为准。"
+      },
+      "distance_m": 1653,
+      "walk_min": 21,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/relation/14682305",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.4808352,
+      "lon": 130.5267986,
+      "official_url_pending": "https://chikushino-aeonmall.com/"
+    },
+    {
+      "id": "st00626-017",
+      "category": "medical",
+      "name": {
+        "ja": "つるや薬局",
+        "en": "tsuruya薬局",
+        "zh": "Tsuruya薬局"
+      },
+      "desc": {
+        "ja": "駅から約293mにある薬局。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 293 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约293米的药房，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 293,
+      "walk_min": 4,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1156484368",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.4967651,
+      "lon": 130.5181851
+    }
+  ],
+  "coverage": {
+    "poi_count": 17,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 270,
+    "floor_check": {
+      "medical": {
+        "candidates": 21,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 10,
+        "selected": 1
+      },
+      "convenience": {
+        "candidates": 20,
+        "selected": 1
+      },
+      "post_office": {
+        "candidates": 7,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 3,
+        "selected": 2
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
