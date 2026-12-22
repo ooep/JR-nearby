@@ -1,0 +1,171 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00646",
+    "name": {
+      "ja": "彼杵",
+      "en": "Sonogi",
+      "zh": "彼杵"
+    },
+    "line_group": [
+      "大村線",
+      "長崎本線"
+    ],
+    "pref": "長崎県",
+    "lat": 33.04009,
+    "lon": 129.91408
+  },
+  "generated_at": "2026-12-22T21:31:13Z",
+  "pois": [
+    {
+      "id": "st00646-001",
+      "category": "police",
+      "name": {
+        "ja": "川棚警察署東彼杵駐在所",
+        "en": "川棚东彼杵駐在所 Police Station",
+        "zh": "川棚警察署东彼杵駐在所"
+      },
+      "desc": {
+        "ja": "駅から約145mにある駐在所。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 145 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约145米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往，具体信息以现场为准。"
+      },
+      "distance_m": 145,
+      "walk_min": 2,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423802812",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.038808,
+      "lon": 129.913808
+    },
+    {
+      "id": "st00646-002",
+      "category": "post_office",
+      "name": {
+        "ja": "彼杵郵便局",
+        "en": "彼杵 Post Office",
+        "zh": "彼杵邮政局"
+      },
+      "desc": {
+        "ja": "駅から約600mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 600 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约600米的邮局，可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片，具体信息以现场为准。"
+      },
+      "distance_m": 600,
+      "walk_min": 8,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423804456",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.036697,
+      "lon": 129.919085
+    },
+    {
+      "id": "st00646-003",
+      "category": "bank_atm",
+      "name": {
+        "ja": "JAながさき県央　東そのぎ支店",
+        "en": "JAnagasaki県央　東sonogi支店",
+        "zh": "JAnagasaki県央 東sonogi支店"
+      },
+      "desc": {
+        "ja": "JAながさき県央　東そのぎ支店の支店。駅から約631mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 631 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约631米的银行网点，可办理存款、取款与ATM业务，方便旅途中管理资金，具体信息以现场为准。"
+      },
+      "distance_m": 631,
+      "walk_min": 8,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1135876000",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.0415716,
+      "lon": 129.9206158
+    },
+    {
+      "id": "st00646-004",
+      "category": "medical",
+      "name": {
+        "ja": "さざなみ鈴木病院",
+        "en": "sazanami鈴木病院",
+        "zh": "Sazanami鈴木病院"
+      },
+      "desc": {
+        "ja": "駅から約1767mにある病院。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Hospital about 1767 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1767米的医院，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1767,
+      "walk_min": 23,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423796674",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.029754,
+      "lon": 129.928474
+    }
+  ],
+  "coverage": {
+    "poi_count": 4,
+    "radius_m": 2000,
+    "confidence": "medium",
+    "gaps": [
+      "2公里圈内未检索到便利店候选",
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 6,
+    "floor_check": {
+      "medical": {
+        "candidates": 1,
+        "selected": 1
+      },
+      "bank_atm": {
+        "candidates": 1,
+        "selected": 1
+      },
+      "convenience": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "post_office": {
+        "candidates": 1,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 1,
+        "selected": 1
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
