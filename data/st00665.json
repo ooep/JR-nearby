@@ -1,0 +1,592 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00665",
+    "name": {
+      "ja": "千早",
+      "en": "Chihaya",
+      "zh": "千早"
+    },
+    "line_group": [
+      "鹿児島本線"
+    ],
+    "pref": "福岡県",
+    "lat": 33.64919,
+    "lon": 130.44056
+  },
+  "generated_at": "2026-12-22T21:36:51Z",
+  "pois": [
+    {
+      "id": "st00665-001",
+      "category": "convenience",
+      "name": {
+        "ja": "ファミリーマート",
+        "en": "FamilyMart",
+        "zh": "全家便利店"
+      },
+      "desc": {
+        "ja": "ファミリーマートのコンビニエンスストア。駅から約35mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 35 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约35米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 35,
+      "walk_min": 1,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/2879174761",
+      "tel": "092-663-5377",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.6490912,
+      "lon": 130.4401994
+    },
+    {
+      "id": "st00665-002",
+      "category": "shopping",
+      "name": {
+        "ja": "レガネット千早",
+        "en": "Reganet Chihaya",
+        "zh": "レガネット千早"
+      },
+      "desc": {
+        "ja": "駅から約51mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 51 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约51米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 51,
+      "walk_min": 1,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/2623078419",
+      "tel": "092-681-8200",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.6488634,
+      "lon": 130.4401688
+    },
+    {
+      "id": "st00665-003",
+      "category": "cafe",
+      "name": {
+        "ja": "RusaRuka",
+        "en": "RusaRuka",
+        "zh": "RusaRuka"
+      },
+      "desc": {
+        "ja": "駅から約238mにあるカフェ。コーヒーや軽食を楽しめ、散策の合間の休憩に向いている。10:00-17:00（JST）。",
+        "en": "Cafe about 238 m from the station for coffee and light meals between sightseeing.",
+        "zh": "距站约238米的咖啡馆，供应咖啡与简餐，适合歇脚小憩，也可以在此稍作休整，具体信息以现场为准。"
+      },
+      "distance_m": 238,
+      "walk_min": 3,
+      "hours": "10:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/14504999280",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.6498575,
+      "lon": 130.4381131
+    },
+    {
+      "id": "st00665-004",
+      "category": "bank_atm",
+      "name": {
+        "ja": "西日本シティ銀行",
+        "en": "西日本shitei銀行",
+        "zh": "西日本シティ银行"
+      },
+      "desc": {
+        "ja": "西日本シティ銀行の支店。駅から約253mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 253 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约253米的银行网点，可办理存款、取款与ATM业务，方便旅途中管理资金，具体信息以现场为准。"
+      },
+      "distance_m": 253,
+      "walk_min": 4,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/12400095805",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.6483077,
+      "lon": 130.4380387
+    },
+    {
+      "id": "st00665-005",
+      "category": "bank_atm",
+      "name": {
+        "ja": "筑邦銀行",
+        "en": "Chikuho Bank",
+        "zh": "筑邦银行"
+      },
+      "desc": {
+        "ja": "筑邦銀行の支店。駅から約276mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 276 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约276米的银行网点，可办理存款、取款与ATM业务，方便旅途中管理资金，具体信息以现场为准。"
+      },
+      "distance_m": 276,
+      "walk_min": 4,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/386589749",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.6516213,
+      "lon": 130.4411723
+    },
+    {
+      "id": "st00665-006",
+      "category": "food",
+      "name": {
+        "ja": "サイゼリヤ",
+        "en": "Saizeriya",
+        "zh": "萨莉亚"
+      },
+      "desc": {
+        "ja": "駅から約526mにある飲食店。italian料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業は11:00-02:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 526 m from the station. Serves italian cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约526米的餐馆主营italian，适合旅途中用餐，11:00-02:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 526,
+      "walk_min": 7,
+      "hours": "11:00-02:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/3407894316",
+      "tel": "092-674-1811",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.6535097,
+      "lon": 130.4382555,
+      "official_url_pending": "https://www.saizeriya.co.jp/restaurant/shop_detail.php?cd=940"
+    },
+    {
+      "id": "st00665-007",
+      "category": "medical",
+      "name": {
+        "ja": "マツモトキヨシ",
+        "en": "Matsumoto Kiyoshi",
+        "zh": "Matsumotokiyoshi"
+      },
+      "desc": {
+        "ja": "駅から約44mにある薬局。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 44 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约44米的药房，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 44,
+      "walk_min": 1,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/12400072623",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.6491556,
+      "lon": 130.4400816
+    },
+    {
+      "id": "st00665-008",
+      "category": "shopping",
+      "name": {
+        "ja": "トランドール千早駅店",
+        "en": "TRANDOR Chihaya Station Shop",
+        "zh": "トランドール千早站店"
+      },
+      "desc": {
+        "ja": "駅から約55mにあるベーカリー。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Bakery about 55 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约55米的面包店，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 55,
+      "walk_min": 1,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/2513584327",
+      "tel": "092-674-1112",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.6489313,
+      "lon": 130.4400526
+    },
+    {
+      "id": "st00665-009",
+      "category": "post_office",
+      "name": {
+        "ja": "福岡東郵便局",
+        "en": "Fukuoka East Post Office",
+        "zh": "福冈东邮政局"
+      },
+      "desc": {
+        "ja": "駅から約737mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 737 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约737米的邮局，可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片，具体信息以现场为准。"
+      },
+      "distance_m": 737,
+      "walk_min": 10,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/182463231",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.6532946,
+      "lon": 130.4343037
+    },
+    {
+      "id": "st00665-010",
+      "category": "shrine_temple",
+      "name": {
+        "ja": "香椎宮",
+        "en": "Kashii Shrine",
+        "zh": "香椎宫"
+      },
+      "desc": {
+        "ja": "駅から約934mにある神社。街なかにありながら落ち着いた雰囲気で、参拝や散策に立ち寄れる。",
+        "en": "Shinto shrine about 934 m from the station, a quiet stop for prayer or a stroll amid the town.",
+        "zh": "距站约934米的神社，闹市中保有清静，可参拜或顺路游览，感受当地的信仰与文化，具体信息以现场为准。"
+      },
+      "distance_m": 934,
+      "walk_min": 12,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/relation/10402676",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.6534831,
+      "lon": 130.4492371
+    },
+    {
+      "id": "st00665-011",
+      "category": "police",
+      "name": {
+        "ja": "東警察署名島交番",
+        "en": "Najima Koban",
+        "zh": "东警察署名岛交番"
+      },
+      "desc": {
+        "ja": "駅から約1027mにある交番。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 1027 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约1027米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往。"
+      },
+      "distance_m": 1027,
+      "walk_min": 13,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/325331992",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.643078,
+      "lon": 130.4322414
+    },
+    {
+      "id": "st00665-012",
+      "category": "park",
+      "name": {
+        "ja": "香椎浜南公園",
+        "en": "Kashii-hama South Park",
+        "zh": "香椎滨南公园"
+      },
+      "desc": {
+        "ja": "駅から約1042mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1042 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1042米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1042,
+      "walk_min": 14,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/256948005",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.6536122,
+      "lon": 130.4306335
+    },
+    {
+      "id": "st00665-013",
+      "category": "food",
+      "name": {
+        "ja": "唐揚げたかとり Fried Chicken Takatori",
+        "en": "唐揚getakatori Fried Chicken Takatori",
+        "zh": "唐揚getakatori Fried Chicken Takatori"
+      },
+      "desc": {
+        "ja": "駅から約745mにある飲食店。chicken;japanese料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業はMo-Su 11:00-21:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 745 m from the station. Serves chicken and japanese cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约745米的餐馆主营chicken and japanese，适合旅途中用餐，Mo-Su 11:00-21:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 745,
+      "walk_min": 10,
+      "hours": "Mo-Su 11:00-21:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/8823469614",
+      "tel": "092-662-1366",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.6556193,
+      "lon": 130.4428369
+    },
+    {
+      "id": "st00665-014",
+      "category": "park",
+      "name": {
+        "ja": "香椎浜東公園",
+        "en": "Kashii-hama East Park",
+        "zh": "香椎滨东公园"
+      },
+      "desc": {
+        "ja": "駅から約1136mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1136 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1136米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1136,
+      "walk_min": 15,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/239345736",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.6573838,
+      "lon": 130.433228
+    },
+    {
+      "id": "st00665-015",
+      "category": "food",
+      "name": {
+        "ja": "葡萄酒&SAKE中川食堂",
+        "en": "葡萄酒&SAKE中川食堂",
+        "zh": "葡萄酒&SAKE中川食堂"
+      },
+      "desc": {
+        "ja": "駅から約1168mにある飲食店。italian料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1168 m from the station. Serves italian cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1168米的餐馆主营italian，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1168,
+      "walk_min": 15,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/12627943716",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.6596048,
+      "lon": 130.442218,
+      "official_url_pending": "https://www.nakagawa-shokudo.com/"
+    },
+    {
+      "id": "st00665-016",
+      "category": "medical",
+      "name": {
+        "ja": "ドラッグイレブン",
+        "en": "Drug Eleven",
+        "zh": "Doraguirebun"
+      },
+      "desc": {
+        "ja": "駅から約1292mにある薬局。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 1292 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1292米的药房，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1292,
+      "walk_min": 17,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/303002550",
+      "tel": "092-674-3411",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.6477542,
+      "lon": 130.4267082
+    },
+    {
+      "id": "st00665-017",
+      "category": "convenience",
+      "name": {
+        "ja": "ミニストップ",
+        "en": "Ministop",
+        "zh": "迷你岛便利店"
+      },
+      "desc": {
+        "ja": "ミニストップのコンビニエンスストア。駅から約1293mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 1293 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约1293米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 1293,
+      "walk_min": 17,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/285946979",
+      "tel": "092-663-4438",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.6441,
+      "lon": 130.4280043,
+      "official_url_pending": "https://www.ministop.co.jp/"
+    },
+    {
+      "id": "st00665-018",
+      "category": "sight",
+      "name": {
+        "ja": "名島水上飛行場跡",
+        "en": "Najima Seaplane Airport Ruins",
+        "zh": "名岛水上飛行场跡"
+      },
+      "desc": {
+        "ja": "駅から約1484mにある観光スポット。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Attraction about 1484 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1484米的观光景点，是该区域的代表性看点，适合安排进散步路线慢慢参观，具体信息以现场为准。"
+      },
+      "distance_m": 1484,
+      "walk_min": 19,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2846214436",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.6480032,
+      "lon": 130.4245895
+    },
+    {
+      "id": "st00665-019",
+      "category": "shopping",
+      "name": {
+        "ja": "マックスバリュエクスプレス千早駅前店",
+        "en": "maxvalue",
+        "zh": "Makusubariyuekusupuresu千早駅前店"
+      },
+      "desc": {
+        "ja": "駅から約142mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 142 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约142米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 142,
+      "walk_min": 2,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6882826986",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.650466,
+      "lon": 130.4404863
+    }
+  ],
+  "coverage": {
+    "poi_count": 19,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 168,
+    "floor_check": {
+      "medical": {
+        "candidates": 16,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 7,
+        "selected": 2
+      },
+      "convenience": {
+        "candidates": 23,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 9,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 3,
+        "selected": 1
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
