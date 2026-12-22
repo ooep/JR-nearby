@@ -1,0 +1,597 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00698",
+    "name": {
+      "ja": "佐世保",
+      "en": "Sasebo",
+      "zh": "佐世保"
+    },
+    "line_group": [
+      "佐世保線",
+      "大村線",
+      "西九州線",
+      "長崎本線",
+      "鹿児島本線"
+    ],
+    "pref": "長崎県",
+    "lat": 33.163932,
+    "lon": 129.725599
+  },
+  "generated_at": "2026-12-22T21:48:09Z",
+  "pois": [
+    {
+      "id": "st00698-001",
+      "category": "convenience",
+      "name": {
+        "ja": "ファミリーマート",
+        "en": "FamilyMart",
+        "zh": "全家便利店"
+      },
+      "desc": {
+        "ja": "ファミリーマートのコンビニエンスストア。駅から約34mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 34 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约34米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 34,
+      "walk_min": 1,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/11006403519",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.1639776,
+      "lon": 129.7259555
+    },
+    {
+      "id": "st00698-002",
+      "category": "police",
+      "name": {
+        "ja": "佐世保警察署佐世保水上警備派出所",
+        "en": "佐世保佐世保水上警備派出所 Police Station",
+        "zh": "佐世保警察署佐世保水上警備派出所"
+      },
+      "desc": {
+        "ja": "駅から約271mにある警察署。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 271 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约271米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往，具体信息以现场为准。"
+      },
+      "distance_m": 271,
+      "walk_min": 4,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423799260",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.163866,
+      "lon": 129.722688
+    },
+    {
+      "id": "st00698-003",
+      "category": "park",
+      "name": {
+        "ja": "ハーフムーンパーク",
+        "en": "ha-fumu-npa-ku",
+        "zh": "Ha-fumu-npa-ku"
+      },
+      "desc": {
+        "ja": "駅から約192mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 192 m from the station, with paths and benches for a rest.",
+        "zh": "距站约192米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 192,
+      "walk_min": 3,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/555185891",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.1631393,
+      "lon": 129.7274272
+    },
+    {
+      "id": "st00698-004",
+      "category": "bank_atm",
+      "name": {
+        "ja": "十八親和銀行佐世保支店・福岡銀行佐世保支店",
+        "en": "十八親和佐世保支店 福冈佐世保支店 Bank",
+        "zh": "十八親和银行佐世保支店・福冈银行佐世保支店"
+      },
+      "desc": {
+        "ja": "十八親和銀行佐世保支店・福岡銀行佐世保支店の支店。駅から約285mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 285 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约285米的银行网点，可办理存款、取款与ATM业务，方便旅途中管理资金，具体信息以现场为准。"
+      },
+      "distance_m": 285,
+      "walk_min": 4,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/639976050",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.1663817,
+      "lon": 129.7246852
+    },
+    {
+      "id": "st00698-005",
+      "category": "bank_atm",
+      "name": {
+        "ja": "十八親和銀行 佐世保本店",
+        "en": "十八親和 佐世保本店 Bank",
+        "zh": "十八親和银行 佐世保本店"
+      },
+      "desc": {
+        "ja": "十八親和銀行 佐世保本店の支店。駅から約972mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 972 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约972米的银行网点，可办理存款、取款与ATM业务，方便旅途中管理资金，具体信息以现场为准。"
+      },
+      "distance_m": 972,
+      "walk_min": 13,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/627484392",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.1715887,
+      "lon": 129.7205563
+    },
+    {
+      "id": "st00698-006",
+      "category": "convenience",
+      "name": {
+        "ja": "セブン-イレブン",
+        "en": "7-Eleven",
+        "zh": "7-11便利店"
+      },
+      "desc": {
+        "ja": "セブン-イレブンのコンビニエンスストア。駅から約143mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 143 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约143米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 143,
+      "walk_min": 2,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/944910750",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.1652156,
+      "lon": 129.7256478
+    },
+    {
+      "id": "st00698-007",
+      "category": "food",
+      "name": {
+        "ja": "ログキット　佐世保駅店",
+        "en": "rogukito　佐世保駅店",
+        "zh": "ログキット　佐世保站店"
+      },
+      "desc": {
+        "ja": "駅から約47mにある飲食店。burger料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業はFr-We 11:00-19:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 47 m from the station. Serves burger cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约47米的餐馆主营burger，适合旅途中用餐，Fr-We 11:00-19:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 47,
+      "walk_min": 1,
+      "hours": "Fr-We 11:00-19:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/11006403518",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.1638594,
+      "lon": 129.726098
+    },
+    {
+      "id": "st00698-008",
+      "category": "food",
+      "name": {
+        "ja": "Little 1/2 (ﾘﾄﾙﾊｰﾌ)",
+        "en": "Little 1/2",
+        "zh": "Little 1/2 (ﾘﾄﾙﾊｰﾌ)"
+      },
+      "desc": {
+        "ja": "駅から約397mにある飲食店。食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 397 m from the station. Handy for a meal between sightseeing.",
+        "zh": "距站约397米的餐馆适合旅途中用餐，菜单与价格以店内展示内容为准，具体信息以现场为准。"
+      },
+      "distance_m": 397,
+      "walk_min": 5,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/4728750989",
+      "tel": "0956227731",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.1667289,
+      "lon": 129.7229418
+    },
+    {
+      "id": "st00698-009",
+      "category": "cafe",
+      "name": {
+        "ja": "JAM COFFEE",
+        "en": "JAM COFFEE",
+        "zh": "JAM COFFEE"
+      },
+      "desc": {
+        "ja": "駅から約298mにあるカフェ。コーヒーや軽食を楽しめ、散策の合間の休憩に向いている。Mo-Su 11:00-18:00（JST）。",
+        "en": "Cafe about 298 m from the station for coffee and light meals between sightseeing.",
+        "zh": "距站约298米的咖啡馆，供应咖啡与简餐，适合歇脚小憩，也可以在此稍作休整，具体信息以现场为准。"
+      },
+      "distance_m": 298,
+      "walk_min": 4,
+      "hours": "Mo-Su 11:00-18:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/13793507001",
+      "tel": "0956-56-3552",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.1663666,
+      "lon": 129.7242614
+    },
+    {
+      "id": "st00698-010",
+      "category": "post_office",
+      "name": {
+        "ja": "佐世保駅前郵便局",
+        "en": "佐世保站前 Post Office",
+        "zh": "佐世保站前邮政局"
+      },
+      "desc": {
+        "ja": "駅から約221mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 221 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约221米的邮局，可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片，具体信息以现场为准。"
+      },
+      "distance_m": 221,
+      "walk_min": 3,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423799338",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.164348,
+      "lon": 129.727924
+    },
+    {
+      "id": "st00698-011",
+      "category": "shopping",
+      "name": {
+        "ja": "NEX Sasebo",
+        "en": "NEX Sasebo",
+        "zh": "NEX Sasebo"
+      },
+      "desc": {
+        "ja": "駅から約1022mにある商業施設。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Shopping mall about 1022 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1022米的商业设施，可购物用餐，也适合挑选纪念品，商品与价格以店内为准。"
+      },
+      "distance_m": 1022,
+      "walk_min": 13,
+      "hours": "Mo-Sa 09:00-20:00; Su 10:00-22:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4467714399",
+      "tel": "011-81-956-50-3510",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.1672539,
+      "lon": 129.715357,
+      "official_url_pending": "https://www.mynavyexchange.com/mobile/store/storeDetails.jsp?storeId=490"
+    },
+    {
+      "id": "st00698-012",
+      "category": "sight",
+      "name": {
+        "ja": "佐世保市博物館島瀬美術センター",
+        "en": "Sasebo City Museum Shimanose Art Center",
+        "zh": "佐世保市博物馆岛濑美术センター"
+      },
+      "desc": {
+        "ja": "駅から約1080mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 1080 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1080米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1080,
+      "walk_min": 14,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423798969",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.172722,
+      "lon": 129.720668,
+      "official_url_pending": "https://www.city.sasebo.lg.jp/kyouiku/simano/"
+    },
+    {
+      "id": "st00698-013",
+      "category": "shopping",
+      "name": {
+        "ja": "Sasebo Commissary (DeCA)",
+        "en": "Sasebo Commissary (DeCA)",
+        "zh": "Sasebo Commissary (DeCA)"
+      },
+      "desc": {
+        "ja": "駅から約1094mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1094 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1094米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1094,
+      "walk_min": 14,
+      "hours": "Sa-Su 10:00-18:00; Mo-Tu, Th-Fr 10:00-19:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4467726999",
+      "tel": "011-81-956-50-3675",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.1678457,
+      "lon": 129.7148139,
+      "official_url_pending": "https://www.commissaries.com/stores/html/store.cfm?dodaac=hqcwac"
+    },
+    {
+      "id": "st00698-014",
+      "category": "public_service",
+      "name": {
+        "ja": "MWR Library & Education Center",
+        "en": "MWR Library & Education Center",
+        "zh": "MWR Library & Education Center"
+      },
+      "desc": {
+        "ja": "駅から約772mにある図書館。手続きや調べ物、休憩に利用できる公共の施設。詳細は現地の案内を参照。",
+        "en": "Library about 772 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约772米的图书馆，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 772,
+      "walk_min": 10,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/12349935523",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.1664025,
+      "lon": 129.7178535
+    },
+    {
+      "id": "st00698-015",
+      "category": "food",
+      "name": {
+        "ja": "◯葉ラーメン",
+        "en": "◯葉ra-men",
+        "zh": "◯葉ラーメン"
+      },
+      "desc": {
+        "ja": "駅から約1335mにある飲食店。ramen料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業はMo-Su 11:00-23:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1335 m from the station. Serves ramen cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1335米的餐馆主营ramen，适合旅途中用餐，Mo-Su 11:00-23:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1335,
+      "walk_min": 17,
+      "hours": "Mo-Su 11:00-23:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/1232230848",
+      "tel": "0956376800",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.1744222,
+      "lon": 129.7186226,
+      "official_url_pending": "https://www.instagram.com/MARUHA_RAMEN/"
+    },
+    {
+      "id": "st00698-016",
+      "category": "medical",
+      "name": {
+        "ja": "センター調剤薬局",
+        "en": "senta-調剤薬局",
+        "zh": "センター調剤薬局"
+      },
+      "desc": {
+        "ja": "駅から約1395mにある薬局。体調を崩した際の受診や薬の購入に対応する。受付はMo-Fr 08:30-18:00, Sa 09:00-13:00（JST）。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 1395 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1395米的药房，Mo-Fr 08:30-18:00, Sa 09:00-13:00（JST），旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1395,
+      "walk_min": 18,
+      "hours": "Mo-Fr 08:30-18:00, Sa 09:00-13:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/1232230839",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.1740354,
+      "lon": 129.7167149
+    },
+    {
+      "id": "st00698-017",
+      "category": "medical",
+      "name": {
+        "ja": "佐世保市総合医療センター",
+        "en": "佐世保市総合医療senta-",
+        "zh": "佐世保市総合医療センター"
+      },
+      "desc": {
+        "ja": "駅から約1364mにある病院。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Hospital about 1364 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1364米的医院，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1364,
+      "walk_min": 18,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/739473091",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.1731163,
+      "lon": 129.7158769
+    },
+    {
+      "id": "st00698-018",
+      "category": "sight",
+      "name": {
+        "ja": "海上自衛隊佐世保史料館",
+        "en": "MSDF Museum",
+        "zh": "海上自衛隊佐世保史料馆"
+      },
+      "desc": {
+        "ja": "駅から約1573mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 1573 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1573米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1573,
+      "walk_min": 20,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423807391",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.1738249,
+      "lon": 129.7135187
+    },
+    {
+      "id": "st00698-019",
+      "category": "police",
+      "name": {
+        "ja": "佐世保警察署京町交番",
+        "en": "佐世保京町交番 Police Station",
+        "zh": "佐世保警察署京町交番"
+      },
+      "desc": {
+        "ja": "駅から約632mにある交番。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 632 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约632米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往，具体信息以现场为准。"
+      },
+      "distance_m": 632,
+      "walk_min": 8,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/530442603",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.1688749,
+      "lon": 129.7222454
+    }
+  ],
+  "coverage": {
+    "poi_count": 19,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 156,
+    "floor_check": {
+      "medical": {
+        "candidates": 14,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 5,
+        "selected": 2
+      },
+      "convenience": {
+        "candidates": 13,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 15,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 7,
+        "selected": 2
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
