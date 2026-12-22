@@ -1,0 +1,595 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00719",
+    "name": {
+      "ja": "大町",
+      "en": "Ōmachi",
+      "zh": "大町"
+    },
+    "line_group": [
+      "富山軌道線支線"
+    ],
+    "pref": "富山県",
+    "lat": 36.67286,
+    "lon": 137.22073
+  },
+  "generated_at": "2026-12-22T21:53:45Z",
+  "pois": [
+    {
+      "id": "st00719-001",
+      "category": "convenience",
+      "name": {
+        "ja": "ファミリーマート",
+        "en": "FamilyMart",
+        "zh": "全家便利店"
+      },
+      "desc": {
+        "ja": "ファミリーマートのコンビニエンスストア。駅から約109mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 109 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约109米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 109,
+      "walk_min": 2,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/5141203525",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 36.6721634,
+      "lon": 137.2215946
+    },
+    {
+      "id": "st00719-002",
+      "category": "post_office",
+      "name": {
+        "ja": "富山小泉郵便局",
+        "en": "Toyama Koizumi Post Office",
+        "zh": "富山小泉邮政局"
+      },
+      "desc": {
+        "ja": "駅から約258mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 258 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约258米的邮局，Mo-Fr 09:00-17:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 258,
+      "walk_min": 4,
+      "hours": "Mo-Fr 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/1420914754",
+      "tel": "+81-76-423-0864",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 36.674943,
+      "lon": 137.219452
+    },
+    {
+      "id": "st00719-003",
+      "category": "public_service",
+      "name": {
+        "ja": "五番町幼稚園地区センター",
+        "en": "五番町幼稚園地区senta-",
+        "zh": "五番町幼稚园地区センター"
+      },
+      "desc": {
+        "ja": "駅から約1632mにあるコミュニティ施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Community centre about 1632 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约1632米的社区设施，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 1632,
+      "walk_min": 21,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/2527967614",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 36.6874793,
+      "lon": 137.2223449
+    },
+    {
+      "id": "st00719-004",
+      "category": "bank_atm",
+      "name": {
+        "ja": "福井銀行",
+        "en": "福井 Bank",
+        "zh": "福井银行"
+      },
+      "desc": {
+        "ja": "福井銀行の支店。駅から約996mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 996 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约996米的银行网点，可办理存款、取款与ATM业务，方便旅途中管理资金，具体信息以现场为准。"
+      },
+      "distance_m": 996,
+      "walk_min": 13,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6695976477",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 36.670168,
+      "lon": 137.2100738
+    },
+    {
+      "id": "st00719-005",
+      "category": "post_office",
+      "name": {
+        "ja": "富山南郵便局",
+        "en": "Toyama Minami Post Office",
+        "zh": "富山南邮政局"
+      },
+      "desc": {
+        "ja": "駅から約914mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 914 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约914米的邮局，Mo-Fr 09:00-17:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 914,
+      "walk_min": 12,
+      "hours": "Mo-Fr 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/12749319254",
+      "tel": "+81-800-0800-111",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 36.6646717,
+      "lon": 137.2198847
+    },
+    {
+      "id": "st00719-006",
+      "category": "police",
+      "name": {
+        "ja": "富山中央警察署中央通り交番",
+        "en": "富山中央警察署中央通ri交番",
+        "zh": "富山中央警察署中央通ri交番"
+      },
+      "desc": {
+        "ja": "駅から約1858mにある交番。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 1858 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约1858米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往。"
+      },
+      "distance_m": 1858,
+      "walk_min": 24,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/199142875",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 36.6894159,
+      "lon": 137.2178956
+    },
+    {
+      "id": "st00719-007",
+      "category": "shopping",
+      "name": {
+        "ja": "アップルサンショウ有沢店",
+        "en": "apurusanshiyou有沢店",
+        "zh": "アップルサンショウ有泽店"
+      },
+      "desc": {
+        "ja": "駅から約1467mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1467 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1467米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1467,
+      "walk_min": 19,
+      "hours": "09:30-24:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/278141780",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 36.6789593,
+      "lon": 137.206138
+    },
+    {
+      "id": "st00719-008",
+      "category": "sight",
+      "name": {
+        "ja": "富山県立近代美術館 (Museum of Modern Art, Toyama)",
+        "en": "Toyama Museum of Modern Art",
+        "zh": "富山县立近代美术馆 (Museum of Modern Art, Toyama)"
+      },
+      "desc": {
+        "ja": "駅から約1078mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 1078 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1078米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1078,
+      "walk_min": 14,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/199752713",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 36.6801544,
+      "lon": 137.2127733
+    },
+    {
+      "id": "st00719-009",
+      "category": "food",
+      "name": {
+        "ja": "サイゼリヤ",
+        "en": "Saizeriya",
+        "zh": "萨莉亚"
+      },
+      "desc": {
+        "ja": "駅から約1139mにある飲食店。italian料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業は11:00-02:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1139 m from the station. Serves italian cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1139米的餐馆主营italian，适合旅途中用餐，11:00-02:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1139,
+      "walk_min": 15,
+      "hours": "11:00-02:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/6167537935",
+      "tel": "076-492-0214",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 36.6639385,
+      "lon": 137.2144626,
+      "official_url_pending": "https://www.saizeriya.co.jp/restaurant/shop_detail.php?cd=216"
+    },
+    {
+      "id": "st00719-010",
+      "category": "sight",
+      "name": {
+        "ja": "富山市科学博物館(Toyama Science Museum)",
+        "en": "Toyama Science Museum",
+        "zh": "富山市科学博物馆(Toyama Science Museum)"
+      },
+      "desc": {
+        "ja": "駅から約1189mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 1189 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1189米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1189,
+      "walk_min": 15,
+      "hours": "Mo-Sa 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/199752772",
+      "tel": "076-491-2123",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 36.6808384,
+      "lon": 137.2118484,
+      "official_url_pending": "https://www.tsm.toyama.toyama.jp/"
+    },
+    {
+      "id": "st00719-011",
+      "category": "shrine_temple",
+      "name": {
+        "ja": "日枝神社",
+        "en": "Hie Shrine",
+        "zh": "日枝神社"
+      },
+      "desc": {
+        "ja": "駅から約1657mにある神社。街なかにありながら落ち着いた雰囲気で、参拝や散策に立ち寄れる。",
+        "en": "Shinto shrine about 1657 m from the station, a quiet stop for prayer or a stroll amid the town.",
+        "zh": "距站约1657米的神社，闹市中保有清静，可参拜或顺路游览，感受当地的信仰与文化。"
+      },
+      "distance_m": 1657,
+      "walk_min": 21,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/relation/2925730",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 36.6865906,
+      "lon": 137.2135121
+    },
+    {
+      "id": "st00719-012",
+      "category": "sight",
+      "name": {
+        "ja": "富山市ガラス美術館",
+        "en": "Toyama Glass Art Museum",
+        "zh": "富山市ガラス美术馆"
+      },
+      "desc": {
+        "ja": "駅から約1798mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。入場は有料。",
+        "en": "Museum about 1798 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1798米的博物馆·美术馆，入场收费，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1798,
+      "walk_min": 23,
+      "hours": "Mo-Tu,Th-Su 09:30-18:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/3769895563",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 36.6883464,
+      "lon": 137.2149413,
+      "official_url_pending": "https://toyama-glass-art-museum.jp/"
+    },
+    {
+      "id": "st00719-013",
+      "category": "sight",
+      "name": {
+        "ja": "TOYAMAキラリ",
+        "en": "TOYAMAkirari",
+        "zh": "TOYAMAキラリ"
+      },
+      "desc": {
+        "ja": "駅から約1798mにあるギャラリー。周辺を代表する見どころの一つで、散策の目的地にしやすい。入場は有料。",
+        "en": "Gallery about 1798 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1798米的画廊，入场收费，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1798,
+      "walk_min": 23,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/199752760",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 36.6883901,
+      "lon": 137.2150967
+    },
+    {
+      "id": "st00719-014",
+      "category": "food",
+      "name": {
+        "ja": "西町大喜本店",
+        "en": "Nishicho Taiki Black Ramen",
+        "zh": "西町大喜本店"
+      },
+      "desc": {
+        "ja": "駅から約1800mにある飲食店。ramen料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業は11:00-20:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1800 m from the station. Serves ramen cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1800米的餐馆主营ramen，适合旅途中用餐，11:00-20:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1800,
+      "walk_min": 23,
+      "hours": "11:00-20:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/5331063445",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 36.6882731,
+      "lon": 137.2145608,
+      "official_url_pending": "https://www.nisicho-taiki.com/"
+    },
+    {
+      "id": "st00719-015",
+      "category": "food",
+      "name": {
+        "ja": "無化調ラーメン エアーストリーム",
+        "en": "無化調ra-men ea-sutori-mu",
+        "zh": "無化調ラーメン エアーストリーム"
+      },
+      "desc": {
+        "ja": "駅から約842mにある飲食店。ramen料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 842 m from the station. Serves ramen cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约842米的餐馆主营ramen，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 842,
+      "walk_min": 11,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/5220865982",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 36.6786419,
+      "lon": 137.2146331
+    },
+    {
+      "id": "st00719-016",
+      "category": "park",
+      "name": {
+        "ja": "城南公園",
+        "en": "Jonan Park",
+        "zh": "城南公园"
+      },
+      "desc": {
+        "ja": "駅から約1130mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1130 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1130米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1130,
+      "walk_min": 15,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/338872042",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 36.6802854,
+      "lon": 137.2120805
+    },
+    {
+      "id": "st00719-017",
+      "category": "medical",
+      "name": {
+        "ja": "セイムス",
+        "en": "Seims",
+        "zh": "Seimusu"
+      },
+      "desc": {
+        "ja": "駅から約1524mにある薬局。体調を崩した際の受診や薬の購入に対応する。受付は09:00-22:00（JST）。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 1524 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1524米的药房，09:00-22:00（JST），旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1524,
+      "walk_min": 20,
+      "hours": "09:00-22:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/278141784",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 36.6789402,
+      "lon": 137.205411
+    },
+    {
+      "id": "st00719-018",
+      "category": "shopping",
+      "name": {
+        "ja": "総曲輪フェリオ",
+        "en": "Ferio Sogawa",
+        "zh": "総曲輪フェリオ"
+      },
+      "desc": {
+        "ja": "駅から約1944mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1944 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1944米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1944,
+      "walk_min": 25,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/2031816725",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 36.6893356,
+      "lon": 137.2134247,
+      "official_url_pending": "https://www.ferio.ne.jp/"
+    },
+    {
+      "id": "st00719-019",
+      "category": "shopping",
+      "name": {
+        "ja": "大和",
+        "en": "Daiwa",
+        "zh": "大和"
+      },
+      "desc": {
+        "ja": "駅から約1961mにある百貨店。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Department store about 1961 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1961米的百货店，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1961,
+      "walk_min": 25,
+      "hours": "10:00-19:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/198882471",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 36.6893959,
+      "lon": 137.2130856,
+      "official_url_pending": "https://www.daiwa-dp.co.jp/toyama/"
+    }
+  ],
+  "coverage": {
+    "poi_count": 19,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 168,
+    "floor_check": {
+      "medical": {
+        "candidates": 13,
+        "selected": 1
+      },
+      "bank_atm": {
+        "candidates": 8,
+        "selected": 1
+      },
+      "convenience": {
+        "candidates": 19,
+        "selected": 1
+      },
+      "post_office": {
+        "candidates": 15,
+        "selected": 2
+      },
+      "police": {
+        "candidates": 3,
+        "selected": 1
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
