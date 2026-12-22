@@ -1,0 +1,173 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00777",
+    "name": {
+      "ja": "萩野",
+      "en": "Hagino",
+      "zh": "萩野"
+    },
+    "line_group": [
+      "室蘭本線"
+    ],
+    "pref": "北海道",
+    "lat": 42.52206,
+    "lon": 141.30714
+  },
+  "generated_at": "2026-12-22T22:13:55Z",
+  "pois": [
+    {
+      "id": "st00777-001",
+      "category": "park",
+      "name": {
+        "ja": "萩野ハマナス公園",
+        "en": "萩野hamanasu公園",
+        "zh": "萩野ハマナス公园"
+      },
+      "desc": {
+        "ja": "駅から約1006mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1006 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1006米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1006,
+      "walk_min": 13,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/949320039",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.5146426,
+      "lon": 141.3001096
+    },
+    {
+      "id": "st00777-002",
+      "category": "convenience",
+      "name": {
+        "ja": "セイコーマート",
+        "en": "Seicomart",
+        "zh": "セイコーマート便利店"
+      },
+      "desc": {
+        "ja": "セイコーマートのコンビニエンスストア。駅から約1068mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 1068 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约1068米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 1068,
+      "walk_min": 14,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/11919584341",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.5254276,
+      "lon": 141.2949405
+    },
+    {
+      "id": "st00777-003",
+      "category": "convenience",
+      "name": {
+        "ja": "ローソン",
+        "en": "LAWSON",
+        "zh": "罗森"
+      },
+      "desc": {
+        "ja": "ローソンのコンビニエンスストア。駅から約1420mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 1420 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约1420米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 1420,
+      "walk_min": 18,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/4326382171",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.5285616,
+      "lon": 141.3220499
+    },
+    {
+      "id": "st00777-004",
+      "category": "park",
+      "name": {
+        "ja": "萩の里自然公園",
+        "en": "萩no里自然公園",
+        "zh": "萩no里自然公園"
+      },
+      "desc": {
+        "ja": "駅から約1458mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1458 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1458米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1458,
+      "walk_min": 19,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/627900022",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.5340133,
+      "lon": 141.2998187
+    }
+  ],
+  "coverage": {
+    "poi_count": 4,
+    "radius_m": 2000,
+    "confidence": "medium",
+    "gaps": [
+      "2公里圈内未检索到医疗机构候选",
+      "2公里圈内未检索到银行/ATM候选",
+      "2公里圈内未检索到邮局候选",
+      "2公里圈内未检索到警察设施候选",
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 8,
+    "floor_check": {
+      "medical": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "bank_atm": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "convenience": {
+        "candidates": 2,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "police": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}

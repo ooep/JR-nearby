@@ -1,0 +1,517 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00773",
+    "name": {
+      "ja": "青葉",
+      "en": "Aoba",
+      "zh": "青葉"
+    },
+    "line_group": [
+      "室蘭本線"
+    ],
+    "pref": "北海道",
+    "lat": 42.6306,
+    "lon": 141.57011
+  },
+  "generated_at": "2026-12-22T22:13:54Z",
+  "pois": [
+    {
+      "id": "st00773-001",
+      "category": "convenience",
+      "name": {
+        "ja": "セブン-イレブン",
+        "en": "7-Eleven",
+        "zh": "7-11便利店"
+      },
+      "desc": {
+        "ja": "セブン-イレブンのコンビニエンスストア。駅から約347mの場所にあり、24時間営業。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 347 m from the station. open 24 hours. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约347米的便利店，全天24小时营业，可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 347,
+      "walk_min": 5,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/1351158304",
+      "tel": "+81-144-73-3732",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6291233,
+      "lon": 141.5738397,
+      "official_url_pending": "https://www.sej.co.jp/"
+    },
+    {
+      "id": "st00773-002",
+      "category": "park",
+      "name": {
+        "ja": "北光町未来の森公園",
+        "en": "北光町未来no森公園",
+        "zh": "北光町未来no森公園"
+      },
+      "desc": {
+        "ja": "駅から約978mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 978 m from the station, with paths and benches for a rest.",
+        "zh": "距站约978米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 978,
+      "walk_min": 13,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/896029454",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6358341,
+      "lon": 141.5797116
+    },
+    {
+      "id": "st00773-003",
+      "category": "shopping",
+      "name": {
+        "ja": "ディスカウントストア　トライアル大成店",
+        "en": "deisukauntosutoa　toraiaru大成店",
+        "zh": "ディスカウントストア　トライアル大成店"
+      },
+      "desc": {
+        "ja": "駅から約713mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 713 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约713米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 713,
+      "walk_min": 9,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/430375105",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6262902,
+      "lon": 141.5765664
+    },
+    {
+      "id": "st00773-004",
+      "category": "park",
+      "name": {
+        "ja": "こばと",
+        "en": "kobato",
+        "zh": "Kobato"
+      },
+      "desc": {
+        "ja": "駅から約1327mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1327 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1327米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1327,
+      "walk_min": 17,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/334269909",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6405052,
+      "lon": 141.5791612
+    },
+    {
+      "id": "st00773-005",
+      "category": "medical",
+      "name": {
+        "ja": "マリン薬局",
+        "en": "marin薬局",
+        "zh": "マリン薬局"
+      },
+      "desc": {
+        "ja": "駅から約800mにある薬局。体調を崩した際の受診や薬の購入に対応する。受付はMo-Fr 09:00-17:00; Sa 09:00-12:30; Su, PH off（JST）。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 800 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约800米的药房，Mo-Fr 09:00-17:00, Sa 09:00-12:30, Su, PH off（JST），旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 800,
+      "walk_min": 10,
+      "hours": "Mo-Fr 09:00-17:00; Sa 09:00-12:30; Su, PH off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/987453056",
+      "tel": "+81-144-71-2061",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6235881,
+      "lon": 141.5679286,
+      "official_url_pending": "https://www.ost-japan.com/"
+    },
+    {
+      "id": "st00773-006",
+      "category": "shopping",
+      "name": {
+        "ja": "フードD",
+        "en": "fu-doD",
+        "zh": "フードD"
+      },
+      "desc": {
+        "ja": "駅から約766mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 766 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约766米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 766,
+      "walk_min": 10,
+      "hours": "Mo-Su 09:30-21:50 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/1380625218",
+      "tel": "+81-144-74-1741",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6373266,
+      "lon": 141.568084,
+      "official_url_pending": "https://www.food-d.jp/shop/miyama.php"
+    },
+    {
+      "id": "st00773-007",
+      "category": "shopping",
+      "name": {
+        "ja": "プロノ",
+        "en": "purono",
+        "zh": "Purono"
+      },
+      "desc": {
+        "ja": "駅から約1867mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1867 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1867米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1867,
+      "walk_min": 24,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/430371906",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6282344,
+      "lon": 141.5927038
+    },
+    {
+      "id": "st00773-008",
+      "category": "food",
+      "name": {
+        "ja": "はま寿司",
+        "en": "Hamasushi",
+        "zh": "Hama寿司"
+      },
+      "desc": {
+        "ja": "駅から約1357mにある飲食店。sushi料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業はMo-Fr 11:00-24:00; Sa, Su, PH 10:00-24:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1357 m from the station. Serves sushi cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1357米的餐馆主营sushi，适合旅途中用餐，Mo-Fr 11:00-24:00, Sa, Su, PH 10:00-24:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1357,
+      "walk_min": 17,
+      "hours": "Mo-Fr 11:00-24:00; Sa, Su, PH 10:00-24:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/986936221",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6209798,
+      "lon": 141.5599008,
+      "official_url_pending": "https://www.hama-sushi.co.jp/"
+    },
+    {
+      "id": "st00773-009",
+      "category": "medical",
+      "name": {
+        "ja": "タカダ薬局",
+        "en": "takada薬局",
+        "zh": "タカダ薬局"
+      },
+      "desc": {
+        "ja": "駅から約1061mにある薬局。体調を崩した際の受診や薬の購入に対応する。受付はMo-Fr 08:30-17:30; Sa 08:30-12:30; Su, PH off（JST）。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 1061 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1061米的药房，Mo-Fr 08:30-17:30, Sa 08:30-12:30, Su, PH off（JST），旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1061,
+      "walk_min": 14,
+      "hours": "Mo-Fr 08:30-17:30; Sa 08:30-12:30; Su, PH off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/986935938",
+      "tel": "+81-144-76-6500",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6230452,
+      "lon": 141.5621933,
+      "official_url_pending": "https://www.sowell-pharmacy.co.jp/"
+    },
+    {
+      "id": "st00773-010",
+      "category": "bank_atm",
+      "name": {
+        "ja": "セブン銀行",
+        "en": "Seven Bank",
+        "zh": "セブン银行"
+      },
+      "desc": {
+        "ja": "セブン銀行のATM。駅から約348mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 348 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约348米的银行网点，可办理存款、取款与ATM业务，方便旅途中管理资金，具体信息以现场为准。"
+      },
+      "distance_m": 348,
+      "walk_min": 5,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/12500376901",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6291385,
+      "lon": 141.5738776
+    },
+    {
+      "id": "st00773-011",
+      "category": "post_office",
+      "name": {
+        "ja": "ヤマト運輸",
+        "en": "yamato運輸",
+        "zh": "ヤマト運輸"
+      },
+      "desc": {
+        "ja": "駅から約1523mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Su, PH 08:00-20:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 1523 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约1523米的邮局，Mo-Su, PH 08:00-20:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 1523,
+      "walk_min": 20,
+      "hours": "Mo-Su, PH 08:00-20:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/985832010",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6200711,
+      "lon": 141.5582007,
+      "official_url_pending": "https://www.kuronekoyamato.co.jp/"
+    },
+    {
+      "id": "st00773-012",
+      "category": "convenience",
+      "name": {
+        "ja": "セイコーマート",
+        "en": "Seicomart",
+        "zh": "セイコーマート便利店"
+      },
+      "desc": {
+        "ja": "セイコーマートのコンビニエンスストア。駅から約1535mの場所にあり、Mo-Su 06:00-24:00; PH 06:00-24:00（JST）。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 1535 m from the station. Mo-Su 06:00-24:00, PH 06:00-24:00 (JST). Stocks meals, drinks and dail.",
+        "zh": "距站约1535米的便利店，Mo-Su 06:00-24:00, PH 06:00-24:00（JST），可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 1535,
+      "walk_min": 20,
+      "hours": "Mo-Su 06:00-24:00; PH 06:00-24:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/986936101",
+      "tel": "+81-144-76-7211",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6215646,
+      "lon": 141.5559179,
+      "official_url_pending": "https://www.seicomart.co.jp/"
+    },
+    {
+      "id": "st00773-013",
+      "category": "bank_atm",
+      "name": {
+        "ja": "ゆうちょ銀行",
+        "en": "Japan Post Bank",
+        "zh": "邮储银行"
+      },
+      "desc": {
+        "ja": "ゆうちょ銀行の支店。駅から約1556mにあり、預け入れ・引き出しやATMの利用に対応する。窓口はMo-Fr 09:00-16:00; Sa off; Su off; PH off（JST）。",
+        "en": "Bank about 1556 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约1556米的银行网点，Mo-Fr 09:00-16:00, Sa off, Su off, PH off（JST），可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 1556,
+      "walk_min": 20,
+      "hours": "Mo-Fr 09:00-16:00; Sa off; Su off; PH off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/12466336938",
+      "tel": "+81-144-73-7355",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6217152,
+      "lon": 141.5554146,
+      "official_url_pending": "https://www.jp-bank.japanpost.jp/"
+    },
+    {
+      "id": "st00773-014",
+      "category": "post_office",
+      "name": {
+        "ja": "苫小牧本町郵便局",
+        "en": "苫小牧本町 Post Office",
+        "zh": "苫小牧本町邮政局"
+      },
+      "desc": {
+        "ja": "駅から約1951mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 1951 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约1951米的邮局，Mo-Fr 09:00-17:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 1951,
+      "walk_min": 25,
+      "hours": "Mo-Fr 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/556195678",
+      "tel": "0144-34-3942",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6288039,
+      "lon": 141.5938359,
+      "official_url_pending": "https://www.japanpost.jp/"
+    },
+    {
+      "id": "st00773-015",
+      "category": "food",
+      "name": {
+        "ja": "すき家",
+        "en": "Sukiya",
+        "zh": "食其家"
+      },
+      "desc": {
+        "ja": "駅から約1397mにある飲食店。beef_bowl料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業は24時間営業。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1397 m from the station. Serves beef_bowl cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1397米的餐馆主营beef_bowl，适合旅途中用餐，全天24小时营业，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1397,
+      "walk_min": 18,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/986936224",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6208305,
+      "lon": 141.559366,
+      "official_url_pending": "https://www.sukiya.jp/"
+    },
+    {
+      "id": "st00773-016",
+      "category": "food",
+      "name": {
+        "ja": "一休そば 総本店",
+        "en": "一休soba 総本店",
+        "zh": "一休soba 総本店"
+      },
+      "desc": {
+        "ja": "駅から約1883mにある飲食店。soba料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業はMo-Su 11:00-15:30,16:30-20:30; We[2] off（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1883 m from the station. Serves soba cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1883米的餐馆主营soba，适合旅途中用餐，Mo-Su 11:00-15:30, 16:30-20:30, We[2] off（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1883,
+      "walk_min": 24,
+      "hours": "Mo-Su 11:00-15:30,16:30-20:30; We[2] off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/985832047",
+      "tel": "+81-144-76-0193",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6191549,
+      "lon": 141.553155,
+      "official_url_pending": "http://www.ikkyu-soba.co.jp/"
+    }
+  ],
+  "coverage": {
+    "poi_count": 16,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到警察设施候选",
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 70,
+    "floor_check": {
+      "medical": {
+        "candidates": 14,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 6,
+        "selected": 2
+      },
+      "convenience": {
+        "candidates": 7,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 3,
+        "selected": 2
+      },
+      "police": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}

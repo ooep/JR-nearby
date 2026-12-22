@@ -1,0 +1,401 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00775",
+    "name": {
+      "ja": "錦岡",
+      "en": "Nishikioka",
+      "zh": "錦冈"
+    },
+    "line_group": [
+      "室蘭本線"
+    ],
+    "pref": "北海道",
+    "lat": 42.60273,
+    "lon": 141.48777
+  },
+  "generated_at": "2026-12-22T22:13:55Z",
+  "pois": [
+    {
+      "id": "st00775-001",
+      "category": "park",
+      "name": {
+        "ja": "オーシャンヒルズ2号公園",
+        "en": "o-shiyanhiruzu2号公園",
+        "zh": "オーシャンヒルズ2号公园"
+      },
+      "desc": {
+        "ja": "駅から約1560mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1560 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1560米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1560,
+      "walk_min": 20,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1346550530",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6152815,
+      "lon": 141.4792543
+    },
+    {
+      "id": "st00775-002",
+      "category": "convenience",
+      "name": {
+        "ja": "セブン-イレブン",
+        "en": "7-Eleven",
+        "zh": "7-11便利店"
+      },
+      "desc": {
+        "ja": "セブン-イレブンのコンビニエンスストア。駅から約666mの場所にあり、24時間営業。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 666 m from the station. open 24 hours. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约666米的便利店，全天24小时营业，可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 666,
+      "walk_min": 9,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/974070009",
+      "tel": "+81-144-68-7712",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.607108,
+      "lon": 141.4822159,
+      "official_url_pending": "https://www.sej.co.jp/"
+    },
+    {
+      "id": "st00775-003",
+      "category": "shopping",
+      "name": {
+        "ja": "スーパーアークス",
+        "en": "Super Arcs",
+        "zh": "Su-pa-a-kusu"
+      },
+      "desc": {
+        "ja": "駅から約740mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 740 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约740米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 740,
+      "walk_min": 10,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/828475223",
+      "tel": "+81-144-61-6700",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6084004,
+      "lon": 141.4830367,
+      "official_url_pending": "https://www.arcs-g.co.jp/"
+    },
+    {
+      "id": "st00775-004",
+      "category": "medical",
+      "name": {
+        "ja": "ツルハドラッグ",
+        "en": "Tsuruha",
+        "zh": "Tsuruhadoragu"
+      },
+      "desc": {
+        "ja": "駅から約752mにある薬局。体調を崩した際の受診や薬の購入に対応する。受付はMo-Su 09:00-22:00; PH 09:00-22:00（JST）。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 752 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约752米的药房，Mo-Su 09:00-22:00, PH 09:00-22:00（JST），旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 752,
+      "walk_min": 10,
+      "hours": "Mo-Su 09:00-22:00; PH 09:00-22:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/828475221",
+      "tel": "+81-144-67-6588",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6090625,
+      "lon": 141.484536,
+      "official_url_pending": "https://www.tsuruha.co.jp/"
+    },
+    {
+      "id": "st00775-005",
+      "category": "bank_atm",
+      "name": {
+        "ja": "苫小牧信用金庫",
+        "en": "苫小牧 Credit Union",
+        "zh": "苫小牧信用金庫"
+      },
+      "desc": {
+        "ja": "苫小牧信用金庫の支店。駅から約866mにあり、預け入れ・引き出しやATMの利用に対応する。窓口はMo-Fr 09:00-12:30, 13:30-15:00; Sa off; Su off; PH off（JST）。",
+        "en": "Bank about 866 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约866米的银行网点，Mo-Fr 09:00-12:30, 13:30-15:00, Sa off, Su off, PH off（JST），可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 866,
+      "walk_min": 11,
+      "hours": "Mo-Fr 09:00-12:30, 13:30-15:00; Sa off; Su off; PH off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/976036354",
+      "tel": "+81-144-67-5311",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6101759,
+      "lon": 141.490854,
+      "official_url_pending": "https://www.shinkin.co.jp/tomashin/"
+    },
+    {
+      "id": "st00775-006",
+      "category": "shopping",
+      "name": {
+        "ja": "ドリームショップ錦西",
+        "en": "dori-mushiyopu錦西",
+        "zh": "ドリームショップ錦西"
+      },
+      "desc": {
+        "ja": "駅から約954mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 954 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约954米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 954,
+      "walk_min": 12,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/5539053921",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6048683,
+      "lon": 141.4764756
+    },
+    {
+      "id": "st00775-007",
+      "category": "food",
+      "name": {
+        "ja": "ラーメン　たちばな",
+        "en": "ra-men　tachibana",
+        "zh": "Ra-men Tachibana"
+      },
+      "desc": {
+        "ja": "駅から約972mにある飲食店。食事ができ、旅の合間の休憩にも使いやすい。営業はWe-Su 09:00-14:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 972 m from the station. Handy for a meal between sightseeing.",
+        "zh": "距站约972米的餐馆适合旅途中用餐，We-Su 09:00-14:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 972,
+      "walk_min": 13,
+      "hours": "We-Su 09:00-14:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/5536967823",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6042838,
+      "lon": 141.4760862
+    },
+    {
+      "id": "st00775-008",
+      "category": "medical",
+      "name": {
+        "ja": "うしろ木クリニック",
+        "en": "ushiro木kuriniku",
+        "zh": "Ushiro木kuriniku"
+      },
+      "desc": {
+        "ja": "駅から約978mにある病院。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Hospital about 978 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约978米的医院，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 978,
+      "walk_min": 13,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/5539102521",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6039866,
+      "lon": 141.4759413
+    },
+    {
+      "id": "st00775-009",
+      "category": "post_office",
+      "name": {
+        "ja": "錦岡郵便局",
+        "en": "Nishikioka Post office",
+        "zh": "錦冈邮政局"
+      },
+      "desc": {
+        "ja": "駅から約1007mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00; Sa off; Su off; PH off（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 1007 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约1007米的邮局，Mo-Fr 09:00-17:00, Sa off, Su off, PH off（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 1007,
+      "walk_min": 13,
+      "hours": "Mo-Fr 09:00-17:00; Sa off; Su off; PH off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/976036233",
+      "tel": "+81-144-67-0600",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.610402,
+      "lon": 141.4943151,
+      "official_url_pending": "https://www.post.japanpost.jp/index.html"
+    },
+    {
+      "id": "st00775-010",
+      "category": "bank_atm",
+      "name": {
+        "ja": "ゆうちょ銀行",
+        "en": "Japan Post Bank",
+        "zh": "邮储银行"
+      },
+      "desc": {
+        "ja": "ゆうちょ銀行の支店。駅から約1010mにあり、預け入れ・引き出しやATMの利用に対応する。窓口はMo-Fr 09:00-16:00; Sa off; Su off; PH off（JST）。",
+        "en": "Bank about 1010 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约1010米的银行网点，Mo-Fr 09:00-16:00, Sa off, Su off, PH off（JST），可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 1010,
+      "walk_min": 13,
+      "hours": "Mo-Fr 09:00-16:00; Sa off; Su off; PH off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/12397138200",
+      "tel": "+81-144-67-0600",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6103701,
+      "lon": 141.4944406,
+      "official_url_pending": "https://www.jp-bank.japanpost.jp/"
+    },
+    {
+      "id": "st00775-011",
+      "category": "police",
+      "name": {
+        "ja": "錦岡交番",
+        "en": "錦冈 Police Box",
+        "zh": "錦冈交番"
+      },
+      "desc": {
+        "ja": "駅から約1116mにある交番。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 1116 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约1116米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往。"
+      },
+      "distance_m": 1116,
+      "walk_min": 14,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/976036243",
+      "tel": "+81-144-67-0031",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6114264,
+      "lon": 141.494576,
+      "official_url_pending": "https://www.police.pref.hokkaido.lg.jp/00ps/tomakomai-syo/index.html"
+    },
+    {
+      "id": "st00775-012",
+      "category": "convenience",
+      "name": {
+        "ja": "セイコーマート",
+        "en": "Seicomart",
+        "zh": "セイコーマート便利店"
+      },
+      "desc": {
+        "ja": "セイコーマートのコンビニエンスストア。駅から約1164mの場所にあり、Mo-Su 06:00-23:00; PH 06:00-23:00（JST）。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 1164 m from the station. Mo-Su 06:00-23:00, PH 06:00-23:00 (JST). Stocks meals, drinks and dail.",
+        "zh": "距站约1164米的便利店，Mo-Su 06:00-23:00, PH 06:00-23:00（JST），可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 1164,
+      "walk_min": 15,
+      "hours": "Mo-Su 06:00-23:00; PH 06:00-23:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/975226514",
+      "tel": "+81-144-84-7752",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.6122208,
+      "lon": 141.4937789,
+      "official_url_pending": "https://www.seicomart.co.jp/"
+    }
+  ],
+  "coverage": {
+    "poi_count": 12,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 34,
+    "floor_check": {
+      "medical": {
+        "candidates": 3,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 2,
+        "selected": 2
+      },
+      "convenience": {
+        "candidates": 6,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 1,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 1,
+        "selected": 1
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
