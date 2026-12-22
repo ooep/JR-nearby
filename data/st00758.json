@@ -1,0 +1,540 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00758",
+    "name": {
+      "ja": "白石",
+      "en": "Shiroishi",
+      "zh": "白石"
+    },
+    "line_group": [
+      "東北本線"
+    ],
+    "pref": "宮城県",
+    "lat": 38.00304,
+    "lon": 140.6264
+  },
+  "generated_at": "2026-12-22T22:07:52Z",
+  "pois": [
+    {
+      "id": "st00758-001",
+      "category": "convenience",
+      "name": {
+        "ja": "ファミリーマート 白石駅前店",
+        "en": "FamilyMart",
+        "zh": "ファミリーマート 白石站前店"
+      },
+      "desc": {
+        "ja": "ファミリーマート 白石駅前店のコンビニエンスストア。駅から約50mの場所にあり、24時間営業。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 50 m from the station. open 24 hours. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约50米的便利店，全天24小时营业，可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 50,
+      "walk_min": 1,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/8221224119",
+      "tel": "+81 224 22 1023",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 38.0030264,
+      "lon": 140.6258345,
+      "official_url_pending": "http://family.co.jq"
+    },
+    {
+      "id": "st00758-002",
+      "category": "police",
+      "name": {
+        "ja": "白石警察署",
+        "en": "Shiroishi Police Station",
+        "zh": "白石警察署"
+      },
+      "desc": {
+        "ja": "駅から約1993mにある警察署。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 1993 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约1993米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往。"
+      },
+      "distance_m": 1993,
+      "walk_min": 25,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/4741184928",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 37.9870755,
+      "lon": 140.616062
+    },
+    {
+      "id": "st00758-003",
+      "category": "park",
+      "name": {
+        "ja": "白石中央公園",
+        "en": "Shiroishi Central Park",
+        "zh": "白石中央公园"
+      },
+      "desc": {
+        "ja": "駅から約405mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 405 m from the station, with paths and benches for a rest.",
+        "zh": "距站约405米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 405,
+      "walk_min": 6,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1044605539",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 38.0002041,
+      "lon": 140.6234992
+    },
+    {
+      "id": "st00758-004",
+      "category": "food",
+      "name": {
+        "ja": "東天閣",
+        "en": "Toutenkaku",
+        "zh": "东天阁"
+      },
+      "desc": {
+        "ja": "駅から約256mにある飲食店。chinese料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 256 m from the station. Serves chinese cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约256米的餐馆主营chinese，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 256,
+      "walk_min": 4,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/4732058627",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 38.0016263,
+      "lon": 140.6240979,
+      "official_url_pending": "http://toutenkaku.co.jp"
+    },
+    {
+      "id": "st00758-005",
+      "category": "bank_atm",
+      "name": {
+        "ja": "七十七銀行 白石支店",
+        "en": "77Bank Shiroishi Branch",
+        "zh": "七十七银行 白石支店"
+      },
+      "desc": {
+        "ja": "七十七銀行 白石支店の支店。駅から約333mにあり、預け入れ・引き出しやATMの利用に対応する。窓口はMo-Fr 09:00-15:00（JST）。",
+        "en": "Bank about 333 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约333米的银行网点，Mo-Fr 09:00-15:00（JST），可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 333,
+      "walk_min": 5,
+      "hours": "Mo-Fr 09:00-15:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4732058632",
+      "tel": "+81 224 25 3131",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 38.0040187,
+      "lon": 140.6228129
+    },
+    {
+      "id": "st00758-006",
+      "category": "bank_atm",
+      "name": {
+        "ja": "仙台銀行 白石支店",
+        "en": "Sendai Bank Shiroishi Branch",
+        "zh": "仙台银行 白石支店"
+      },
+      "desc": {
+        "ja": "仙台銀行 白石支店の支店。駅から約338mにあり、預け入れ・引き出しやATMの利用に対応する。窓口はMo-Fr 09:00-15:00（JST）。",
+        "en": "Bank about 338 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约338米的银行网点，Mo-Fr 09:00-15:00（JST），可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 338,
+      "walk_min": 5,
+      "hours": "Mo-Fr 09:00-15:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4732044034",
+      "tel": "+81 224 25 5211",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 38.0029845,
+      "lon": 140.6225441
+    },
+    {
+      "id": "st00758-007",
+      "category": "food",
+      "name": {
+        "ja": "しんしん亭",
+        "en": "Shinshintei",
+        "zh": "Shinshin亭"
+      },
+      "desc": {
+        "ja": "駅から約110mにある飲食店。食事ができ、旅の合間の休憩にも使いやすい。営業はMo-Fr 17:30-22:00; Sa-Su 17:30-21:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 110 m from the station. Handy for a meal between sightseeing.",
+        "zh": "距站约110米的餐馆适合旅途中用餐，Mo-Fr 17:30-22:00, Sa-Su 17:30-21:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 110,
+      "walk_min": 2,
+      "hours": "Mo-Fr 17:30-22:00; Sa-Su 17:30-21:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4732044022",
+      "tel": "+81 224 22 1455",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 38.0040247,
+      "lon": 140.626276
+    },
+    {
+      "id": "st00758-008",
+      "category": "public_service",
+      "name": {
+        "ja": "白石市役所",
+        "en": "Shiroishi City Hall",
+        "zh": "白石市役所"
+      },
+      "desc": {
+        "ja": "駅から約570mにある役所・行政施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Civic office about 570 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约570米的行政机构，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 570,
+      "walk_min": 8,
+      "hours": "Mo-Fr 08:30-17:15; Dec 29-Jan 03 off; PH off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/602893854",
+      "tel": "+81 224 22 1300",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 38.0024215,
+      "lon": 140.6199429,
+      "official_url_pending": "https://www.city.shiroishi.miyagi.jp/"
+    },
+    {
+      "id": "st00758-009",
+      "category": "medical",
+      "name": {
+        "ja": "えんどうクリニック",
+        "en": "Endo Clinic",
+        "zh": "Endoukuriniku"
+      },
+      "desc": {
+        "ja": "駅から約183mにあるクリニック。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Clinic about 183 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约183米的诊所，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 183,
+      "walk_min": 3,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/5114996438",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 38.0015511,
+      "lon": 140.6255167
+    },
+    {
+      "id": "st00758-010",
+      "category": "post_office",
+      "name": {
+        "ja": "白石郵便局",
+        "en": "Shiroishi Post Office",
+        "zh": "白石邮政局"
+      },
+      "desc": {
+        "ja": "駅から約613mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-18:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 613 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约613米的邮局，Mo-Fr 09:00-18:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 613,
+      "walk_min": 8,
+      "hours": "Mo-Fr 09:00-18:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4734065932",
+      "tel": "+81 570 943 198",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 38.0059146,
+      "lon": 140.620433
+    },
+    {
+      "id": "st00758-011",
+      "category": "shopping",
+      "name": {
+        "ja": "焼きたてのパン サンポーラン",
+        "en": "焼kitatenopan sanpo-ran",
+        "zh": "焼kitatenopan Sanpo-ran"
+      },
+      "desc": {
+        "ja": "駅から約334mにあるベーカリー。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Bakery about 334 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约334米的面包店，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 334,
+      "walk_min": 5,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/8221281626",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 38.0060442,
+      "lon": 140.6263254
+    },
+    {
+      "id": "st00758-012",
+      "category": "convenience",
+      "name": {
+        "ja": "セブン-イレブン",
+        "en": "7-Eleven",
+        "zh": "7-11便利店"
+      },
+      "desc": {
+        "ja": "セブン-イレブンのコンビニエンスストア。駅から約679mの場所にあり、24時間営業。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 679 m from the station. open 24 hours. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约679米的便利店，全天24小时营业，可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 679,
+      "walk_min": 9,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4737938830",
+      "tel": "+81 224 24 5701",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 37.9970495,
+      "lon": 140.6278928
+    },
+    {
+      "id": "st00758-013",
+      "category": "shopping",
+      "name": {
+        "ja": "マイショップシマヌキ",
+        "en": "maishiyopushimanuki",
+        "zh": "Maishiyopushimanuki"
+      },
+      "desc": {
+        "ja": "駅から約375mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 375 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约375米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 375,
+      "walk_min": 5,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/5116773337",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 38.0019576,
+      "lon": 140.6304582
+    },
+    {
+      "id": "st00758-014",
+      "category": "food",
+      "name": {
+        "ja": "平禄寿司",
+        "en": "Heiroku Sushi Shiroishi Branch",
+        "zh": "平禄寿司"
+      },
+      "desc": {
+        "ja": "駅から約1347mにある飲食店。sushi料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業はMo-Su 11:00-22:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1347 m from the station. Serves sushi cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1347米的餐馆主营sushi，适合旅途中用餐，Mo-Su 11:00-22:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1347,
+      "walk_min": 17,
+      "hours": "Mo-Su 11:00-22:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4737938843",
+      "tel": "+81 224 22 5631",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 38.0010564,
+      "lon": 140.6112349,
+      "official_url_pending": "https://www.heiroku.jp/store/miyagi-shiroishi/"
+    },
+    {
+      "id": "st00758-015",
+      "category": "post_office",
+      "name": {
+        "ja": "白石北簡易郵便局",
+        "en": "Shiroishi Kita SummaryPost Office",
+        "zh": "白石北簡易邮政局"
+      },
+      "desc": {
+        "ja": "駅から約1476mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-16:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 1476 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约1476米的邮局，Mo-Fr 09:00-16:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 1476,
+      "walk_min": 19,
+      "hours": "Mo-Fr 09:00-16:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/8213390124",
+      "tel": "+81 224 26 3167",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 38.0154823,
+      "lon": 140.6205296,
+      "official_url_pending": "http://japanpost.jp"
+    },
+    {
+      "id": "st00758-016",
+      "category": "medical",
+      "name": {
+        "ja": "公立刈田綜合病院",
+        "en": "Katta Public General Hospital",
+        "zh": "公立刈田綜合病院"
+      },
+      "desc": {
+        "ja": "駅から約1778mにある病院。体調を崩した際の受診や薬の購入に対応する。受付はMo-Fr 08:25-11:30,13:00-15:30（JST）。旅先でも頼れる医療施設。",
+        "en": "Hospital about 1778 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1778米的医院，Mo-Fr 08:25-11:30, 13:00-15:30（JST），旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1778,
+      "walk_min": 23,
+      "hours": "Mo-Fr 08:25-11:30,13:00-15:30 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/8213428517",
+      "tel": "+81 224 25 2145",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 38.0117771,
+      "lon": 140.6094082,
+      "official_url_pending": "https://www.katta-hosp.jp/"
+    },
+    {
+      "id": "st00758-017",
+      "category": "shopping",
+      "name": {
+        "ja": "ヤマザワ 白石北店",
+        "en": "Yamazawa",
+        "zh": "ヤマザワ 白石北店"
+      },
+      "desc": {
+        "ja": "駅から約1988mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1988 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1988米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1988,
+      "walk_min": 25,
+      "hours": "Mo-Su 09:30-22:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/8212233728",
+      "tel": "+81 224 22 1811",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 38.0208114,
+      "lon": 140.623964,
+      "official_url_pending": "https://yamazawa.co.jp/"
+    }
+  ],
+  "coverage": {
+    "poi_count": 17,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 268,
+    "floor_check": {
+      "medical": {
+        "candidates": 42,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 6,
+        "selected": 2
+      },
+      "convenience": {
+        "candidates": 15,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 5,
+        "selected": 2
+      },
+      "police": {
+        "candidates": 2,
+        "selected": 1
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
