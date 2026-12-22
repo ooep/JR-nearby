@@ -1,0 +1,599 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00739",
+    "name": {
+      "ja": "帯広",
+      "en": "Obihiro",
+      "zh": "帯广"
+    },
+    "line_group": [
+      "根室本線",
+      "石勝線"
+    ],
+    "pref": "北海道",
+    "lat": 42.91806,
+    "lon": 143.20199
+  },
+  "generated_at": "2026-12-22T21:59:23Z",
+  "pois": [
+    {
+      "id": "st00739-001",
+      "category": "bank_atm",
+      "name": {
+        "ja": "北洋銀行",
+        "en": "North Pacific Bank",
+        "zh": "北洋银行"
+      },
+      "desc": {
+        "ja": "北洋銀行の支店。駅から約95mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 95 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约95米的银行网点，可办理存款、取款与ATM业务，方便旅途中管理资金，具体信息以现场为准。"
+      },
+      "distance_m": 95,
+      "walk_min": 2,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/327016568",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9179423,
+      "lon": 143.2031461,
+      "official_url_pending": "https://www.hokuyobank.co.jp/"
+    },
+    {
+      "id": "st00739-002",
+      "category": "public_service",
+      "name": {
+        "ja": "帯広市図書館",
+        "en": "Obihiro City Library",
+        "zh": "帯广市图书馆"
+      },
+      "desc": {
+        "ja": "駅から約168mにある図書館。手続きや調べ物、休憩に利用できる公共の施設。詳細は現地の案内を参照。",
+        "en": "Library about 168 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约168米的图书馆，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 168,
+      "walk_min": 3,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/252858876",
+      "tel": "+81-155-22-4700",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.916551,
+      "lon": 143.2021156,
+      "official_url_pending": "https://www.lib-obihiro.jp/"
+    },
+    {
+      "id": "st00739-003",
+      "category": "convenience",
+      "name": {
+        "ja": "セイコーマート",
+        "en": "Seicomart",
+        "zh": "セイコーマート便利店"
+      },
+      "desc": {
+        "ja": "セイコーマートのコンビニエンスストア。駅から約172mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 172 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约172米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 172,
+      "walk_min": 3,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/545721604",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9189425,
+      "lon": 143.2037178,
+      "official_url_pending": "https://www.seicomart.co.jp/"
+    },
+    {
+      "id": "st00739-004",
+      "category": "food",
+      "name": {
+        "ja": "ひげちゃん",
+        "en": "higechiyan",
+        "zh": "Higechiyan"
+      },
+      "desc": {
+        "ja": "駅から約267mにある飲食店。食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 267 m from the station. Handy for a meal between sightseeing.",
+        "zh": "距站约267米的餐馆适合旅途中用餐，菜单与价格以店内展示内容为准，具体信息以现场为准。"
+      },
+      "distance_m": 267,
+      "walk_min": 4,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1732835483",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9203685,
+      "lon": 143.2028764
+    },
+    {
+      "id": "st00739-005",
+      "category": "park",
+      "name": {
+        "ja": "さかえ公園",
+        "en": "Sakae Koen",
+        "zh": "Sakae公園"
+      },
+      "desc": {
+        "ja": "駅から約468mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 468 m from the station, with paths and benches for a rest.",
+        "zh": "距站约468米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 468,
+      "walk_min": 6,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/161644457",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9213695,
+      "lon": 143.198448
+    },
+    {
+      "id": "st00739-006",
+      "category": "convenience",
+      "name": {
+        "ja": "ローソン",
+        "en": "Lawson",
+        "zh": "罗森"
+      },
+      "desc": {
+        "ja": "ローソンのコンビニエンスストア。駅から約419mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 419 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约419米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 419,
+      "walk_min": 6,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/9609072417",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9215334,
+      "lon": 143.1999904,
+      "official_url_pending": "https://www.lawson.co.jp"
+    },
+    {
+      "id": "st00739-007",
+      "category": "bank_atm",
+      "name": {
+        "ja": "北海道銀行",
+        "en": "Hokkaido Bank",
+        "zh": "北海道银行"
+      },
+      "desc": {
+        "ja": "北海道銀行の支店。駅から約488mにあり、預け入れ・引き出しやATMの利用に対応する。窓口はMo-Fr 09:00-15:00; Sa, Su, PH off（JST）。",
+        "en": "Bank about 488 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约488米的银行网点，Mo-Fr 09:00-15:00, Sa, Su, PH off（JST），可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 488,
+      "walk_min": 7,
+      "hours": "Mo-Fr 09:00-15:00; Sa, Su, PH off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/5278068819",
+      "tel": "+81 155-23-7111",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9221678,
+      "lon": 143.1998858,
+      "official_url_pending": "https://www.hokkaidobank.co.jp/"
+    },
+    {
+      "id": "st00739-008",
+      "category": "post_office",
+      "name": {
+        "ja": "帯広郵便局",
+        "en": "Obihiro Post Office",
+        "zh": "帯广邮政局"
+      },
+      "desc": {
+        "ja": "駅から約538mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 538 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约538米的邮局，可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片，具体信息以现场为准。"
+      },
+      "distance_m": 538,
+      "walk_min": 7,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/545693247",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9228313,
+      "lon": 143.2008599
+    },
+    {
+      "id": "st00739-009",
+      "category": "food",
+      "name": {
+        "ja": "鳥せい 帯広中央店",
+        "en": "鳥sei 帯広中央店",
+        "zh": "鳥sei 帯広中央店"
+      },
+      "desc": {
+        "ja": "駅から約311mにある飲食店。食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 311 m from the station. Handy for a meal between sightseeing.",
+        "zh": "距站约311米的餐馆适合旅途中用餐，菜单与价格以店内展示内容为准，具体信息以现场为准。"
+      },
+      "distance_m": 311,
+      "walk_min": 4,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1730400712",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9205633,
+      "lon": 143.2036863
+    },
+    {
+      "id": "st00739-010",
+      "category": "medical",
+      "name": {
+        "ja": "帯広中央病院",
+        "en": "Obihiro Chuo Hospital",
+        "zh": "帯广中央病院"
+      },
+      "desc": {
+        "ja": "駅から約832mにある病院。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Hospital about 832 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约832米的医院，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 832,
+      "walk_min": 11,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/412710838",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9226686,
+      "lon": 143.193945,
+      "official_url_pending": "https://obihiro.keiwakai.jp/obihirochuo-hosp"
+    },
+    {
+      "id": "st00739-011",
+      "category": "food",
+      "name": {
+        "ja": "オブリガーダ",
+        "en": "oburiga-da",
+        "zh": "Oburiga-da"
+      },
+      "desc": {
+        "ja": "駅から約341mにある飲食店。brazilian料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 341 m from the station. Serves brazilian cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约341米的餐馆主营brazilian，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 341,
+      "walk_min": 5,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1736169455",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9209908,
+      "lon": 143.2032058
+    },
+    {
+      "id": "st00739-012",
+      "category": "shopping",
+      "name": {
+        "ja": "イオン",
+        "en": "AEON",
+        "zh": "永旺"
+      },
+      "desc": {
+        "ja": "駅から約1039mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1039 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1039米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1039,
+      "walk_min": 13,
+      "hours": "Mo-Su,PH 08:00-21:45 \"店舗により異なる\" (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/327015545",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9087961,
+      "lon": 143.20034,
+      "official_url_pending": "https://www.aeon-hokkaido.jp/"
+    },
+    {
+      "id": "st00739-013",
+      "category": "police",
+      "name": {
+        "ja": "帯広警察署",
+        "en": "Obihiro Police Station",
+        "zh": "帯广警察署"
+      },
+      "desc": {
+        "ja": "駅から約1604mにある警察署。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 1604 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约1604米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往。"
+      },
+      "distance_m": 1604,
+      "walk_min": 21,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1115366488",
+      "tel": "+81-155-25-0110",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9324854,
+      "lon": 143.2020916,
+      "official_url_pending": "https://www.police.pref.hokkaido.lg.jp/00ps/obihiro-syo/"
+    },
+    {
+      "id": "st00739-014",
+      "category": "police",
+      "name": {
+        "ja": "帯広警察署駅前交番",
+        "en": "帯广站前交番 Police Station",
+        "zh": "帯广警察署站前交番"
+      },
+      "desc": {
+        "ja": "駅から約53mにある交番。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 53 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约53米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往，具体信息以现场为准。"
+      },
+      "distance_m": 53,
+      "walk_min": 1,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1044267686",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9184798,
+      "lon": 143.2016789
+    },
+    {
+      "id": "st00739-015",
+      "category": "shrine_temple",
+      "name": {
+        "ja": "帯廣神社",
+        "en": "Obihiro Shrine",
+        "zh": "帯广神社"
+      },
+      "desc": {
+        "ja": "駅から約1667mにある神社。街なかにありながら落ち着いた雰囲気で、参拝や散策に立ち寄れる。",
+        "en": "Shinto shrine about 1667 m from the station, a quiet stop for prayer or a stroll amid the town.",
+        "zh": "距站约1667米的神社，闹市中保有清静，可参拜或顺路游览，感受当地的信仰与文化。"
+      },
+      "distance_m": 1667,
+      "walk_min": 21,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/199980066",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9321961,
+      "lon": 143.2088196
+    },
+    {
+      "id": "st00739-016",
+      "category": "medical",
+      "name": {
+        "ja": "JA北海道厚生連 帯広厚生病院",
+        "en": "JA北海道厚生連 帯広厚生病院",
+        "zh": "JA北海道厚生連 帯广厚生病院"
+      },
+      "desc": {
+        "ja": "駅から約1708mにある病院。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Hospital about 1708 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1708米的医院，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1708,
+      "walk_min": 22,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/547149153",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9194672,
+      "lon": 143.1811051
+    },
+    {
+      "id": "st00739-017",
+      "category": "sight",
+      "name": {
+        "ja": "帯広百年記念館",
+        "en": "Obihiro Centennial City Museum",
+        "zh": "帯广百年纪念馆"
+      },
+      "desc": {
+        "ja": "駅から約1783mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 1783 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1783米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1783,
+      "walk_min": 23,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/265202115",
+      "tel": "+81 155 24 5352",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9068329,
+      "lon": 143.1863649,
+      "official_url_pending": "http://museum-obihiro.jp/occm/"
+    },
+    {
+      "id": "st00739-018",
+      "category": "park",
+      "name": {
+        "ja": "緑ヶ丘公園",
+        "en": "Midorigaoka Park",
+        "zh": "緑ヶ丘公园"
+      },
+      "desc": {
+        "ja": "駅から約1881mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1881 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1881米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1881,
+      "walk_min": 24,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/265177966",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9051452,
+      "lon": 143.1870712
+    },
+    {
+      "id": "st00739-019",
+      "category": "public_service",
+      "name": {
+        "ja": "帯広市役所",
+        "en": "Obihiro City Hall",
+        "zh": "帯广市役所"
+      },
+      "desc": {
+        "ja": "駅から約799mにある役所・行政施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Civic office about 799 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约799米的行政机构，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 799,
+      "walk_min": 10,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/294541057",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9238565,
+      "lon": 143.1961964
+    }
+  ],
+  "coverage": {
+    "poi_count": 19,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 122,
+    "floor_check": {
+      "medical": {
+        "candidates": 8,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 4,
+        "selected": 2
+      },
+      "convenience": {
+        "candidates": 10,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 4,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 3,
+        "selected": 2
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}

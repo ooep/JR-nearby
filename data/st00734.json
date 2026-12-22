@@ -1,0 +1,606 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00734",
+    "name": {
+      "ja": "東室蘭",
+      "en": "Higashi-Muroran",
+      "zh": "东室蘭"
+    },
+    "line_group": [
+      "室蘭本線"
+    ],
+    "pref": "北海道",
+    "lat": 42.34888,
+    "lon": 141.02543
+  },
+  "generated_at": "2026-12-22T21:59:23Z",
+  "pois": [
+    {
+      "id": "st00734-001",
+      "category": "convenience",
+      "name": {
+        "ja": "北海道四季彩館",
+        "en": "Hokkaido Shikisai-kan",
+        "zh": "北海道四季彩馆"
+      },
+      "desc": {
+        "ja": "北海道四季彩館のコンビニエンスストア。駅から約29mの場所にあり、08:00-20:00（JST）。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 29 m from the station. 08:00-20:00 (JST). Stocks meals, drinks and daily necessities.",
+        "zh": "距站约29米的便利店，08:00-20:00（JST），可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 29,
+      "walk_min": 1,
+      "hours": "08:00-20:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4675988432",
+      "tel": "+81 143 44 3210",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.3486332,
+      "lon": 141.0255336,
+      "official_url_pending": "https://www.hkiosk.co.jp/"
+    },
+    {
+      "id": "st00734-002",
+      "category": "convenience",
+      "name": {
+        "ja": "セブン-イレブン",
+        "en": "7-Eleven",
+        "zh": "7-11便利店"
+      },
+      "desc": {
+        "ja": "セブン-イレブンのコンビニエンスストア。駅から約31mの場所にあり、07:00-21:00（JST）。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 31 m from the station. 07:00-21:00 (JST). Stocks meals, drinks and daily necessities.",
+        "zh": "距站约31米的便利店，07:00-21:00（JST），可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 31,
+      "walk_min": 1,
+      "hours": "07:00-21:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/5682224462",
+      "tel": "+81 143 83 7779",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.3486149,
+      "lon": 141.0255575,
+      "official_url_pending": "https://www.sej.co.jp/"
+    },
+    {
+      "id": "st00734-003",
+      "category": "public_service",
+      "name": {
+        "ja": "蘭東支所",
+        "en": "Ranto Branch Office",
+        "zh": "蘭东支所"
+      },
+      "desc": {
+        "ja": "駅から約37mにある役所・行政施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Civic office about 37 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约37米的行政机构，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 37,
+      "walk_min": 1,
+      "hours": "Mo-Fr 08:45-17:15; Sa,Su,PH off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4607627299",
+      "tel": "+81 143 46 1111",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.3485685,
+      "lon": 141.0255745,
+      "official_url_pending": "https://www.city.muroran.lg.jp/"
+    },
+    {
+      "id": "st00734-004",
+      "category": "post_office",
+      "name": {
+        "ja": "室蘭中島南郵便局",
+        "en": "室蘭中岛南 Post Office",
+        "zh": "室蘭中岛南邮政局"
+      },
+      "desc": {
+        "ja": "駅から約478mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 478 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约478米的邮局，可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片，具体信息以现场为准。"
+      },
+      "distance_m": 478,
+      "walk_min": 6,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/795686331",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.351943,
+      "lon": 141.0213414,
+      "official_url_pending": "https://www.japanpost.jp/"
+    },
+    {
+      "id": "st00734-005",
+      "category": "medical",
+      "name": {
+        "ja": "たいへいばし薬局",
+        "en": "taiheibashi薬局",
+        "zh": "Taiheibashi薬局"
+      },
+      "desc": {
+        "ja": "駅から約484mにある薬局。体調を崩した際の受診や薬の購入に対応する。受付はMo-Fr 09:00-18:30; Sa 09:00-12:30; Su,Sa[1,3,5],PH off（JST）。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 484 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约484米的药房，Mo-Fr 09:00-18:30, Sa 09:00-12:30, Su, Sa[1, 3, 5], PH off（JST），旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 484,
+      "walk_min": 7,
+      "hours": "Mo-Fr 09:00-18:30; Sa 09:00-12:30; Su,Sa[1,3,5],PH off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4590659489",
+      "tel": "+81 143 41 5155",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.350963,
+      "lon": 141.020261,
+      "official_url_pending": "http://progress-ph.com/"
+    },
+    {
+      "id": "st00734-006",
+      "category": "shrine_temple",
+      "name": {
+        "ja": "立正佼成会",
+        "en": "Rissho Kosei Kai",
+        "zh": "立正佼成会"
+      },
+      "desc": {
+        "ja": "駅から約402mにある寺院。街なかにありながら落ち着いた雰囲気で、参拝や散策に立ち寄れる。",
+        "en": "Buddhist temple about 402 m from the station, a quiet stop for prayer or a stroll amid the town.",
+        "zh": "距站约402米的寺院，闹市中保有清静，可参拜或顺路游览，感受当地的信仰与文化，具体信息以现场为准。"
+      },
+      "distance_m": 402,
+      "walk_min": 6,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/4607788291",
+      "tel": "+81 143 45 6100",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.3479002,
+      "lon": 141.0207184,
+      "official_url_pending": "http://www.kosei-kai.or.jp/"
+    },
+    {
+      "id": "st00734-007",
+      "category": "food",
+      "name": {
+        "ja": "マクドナルド",
+        "en": "McDonald's",
+        "zh": "麦当劳"
+      },
+      "desc": {
+        "ja": "駅から約465mにある飲食店。burger料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業は09:00-21:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 465 m from the station. Serves burger cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约465米的餐馆主营burger，适合旅途中用餐，09:00-21:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 465,
+      "walk_min": 6,
+      "hours": "09:00-21:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2980443135",
+      "tel": "+81 143 41 2008",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.3447188,
+      "lon": 141.026002,
+      "official_url_pending": "https://www.mcdonalds.co.jp/"
+    },
+    {
+      "id": "st00734-008",
+      "category": "shopping",
+      "name": {
+        "ja": "イオン",
+        "en": "AEON",
+        "zh": "永旺"
+      },
+      "desc": {
+        "ja": "駅から約415mにある商業施設。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Shopping mall about 415 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约415米的商业设施，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 415,
+      "walk_min": 6,
+      "hours": "09:00-21:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/293191538",
+      "tel": "+81 143 45 1414",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.3451696,
+      "lon": 141.0260049,
+      "official_url_pending": "https://www.aeon-hokkaido.jp/"
+    },
+    {
+      "id": "st00734-009",
+      "category": "public_service",
+      "name": {
+        "ja": "宮の森旭通り親交会会館",
+        "en": "宮no森旭通ri親交会会館",
+        "zh": "宮no森旭通ri親交会会館"
+      },
+      "desc": {
+        "ja": "駅から約535mにあるコミュニティ施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Community centre about 535 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约535米的社区设施，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 535,
+      "walk_min": 7,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/397742184",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.3533446,
+      "lon": 141.027848
+    },
+    {
+      "id": "st00734-010",
+      "category": "food",
+      "name": {
+        "ja": "すき家",
+        "en": "Sukiya",
+        "zh": "食其家"
+      },
+      "desc": {
+        "ja": "駅から約778mにある飲食店。beef_bowl料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業は24時間営業。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 778 m from the station. Serves beef_bowl cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约778米的餐馆主营beef_bowl，适合旅途中用餐，全天24小时营业，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 778,
+      "walk_min": 10,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/397209450",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.349381,
+      "lon": 141.0159881,
+      "official_url_pending": "https://www.sukiya.jp/"
+    },
+    {
+      "id": "st00734-011",
+      "category": "food",
+      "name": {
+        "ja": "牛たんの豊助",
+        "en": "牛tanno豊助",
+        "zh": "牛tanno豊助"
+      },
+      "desc": {
+        "ja": "駅から約775mにある飲食店。japanese料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業は11:30-14:00,17:30-23:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 775 m from the station. Serves japanese cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约775米的餐馆主营japanese，适合旅途中用餐，11:30-14:00, 17:30-23:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 775,
+      "walk_min": 10,
+      "hours": "11:30-14:00,17:30-23:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/3183097057",
+      "tel": "+81-143-47-1243",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.3419388,
+      "lon": 141.0245371
+    },
+    {
+      "id": "st00734-012",
+      "category": "police",
+      "name": {
+        "ja": "室蘭警察署",
+        "en": "Muroran Police Station",
+        "zh": "室蘭警察署"
+      },
+      "desc": {
+        "ja": "駅から約881mにある警察署。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 881 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约881米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往，具体信息以现场为准。"
+      },
+      "distance_m": 881,
+      "walk_min": 12,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/360348795",
+      "tel": "+81-143-46-0110",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.3411093,
+      "lon": 141.0275014,
+      "official_url_pending": "https://www.police.pref.hokkaido.lg.jp/00ps/muroran-syo/"
+    },
+    {
+      "id": "st00734-013",
+      "category": "bank_atm",
+      "name": {
+        "ja": "伊達信用金庫",
+        "en": "Date Shinkin Bank",
+        "zh": "伊達信用金庫"
+      },
+      "desc": {
+        "ja": "伊達信用金庫の支店。駅から約933mにあり、預け入れ・引き出しやATMの利用に対応する。窓口は09:00-15:00（JST）。",
+        "en": "Bank about 933 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约933米的银行网点，09:00-15:00（JST），可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 933,
+      "walk_min": 12,
+      "hours": "09:00-15:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/3668414110",
+      "tel": "+81 143 44 8731",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.3547331,
+      "lon": 141.0172953,
+      "official_url_pending": "https://dateshin.jp/"
+    },
+    {
+      "id": "st00734-014",
+      "category": "post_office",
+      "name": {
+        "ja": "輪西郵便局",
+        "en": "輪西 Post Office",
+        "zh": "輪西邮政局"
+      },
+      "desc": {
+        "ja": "駅から約1780mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 1780 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约1780米的邮局，Mo-Fr 09:00-17:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 1780,
+      "walk_min": 23,
+      "hours": "Mo-Fr 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/414356929",
+      "tel": "+81 143 44 5888",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.3358577,
+      "lon": 141.0128296,
+      "official_url_pending": "https://www.japanpost.jp/"
+    },
+    {
+      "id": "st00734-015",
+      "category": "shopping",
+      "name": {
+        "ja": "モルエ中島Ａ棟",
+        "en": "morue中島Ａ棟",
+        "zh": "モルエ中岛Ａ棟"
+      },
+      "desc": {
+        "ja": "駅から約1138mにある商業施設。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Shopping mall about 1138 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1138米的商业设施，可购物用餐，也适合挑选纪念品，商品与价格以店内为准。"
+      },
+      "distance_m": 1138,
+      "walk_min": 15,
+      "hours": "Mo-Su 10:00-20:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/364714635",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.3528189,
+      "lon": 141.0126424,
+      "official_url_pending": "https://www.morue.jp/"
+    },
+    {
+      "id": "st00734-016",
+      "category": "medical",
+      "name": {
+        "ja": "製鉄記念室蘭病院",
+        "en": "Steel Memorial Muroran Hospital",
+        "zh": "製铁纪念室蘭病院"
+      },
+      "desc": {
+        "ja": "駅から約1159mにある病院。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Hospital about 1159 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1159米的医院，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1159,
+      "walk_min": 15,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/632329442",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.3573187,
+      "lon": 141.0171603,
+      "official_url_pending": "https://www.nshp-muroran.or.jp/"
+    },
+    {
+      "id": "st00734-017",
+      "category": "cafe",
+      "name": {
+        "ja": "スターバックス コーヒー 室蘭店",
+        "en": "suta-bakusu ko-hi- 室蘭店",
+        "zh": "スターバックス コーヒー 室蘭店"
+      },
+      "desc": {
+        "ja": "駅から約1185mにあるカフェ。コーヒーや軽食を楽しめ、散策の合間の休憩に向いている。Mo-Su 07:00-22:00（JST）。",
+        "en": "Cafe about 1185 m from the station for coffee and light meals between sightseeing.",
+        "zh": "距站约1185米的咖啡馆，供应咖啡与简餐，适合歇脚小憩，也可以在此稍作休整，具体信息以现场为准。"
+      },
+      "distance_m": 1185,
+      "walk_min": 15,
+      "hours": "Mo-Su 07:00-22:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/12483812401",
+      "tel": "0143-84-6325",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.3541477,
+      "lon": 141.0128887,
+      "official_url_pending": "https://store.starbucks.co.jp/"
+    },
+    {
+      "id": "st00734-018",
+      "category": "bank_atm",
+      "name": {
+        "ja": "北洋銀行",
+        "en": "North Pacific Bank",
+        "zh": "北洋银行"
+      },
+      "desc": {
+        "ja": "北洋銀行の支店。駅から約781mにあり、預け入れ・引き出しやATMの利用に対応する。窓口は09:00-18:00（JST）。",
+        "en": "Bank about 781 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约781米的银行网点，09:00-18:00（JST），可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 781,
+      "walk_min": 10,
+      "hours": "09:00-18:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/372570323",
+      "tel": "+81-143-44-4745",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.3539665,
+      "lon": 141.0188759,
+      "official_url_pending": "https://www.hokuyobank.co.jp/"
+    },
+    {
+      "id": "st00734-019",
+      "category": "shopping",
+      "name": {
+        "ja": "スーパーセンタートライアル室蘭東店",
+        "en": "su-pa-senta-toraiaru室蘭東店",
+        "zh": "Su-pa-senta-toraiaru室蘭東店"
+      },
+      "desc": {
+        "ja": "駅から約753mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 753 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约753米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 753,
+      "walk_min": 10,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/12483847301",
+      "tel": "0143-84-6825",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.3430653,
+      "lon": 141.0207454,
+      "official_url_pending": "https://www.trial-net.co.jp/shops/702/"
+    }
+  ],
+  "coverage": {
+    "poi_count": 19,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 296,
+    "floor_check": {
+      "medical": {
+        "candidates": 20,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 11,
+        "selected": 2
+      },
+      "convenience": {
+        "candidates": 25,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 8,
+        "selected": 2
+      },
+      "police": {
+        "candidates": 4,
+        "selected": 1
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
