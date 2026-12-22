@@ -1,0 +1,625 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00592",
+    "name": {
+      "ja": "江北",
+      "en": "Kōhoku",
+      "zh": "江北"
+    },
+    "line_group": [
+      "日暮里・舎人ライナー"
+    ],
+    "pref": "東京都",
+    "lat": 35.77397,
+    "lon": 139.77036
+  },
+  "generated_at": "2026-12-22T21:11:38Z",
+  "pois": [
+    {
+      "id": "st00592-001",
+      "category": "bank_atm",
+      "name": {
+        "ja": "城北信用金庫",
+        "en": "Johoku Shinkin",
+        "zh": "城北信用金庫"
+      },
+      "desc": {
+        "ja": "城北信用金庫の支店。駅から約83mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 83 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约83米的银行网点，可办理存款、取款与ATM业务，方便旅途中管理资金，具体信息以现场为准。"
+      },
+      "distance_m": 83,
+      "walk_min": 2,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1989970727",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.7738914,
+      "lon": 139.7712724
+    },
+    {
+      "id": "st00592-002",
+      "category": "food",
+      "name": {
+        "ja": "ケンタッキーフライドチキン",
+        "en": "KFC",
+        "zh": "肯德基"
+      },
+      "desc": {
+        "ja": "駅から約1340mにある飲食店。chicken料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業は10:00-22:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1340 m from the station. Serves chicken cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1340米的餐馆主营chicken，适合旅途中用餐，10:00-22:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1340,
+      "walk_min": 17,
+      "hours": "10:00-22:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2878071887",
+      "tel": "+81-3-5856-8370",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.7831901,
+      "lon": 139.7607934,
+      "official_url_pending": "https://search.kfc.co.jp/map/5035"
+    },
+    {
+      "id": "st00592-003",
+      "category": "shopping",
+      "name": {
+        "ja": "ライフ",
+        "en": "Life",
+        "zh": "Life超市"
+      },
+      "desc": {
+        "ja": "駅から約111mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 111 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约111米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 111,
+      "walk_min": 2,
+      "hours": "Mo-Su 09:30-24:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/1990314205",
+      "tel": "+81-3-38988631",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.7744515,
+      "lon": 139.7714377,
+      "official_url_pending": "https://www.lifecorp.jp/"
+    },
+    {
+      "id": "st00592-004",
+      "category": "convenience",
+      "name": {
+        "ja": "セブン-イレブン",
+        "en": "7-Eleven",
+        "zh": "7-11便利店"
+      },
+      "desc": {
+        "ja": "セブン-イレブンのコンビニエンスストア。駅から約150mの場所にあり、24時間営業。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 150 m from the station. open 24 hours. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约150米的便利店，全天24小时营业，可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 150,
+      "walk_min": 2,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/3399371913",
+      "tel": "+81 3-3890-2123",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.7726748,
+      "lon": 139.7698999,
+      "official_url_pending": "https://www.sej.co.jp/"
+    },
+    {
+      "id": "st00592-005",
+      "category": "food",
+      "name": {
+        "ja": "ココス扇店",
+        "en": "Coco's",
+        "zh": "ココス扇店"
+      },
+      "desc": {
+        "ja": "駅から約201mにある飲食店。japanese料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 201 m from the station. Serves japanese cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约201米的餐馆主营japanese，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 201,
+      "walk_min": 3,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/3408522078",
+      "tel": "+810368071357",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.7721783,
+      "lon": 139.7706885,
+      "official_url_pending": "https://maps.cocos-jpn.co.jp/jp/detail/3064.html"
+    },
+    {
+      "id": "st00592-006",
+      "category": "medical",
+      "name": {
+        "ja": "成和会西新井病院",
+        "en": "Nishiarai Hospital",
+        "zh": "成和会西新井病院"
+      },
+      "desc": {
+        "ja": "駅から約1067mにあるクリニック。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Clinic about 1067 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1067米的诊所，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1067,
+      "walk_min": 14,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1420780393",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.775661,
+      "lon": 139.782006
+    },
+    {
+      "id": "st00592-007",
+      "category": "shrine_temple",
+      "name": {
+        "ja": "満願寺",
+        "en": "Mangan-ji Temple",
+        "zh": "満願寺"
+      },
+      "desc": {
+        "ja": "駅から約1438mにある寺院。街なかにありながら落ち着いた雰囲気で、参拝や散策に立ち寄れる。",
+        "en": "Buddhist temple about 1438 m from the station, a quiet stop for prayer or a stroll amid the town.",
+        "zh": "距站约1438米的寺院，闹市中保有清静，可参拜或顺路游览，感受当地的信仰与文化。"
+      },
+      "distance_m": 1438,
+      "walk_min": 18,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6605665125",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.7785823,
+      "lon": 139.7852538
+    },
+    {
+      "id": "st00592-008",
+      "category": "food",
+      "name": {
+        "ja": "すき家",
+        "en": "Sukiya",
+        "zh": "食其家"
+      },
+      "desc": {
+        "ja": "駅から約737mにある飲食店。beef_bowl料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業は24時間営業。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 737 m from the station. Serves beef_bowl cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约737米的餐馆主营beef_bowl，适合旅途中用餐，全天24小时营业，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 737,
+      "walk_min": 10,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/1996247181",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.7779244,
+      "lon": 139.7769191,
+      "official_url_pending": "https://www.sukiya.jp/"
+    },
+    {
+      "id": "st00592-009",
+      "category": "shrine_temple",
+      "name": {
+        "ja": "瑞応寺",
+        "en": "Zuioji Temple",
+        "zh": "瑞応寺"
+      },
+      "desc": {
+        "ja": "駅から約1579mにある寺院。街なかにありながら落ち着いた雰囲気で、参拝や散策に立ち寄れる。",
+        "en": "Buddhist temple about 1579 m from the station, a quiet stop for prayer or a stroll amid the town.",
+        "zh": "距站约1579米的寺院，闹市中保有清静，可参拜或顺路游览，感受当地的信仰与文化。"
+      },
+      "distance_m": 1579,
+      "walk_min": 20,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1988889843",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.7607133,
+      "lon": 139.7766219
+    },
+    {
+      "id": "st00592-010",
+      "category": "public_service",
+      "name": {
+        "ja": "足立区立江北図書館",
+        "en": "Kohoku Library",
+        "zh": "足立区立江北图书馆"
+      },
+      "desc": {
+        "ja": "駅から約943mにある図書館。手続きや調べ物、休憩に利用できる公共の施設。詳細は現地の案内を参照。",
+        "en": "Library about 943 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约943米的图书馆，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 943,
+      "walk_min": 12,
+      "hours": "Mo-Su 09:00-20:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/1420798489",
+      "tel": "+81-3-38904488",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.775882,
+      "lon": 139.760173,
+      "official_url_pending": "http://www.lib.adachi.tokyo.jp"
+    },
+    {
+      "id": "st00592-011",
+      "category": "post_office",
+      "name": {
+        "ja": "足立西郵便局",
+        "en": "Adachi Nishi Post Office",
+        "zh": "足立西邮政局"
+      },
+      "desc": {
+        "ja": "駅から約966mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 966 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约966米的邮局，可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片，具体信息以现场为准。"
+      },
+      "distance_m": 966,
+      "walk_min": 13,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1420798553",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.772339,
+      "lon": 139.780872
+    },
+    {
+      "id": "st00592-012",
+      "category": "shrine_temple",
+      "name": {
+        "ja": "善應寺",
+        "en": "Zen-noh-ji",
+        "zh": "善應寺"
+      },
+      "desc": {
+        "ja": "駅から約983mにある寺院。街なかにありながら落ち着いた雰囲気で、参拝や散策に立ち寄れる。",
+        "en": "Buddhist temple about 983 m from the station, a quiet stop for prayer or a stroll amid the town.",
+        "zh": "距站约983米的寺院，闹市中保有清静，可参拜或顺路游览，感受当地的信仰与文化，具体信息以现场为准。"
+      },
+      "distance_m": 983,
+      "walk_min": 13,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/5527497122",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.7688911,
+      "lon": 139.7792806
+    },
+    {
+      "id": "st00592-013",
+      "category": "medical",
+      "name": {
+        "ja": "大内病院",
+        "en": "Oouchi Hospital",
+        "zh": "大内病院"
+      },
+      "desc": {
+        "ja": "駅から約1428mにあるクリニック。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Clinic about 1428 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1428米的诊所，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1428,
+      "walk_min": 18,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1420772958",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.785059,
+      "lon": 139.778344
+    },
+    {
+      "id": "st00592-014",
+      "category": "shopping",
+      "name": {
+        "ja": "イトーヨーカドー",
+        "en": "Ito-Yokado",
+        "zh": "伊藤洋华堂"
+      },
+      "desc": {
+        "ja": "駅から約1145mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1145 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1145米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1145,
+      "walk_min": 15,
+      "hours": "Mo-Su 09:00-21:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/1956437294",
+      "tel": "+81-3-38894111",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.7700815,
+      "lon": 139.7821164,
+      "official_url_pending": "https://www.itoyokado.co.jp/"
+    },
+    {
+      "id": "st00592-015",
+      "category": "cafe",
+      "name": {
+        "ja": "星乃珈琲 足立江北店",
+        "en": "Hoshino Coffee",
+        "zh": "星乃珈琲 足立江北店"
+      },
+      "desc": {
+        "ja": "駅から約816mにあるカフェ。コーヒーや軽食を楽しめ、散策の合間の休憩に向いている。",
+        "en": "Cafe about 816 m from the station for coffee and light meals between sightseeing.",
+        "zh": "距站约816米的咖啡馆，供应咖啡与简餐，适合歇脚小憩，也可以在此稍作休整，具体信息以现场为准。"
+      },
+      "distance_m": 816,
+      "walk_min": 11,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6632463886",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.7781512,
+      "lon": 139.7629298
+    },
+    {
+      "id": "st00592-016",
+      "category": "public_service",
+      "name": {
+        "ja": "江北児童館",
+        "en": "Kohoku Children's Hall",
+        "zh": "江北児童馆"
+      },
+      "desc": {
+        "ja": "駅から約999mにあるコミュニティ施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Community centre about 999 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约999米的社区设施，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 999,
+      "walk_min": 13,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1420787381",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.767149,
+      "lon": 139.763157
+    },
+    {
+      "id": "st00592-017",
+      "category": "police",
+      "name": {
+        "ja": "西新井警察署 扇交番",
+        "en": "西新井 扇交番 Police Station",
+        "zh": "西新井警察署 扇交番"
+      },
+      "desc": {
+        "ja": "駅から約660mにある交番。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 660 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约660米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往，具体信息以现场为准。"
+      },
+      "distance_m": 660,
+      "walk_min": 9,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1420797753",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.7680423,
+      "lon": 139.7700087
+    },
+    {
+      "id": "st00592-018",
+      "category": "onsen_sento",
+      "name": {
+        "ja": "いこい湯(跡)",
+        "en": "ikoi湯(跡)",
+        "zh": "Ikoi湯(跡)"
+      },
+      "desc": {
+        "ja": "駅から約194mにある銭湯・温浴施設。歩き疲れた一日の終わりに湯船で体を温められる。",
+        "en": "Public bathhouse about 194 m from the station, a warm soak after a long day of walking.",
+        "zh": "距站约194米的钱汤·洗浴设施，走累一天后可泡个热水澡放松，入浴礼仪以馆内提示为准。"
+      },
+      "distance_m": 194,
+      "walk_min": 3,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6347419689",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.7743079,
+      "lon": 139.7682505
+    },
+    {
+      "id": "st00592-019",
+      "category": "bank_atm",
+      "name": {
+        "ja": "みずほ銀行",
+        "en": "Mizuho Bank",
+        "zh": "瑞穗银行"
+      },
+      "desc": {
+        "ja": "みずほ銀行の支店。駅から約1874mにあり、預け入れ・引き出しやATMの利用に対応する。窓口はMo-Fr 09:00-15:00（JST）。",
+        "en": "Bank about 1874 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约1874米的银行网点，Mo-Fr 09:00-15:00（JST），可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 1874,
+      "walk_min": 24,
+      "hours": "Mo-Fr 09:00-15:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2001248280",
+      "tel": "+81-3-38895151",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.7780505,
+      "lon": 139.7905129,
+      "official_url_pending": "https://www.mizuhobank.co.jp/"
+    },
+    {
+      "id": "st00592-020",
+      "category": "shopping",
+      "name": {
+        "ja": "肉のハナマサ",
+        "en": "Hanamasa",
+        "zh": "肉nohanamasa"
+      },
+      "desc": {
+        "ja": "駅から約514mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 514 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约514米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 514,
+      "walk_min": 7,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/5463697185",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.77843,
+      "lon": 139.7718744
+    }
+  ],
+  "coverage": {
+    "poi_count": 20,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 392,
+    "floor_check": {
+      "medical": {
+        "candidates": 38,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 15,
+        "selected": 2
+      },
+      "convenience": {
+        "candidates": 56,
+        "selected": 1
+      },
+      "post_office": {
+        "candidates": 14,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 11,
+        "selected": 1
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}

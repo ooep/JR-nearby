@@ -1,0 +1,626 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00588",
+    "name": {
+      "ja": "鳥栖",
+      "en": "Tosu",
+      "zh": "鸟栖"
+    },
+    "line_group": [
+      "佐世保線",
+      "大村線",
+      "長崎本線",
+      "鹿児島本線"
+    ],
+    "pref": "佐賀県",
+    "lat": 33.3742,
+    "lon": 130.52002
+  },
+  "generated_at": "2026-12-22T21:11:37Z",
+  "pois": [
+    {
+      "id": "st00588-001",
+      "category": "convenience",
+      "name": {
+        "ja": "ファミリーマート",
+        "en": "FamilyMart",
+        "zh": "全家便利店"
+      },
+      "desc": {
+        "ja": "ファミリーマートのコンビニエンスストア。駅から約52mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 52 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约52米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 52,
+      "walk_min": 1,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/4730055243",
+      "tel": "+81 942-87-4055",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.3740759,
+      "lon": 130.5194842
+    },
+    {
+      "id": "st00588-002",
+      "category": "police",
+      "name": {
+        "ja": "鳥栖警察署鳥栖駅前交番",
+        "en": "Tosuekimae Police Box",
+        "zh": "鸟栖警察署鸟栖站前交番"
+      },
+      "desc": {
+        "ja": "駅から約52mにある交番。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 52 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约52米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往，具体信息以现场为准。"
+      },
+      "distance_m": 52,
+      "walk_min": 1,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423823976",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.3743656,
+      "lon": 130.5194915
+    },
+    {
+      "id": "st00588-003",
+      "category": "food",
+      "name": {
+        "ja": "うどん そば 中央軒",
+        "en": "udon soba 中央軒",
+        "zh": "Udon Soba 中央軒"
+      },
+      "desc": {
+        "ja": "駅から約72mにある飲食店。udon,soba料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 72 m from the station. Handy for a meal between sightseeing.",
+        "zh": "距站约72米的餐馆适合旅途中用餐，菜单与价格以店内展示内容为准，具体信息以现场为准。"
+      },
+      "distance_m": 72,
+      "walk_min": 1,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6797844227",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.3735552,
+      "lon": 130.519911
+    },
+    {
+      "id": "st00588-004",
+      "category": "cafe",
+      "name": {
+        "ja": "Train d'or",
+        "en": "Train d'or",
+        "zh": "Train d'or"
+      },
+      "desc": {
+        "ja": "駅から約57mにあるカフェ。コーヒーや軽食を楽しめ、散策の合間の休憩に向いている。06:30-19:30（JST）。",
+        "en": "Cafe about 57 m from the station for coffee and light meals between sightseeing.",
+        "zh": "距站约57米的咖啡馆，供应咖啡与简餐，适合歇脚小憩，也可以在此稍作休整，具体信息以现场为准。"
+      },
+      "distance_m": 57,
+      "walk_min": 1,
+      "hours": "06:30-19:30 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/6797844191",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.3739937,
+      "lon": 130.5194588
+    },
+    {
+      "id": "st00588-005",
+      "category": "public_service",
+      "name": {
+        "ja": "サンメッセ鳥栖",
+        "en": "Sunmesse Tosu",
+        "zh": "サンメッセ鸟栖"
+      },
+      "desc": {
+        "ja": "駅から約195mにあるコミュニティ施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Community centre about 195 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约195米的社区设施，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 195,
+      "walk_min": 3,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/394223633",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.3744279,
+      "lon": 130.5220997,
+      "official_url_pending": "https://www.city.tosu.lg.jp/map/7387.html"
+    },
+    {
+      "id": "st00588-006",
+      "category": "food",
+      "name": {
+        "ja": "サイゼリヤ",
+        "en": "Saizeriya",
+        "zh": "萨莉亚"
+      },
+      "desc": {
+        "ja": "駅から約245mにある飲食店。italian料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業は11:00-22:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 245 m from the station. Serves italian cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约245米的餐馆主营italian，适合旅途中用餐，11:00-22:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 245,
+      "walk_min": 4,
+      "hours": "11:00-22:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/6154596908",
+      "tel": "0942-81-4400",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.37557,
+      "lon": 130.517955,
+      "official_url_pending": "https://www.saizeriya.co.jp/restaurant/shop_detail.php?cd=1390"
+    },
+    {
+      "id": "st00588-007",
+      "category": "shrine_temple",
+      "name": {
+        "ja": "お地蔵さん",
+        "en": "o地蔵san",
+        "zh": "O地蔵san"
+      },
+      "desc": {
+        "ja": "駅から約257mにある寺院。街なかにありながら落ち着いた雰囲気で、参拝や散策に立ち寄れる。",
+        "en": "Buddhist temple about 257 m from the station, a quiet stop for prayer or a stroll amid the town.",
+        "zh": "距站约257米的寺院，闹市中保有清静，可参拜或顺路游览，感受当地的信仰与文化，具体信息以现场为准。"
+      },
+      "distance_m": 257,
+      "walk_min": 4,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/4730136302",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.3727615,
+      "lon": 130.517847
+    },
+    {
+      "id": "st00588-008",
+      "category": "medical",
+      "name": {
+        "ja": "いぬお病院",
+        "en": "inuo病院",
+        "zh": "Inuo病院"
+      },
+      "desc": {
+        "ja": "駅から約1788mにある病院。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Hospital about 1788 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1788米的医院，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1788,
+      "walk_min": 23,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423796502",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.387704,
+      "lon": 130.509558
+    },
+    {
+      "id": "st00588-009",
+      "category": "convenience",
+      "name": {
+        "ja": "セブン-イレブン",
+        "en": "7-Eleven",
+        "zh": "7-11便利店"
+      },
+      "desc": {
+        "ja": "セブン-イレブンのコンビニエンスストア。駅から約264mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 264 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约264米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 264,
+      "walk_min": 4,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/13062629212",
+      "tel": "+81 942-84-2047",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.3765697,
+      "lon": 130.5200848
+    },
+    {
+      "id": "st00588-010",
+      "category": "medical",
+      "name": {
+        "ja": "しばやま整形外科",
+        "en": "shibayama整形外科",
+        "zh": "Shibayama整形外科"
+      },
+      "desc": {
+        "ja": "駅から約288mにある薬局。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 288 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约288米的药房，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 288,
+      "walk_min": 4,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/12968662201",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.3767303,
+      "lon": 130.5193592,
+      "official_url_pending": "https://www.shibayama-seikei.net/"
+    },
+    {
+      "id": "st00588-011",
+      "category": "shopping",
+      "name": {
+        "ja": "フレスポ鳥栖店",
+        "en": "SunLive",
+        "zh": "フレスポ鸟栖店"
+      },
+      "desc": {
+        "ja": "駅から約304mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 304 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约304米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 304,
+      "walk_min": 4,
+      "hours": "10:00-21:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/1971258094",
+      "tel": "+81 942-81-5151",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.3756389,
+      "lon": 130.5172361
+    },
+    {
+      "id": "st00588-012",
+      "category": "shopping",
+      "name": {
+        "ja": "フレスポ鳥栖",
+        "en": "Frespo Tosu",
+        "zh": "フレスポ鸟栖"
+      },
+      "desc": {
+        "ja": "駅から約317mにある商業施設。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Shopping mall about 317 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约317米的商业设施，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 317,
+      "walk_min": 4,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/657112943",
+      "tel": "+81 942-84-2100",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.3759406,
+      "lon": 130.5173199,
+      "official_url_pending": "https://www.e-frespo.com/tosu/"
+    },
+    {
+      "id": "st00588-013",
+      "category": "park",
+      "name": {
+        "ja": "鳥の里公園",
+        "en": "Torinosato Park",
+        "zh": "鳥no里公園"
+      },
+      "desc": {
+        "ja": "駅から約498mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 498 m from the station, with paths and benches for a rest.",
+        "zh": "距站约498米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 498,
+      "walk_min": 7,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/845538800",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.3781058,
+      "lon": 130.5226469
+    },
+    {
+      "id": "st00588-014",
+      "category": "sight",
+      "name": {
+        "ja": "久光製薬ミュージアム",
+        "en": "久光製薬miyu-jiamu",
+        "zh": "久光製薬ミュージアム"
+      },
+      "desc": {
+        "ja": "駅から約1595mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 1595 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1595米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1595,
+      "walk_min": 20,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/842876497",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.3885424,
+      "lon": 130.5201928
+    },
+    {
+      "id": "st00588-015",
+      "category": "bank_atm",
+      "name": {
+        "ja": "西日本シティ銀行 鳥栖支店",
+        "en": "西日本shitei銀行 鳥栖支店",
+        "zh": "西日本シティ银行 鸟栖支店"
+      },
+      "desc": {
+        "ja": "西日本シティ銀行 鳥栖支店の支店。駅から約363mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 363 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约363米的银行网点，可办理存款、取款与ATM业务，方便旅途中管理资金，具体信息以现场为准。"
+      },
+      "distance_m": 363,
+      "walk_min": 5,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/2518541227",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.3738739,
+      "lon": 130.5161274
+    },
+    {
+      "id": "st00588-016",
+      "category": "food",
+      "name": {
+        "ja": "盥（TARAI）",
+        "en": "盥（TARAI）",
+        "zh": "盥（TARAI）"
+      },
+      "desc": {
+        "ja": "駅から約484mにある飲食店。食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 484 m from the station. Handy for a meal between sightseeing.",
+        "zh": "距站约484米的餐馆适合旅途中用餐，菜单与价格以店内展示内容为准，具体信息以现场为准。"
+      },
+      "distance_m": 484,
+      "walk_min": 7,
+      "hours": "\"夕方から\" (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4730163722",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.3773811,
+      "lon": 130.5164552
+    },
+    {
+      "id": "st00588-017",
+      "category": "post_office",
+      "name": {
+        "ja": "鳥栖商工団地簡易郵便局",
+        "en": "鸟栖商工団地簡易 Post Office",
+        "zh": "鸟栖商工団地簡易邮政局"
+      },
+      "desc": {
+        "ja": "駅から約733mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 733 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约733米的邮局，可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片，具体信息以现场为准。"
+      },
+      "distance_m": 733,
+      "walk_min": 10,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423823803",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.370955,
+      "lon": 130.52689
+    },
+    {
+      "id": "st00588-018",
+      "category": "shopping",
+      "name": {
+        "ja": "サニー鳥栖店",
+        "en": "Sunny Tosu",
+        "zh": "サニー鸟栖店"
+      },
+      "desc": {
+        "ja": "駅から約958mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 958 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约958米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 958,
+      "walk_min": 12,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4743796722",
+      "tel": "+81 942-83-3733",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.3740313,
+      "lon": 130.5097103,
+      "official_url_pending": "http://www.seiyu.co.jp/shop/サニー鳥栖店"
+    },
+    {
+      "id": "st00588-019",
+      "category": "police",
+      "name": {
+        "ja": "鳥栖警察署",
+        "en": "Tosu Police Station",
+        "zh": "鸟栖警察署"
+      },
+      "desc": {
+        "ja": "駅から約979mにある警察署。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 979 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约979米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往，具体信息以现场为准。"
+      },
+      "distance_m": 979,
+      "walk_min": 13,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423823913",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.3729317,
+      "lon": 130.5095885
+    },
+    {
+      "id": "st00588-020",
+      "category": "public_service",
+      "name": {
+        "ja": "鳥栖市立図書館",
+        "en": "Tosu City Public Library",
+        "zh": "鸟栖市立图书馆"
+      },
+      "desc": {
+        "ja": "駅から約1665mにある図書館。手続きや調べ物、休憩に利用できる公共の施設。詳細は現地の案内を参照。",
+        "en": "Library about 1665 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约1665米的图书馆，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 1665,
+      "walk_min": 21,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/395453836",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.3739318,
+      "lon": 130.5020877,
+      "official_url_pending": "https://www.city.tosu.lg.jp/site/library/"
+    }
+  ],
+  "coverage": {
+    "poi_count": 20,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 118,
+    "floor_check": {
+      "medical": {
+        "candidates": 8,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 5,
+        "selected": 1
+      },
+      "convenience": {
+        "candidates": 11,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 6,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 3,
+        "selected": 2
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
