@@ -1,0 +1,173 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00526",
+    "name": {
+      "ja": "那岐",
+      "en": "Nagi",
+      "zh": "那岐"
+    },
+    "line_group": [
+      "因美線"
+    ],
+    "pref": "鳥取県",
+    "lat": 35.21379,
+    "lon": 134.21052
+  },
+  "generated_at": "2026-12-22T20:57:25Z",
+  "pois": [
+    {
+      "id": "st00526-001",
+      "category": "public_service",
+      "name": {
+        "ja": "いざなぎ振興協議会",
+        "en": "izanagi振興協議会",
+        "zh": "Izanagi振興協議会"
+      },
+      "desc": {
+        "ja": "駅から約566mにあるコミュニティ施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Community centre about 566 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约566米的社区设施，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 566,
+      "walk_min": 8,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/3905280480",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.2116513,
+      "lon": 134.2048649
+    },
+    {
+      "id": "st00526-002",
+      "category": "shopping",
+      "name": {
+        "ja": "タルマーリー",
+        "en": "taruma-ri-",
+        "zh": "Taruma-ri-"
+      },
+      "desc": {
+        "ja": "駅から約608mにあるベーカリー。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Bakery about 608 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约608米的面包店，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 608,
+      "walk_min": 8,
+      "hours": "Th-Mo 10:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/387207242",
+      "tel": "+81 858 71 0106",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.2116294,
+      "lon": 134.2043677,
+      "official_url_pending": "https://www.talmary.com/"
+    },
+    {
+      "id": "st00526-003",
+      "category": "post_office",
+      "name": {
+        "ja": "那岐郵便局",
+        "en": "Nagi Post Office",
+        "zh": "那岐邮政局"
+      },
+      "desc": {
+        "ja": "駅から約667mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 667 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约667米的邮局，Mo-Fr 09:00-17:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 667,
+      "walk_min": 9,
+      "hours": "Mo-Fr 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/1423092300",
+      "tel": "+81-858-78-0920",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.215457,
+      "lon": 134.217573
+    },
+    {
+      "id": "st00526-004",
+      "category": "police",
+      "name": {
+        "ja": "智頭警察署那岐駐在所",
+        "en": "智頭那岐駐在所 Police Station",
+        "zh": "智頭警察署那岐駐在所"
+      },
+      "desc": {
+        "ja": "駅から約1039mにある駐在所。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 1039 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约1039米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往。"
+      },
+      "distance_m": 1039,
+      "walk_min": 13,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423068854",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 35.218068,
+      "lon": 134.220684
+    }
+  ],
+  "coverage": {
+    "poi_count": 4,
+    "radius_m": 2000,
+    "confidence": "medium",
+    "gaps": [
+      "2公里圈内未检索到医疗机构候选",
+      "2公里圈内未检索到银行/ATM候选",
+      "2公里圈内未检索到便利店候选",
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 10,
+    "floor_check": {
+      "medical": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "bank_atm": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "convenience": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "post_office": {
+        "candidates": 1,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 1,
+        "selected": 1
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
