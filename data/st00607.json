@@ -1,0 +1,175 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00607",
+    "name": {
+      "ja": "現川",
+      "en": "Utsutsugawa",
+      "zh": "現川"
+    },
+    "line_group": [
+      "大村線",
+      "長崎本線"
+    ],
+    "pref": "長崎県",
+    "lat": 32.79104,
+    "lon": 129.92594
+  },
+  "generated_at": "2026-12-22T21:17:15Z",
+  "pois": [
+    {
+      "id": "st00607-001",
+      "category": "sight",
+      "name": {
+        "ja": "トトロのバス停",
+        "en": "totoronobasu停",
+        "zh": "Totoronobasu停"
+      },
+      "desc": {
+        "ja": "駅から約1549mにある記念碑。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Monument about 1549 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1549米的纪念碑，是该区域的代表性看点，适合安排进散步路线慢慢参观，具体信息以现场为准。"
+      },
+      "distance_m": 1549,
+      "walk_min": 20,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/8696531836",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.802533,
+      "lon": 129.9353113
+    },
+    {
+      "id": "st00607-002",
+      "category": "park",
+      "name": {
+        "ja": "サクラ広場",
+        "en": "sakura広場",
+        "zh": "サクラ广场"
+      },
+      "desc": {
+        "ja": "駅から約1939mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1939 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1939米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1939,
+      "walk_min": 25,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/918115782",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.7888792,
+      "lon": 129.9053584
+    },
+    {
+      "id": "st00607-003",
+      "category": "park",
+      "name": {
+        "ja": "三ツ山公園",
+        "en": "三tsu山公園",
+        "zh": "三ツ山公园"
+      },
+      "desc": {
+        "ja": "駅から約1736mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1736 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1736米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1736,
+      "walk_min": 22,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/918550347",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.8027766,
+      "lon": 129.9137
+    },
+    {
+      "id": "st00607-004",
+      "category": "sight",
+      "name": {
+        "ja": "Habadake",
+        "en": "Habadake",
+        "zh": "Habadake"
+      },
+      "desc": {
+        "ja": "駅から約1747mにある展望スポット。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Viewpoint about 1747 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1747米的观景点，是该区域的代表性看点，适合安排进散步路线慢慢参观，具体信息以现场为准。"
+      },
+      "distance_m": 1747,
+      "walk_min": 22,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/4162615727",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.793651,
+      "lon": 129.907512
+    }
+  ],
+  "coverage": {
+    "poi_count": 4,
+    "radius_m": 2000,
+    "confidence": "medium",
+    "gaps": [
+      "2公里圈内未检索到医疗机构候选",
+      "2公里圈内未检索到银行/ATM候选",
+      "2公里圈内未检索到便利店候选",
+      "2公里圈内未检索到邮局候选",
+      "2公里圈内未检索到警察设施候选",
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 9,
+    "floor_check": {
+      "medical": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "bank_atm": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "convenience": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "post_office": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "police": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}

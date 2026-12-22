@@ -1,0 +1,624 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00606",
+    "name": {
+      "ja": "浦上",
+      "en": "Urakami",
+      "zh": "浦上"
+    },
+    "line_group": [
+      "大村線",
+      "長崎本線"
+    ],
+    "pref": "長崎県",
+    "lat": 32.76537,
+    "lon": 129.86346
+  },
+  "generated_at": "2026-12-22T21:17:14Z",
+  "pois": [
+    {
+      "id": "st00606-001",
+      "category": "convenience",
+      "name": {
+        "ja": "ファミリーマート",
+        "en": "FamilyMart",
+        "zh": "全家便利店"
+      },
+      "desc": {
+        "ja": "ファミリーマートのコンビニエンスストア。駅から約15mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 15 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约15米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 15,
+      "walk_min": 1,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/13930663907",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.7653624,
+      "lon": 129.8636165
+    },
+    {
+      "id": "st00606-002",
+      "category": "bank_atm",
+      "name": {
+        "ja": "Shinwa Bank",
+        "en": "Shinwa Bank",
+        "zh": "Shinwa Bank"
+      },
+      "desc": {
+        "ja": "Shinwa Bankの支店。駅から約84mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 84 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约84米的银行网点，可办理存款、取款与ATM业务，方便旅途中管理资金，具体信息以现场为准。"
+      },
+      "distance_m": 84,
+      "walk_min": 2,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6380332252",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.7652165,
+      "lon": 129.864337
+    },
+    {
+      "id": "st00606-003",
+      "category": "medical",
+      "name": {
+        "ja": "長崎原爆病院",
+        "en": "The Japanese Red Cross Nagasaki Genbaku Hospital",
+        "zh": "长崎原爆病院"
+      },
+      "desc": {
+        "ja": "駅から約101mにある病院。体調を崩した際の受診や薬の購入に対応する。受付はMo-Fr 09:00-17:00（JST）。旅先でも頼れる医療施設。",
+        "en": "Hospital about 101 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约101米的医院，Mo-Fr 09:00-17:00（JST），旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 101,
+      "walk_min": 2,
+      "hours": "Mo-Fr 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/1423820684",
+      "tel": "+81 95-847-1511",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.7649863,
+      "lon": 129.862484,
+      "official_url_pending": "https://www.nagasaki-med.jrc.or.jp/"
+    },
+    {
+      "id": "st00606-004",
+      "category": "shopping",
+      "name": {
+        "ja": "福砂屋",
+        "en": "Fukusaya",
+        "zh": "福砂屋"
+      },
+      "desc": {
+        "ja": "駅から約1760mにあるベーカリー。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Bakery about 1760 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1760米的面包店，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1760,
+      "walk_min": 22,
+      "hours": "Mo-Su 08:30-20:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/5808528653",
+      "tel": "095-822-4532",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.7511887,
+      "lon": 129.8718209,
+      "official_url_pending": "http://www.Fukusaya.co.jp"
+    },
+    {
+      "id": "st00606-005",
+      "category": "post_office",
+      "name": {
+        "ja": "長崎中央郵便局",
+        "en": "长崎中央 Post Office",
+        "zh": "长崎中央邮政局"
+      },
+      "desc": {
+        "ja": "駅から約1841mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 1841 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约1841米的邮局，可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片，具体信息以现场为准。"
+      },
+      "distance_m": 1841,
+      "walk_min": 24,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423820527",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.751057,
+      "lon": 129.873347
+    },
+    {
+      "id": "st00606-006",
+      "category": "shrine_temple",
+      "name": {
+        "ja": "Sanno Shrine",
+        "en": "Sanno Shrine",
+        "zh": "Sanno Shrine"
+      },
+      "desc": {
+        "ja": "駅から約526mにある神社。街なかにありながら落ち着いた雰囲気で、参拝や散策に立ち寄れる。",
+        "en": "Shinto shrine about 526 m from the station, a quiet stop for prayer or a stroll amid the town.",
+        "zh": "距站约526米的神社，闹市中保有清静，可参拜或顺路游览，感受当地的信仰与文化，具体信息以现场为准。"
+      },
+      "distance_m": 526,
+      "walk_min": 7,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6380332923",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.7674001,
+      "lon": 129.8685425
+    },
+    {
+      "id": "st00606-007",
+      "category": "sight",
+      "name": {
+        "ja": "長崎原爆死没者追悼平和祈念館",
+        "en": "Nagasaki National Peace Memorial Hall for the Atomic Bomb Victims",
+        "zh": "长崎原爆死没者追悼平和祈念馆"
+      },
+      "desc": {
+        "ja": "駅から約775mにある記念碑。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Memorial about 775 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约775米的纪念碑，是该区域的代表性看点，适合安排进散步路线慢慢参观，具体信息以现场为准。"
+      },
+      "distance_m": 775,
+      "walk_min": 10,
+      "hours": "Mo-Su 08:30-17:30 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/332341804",
+      "tel": "+81 95-814-0055",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.7722133,
+      "lon": 129.8650507
+    },
+    {
+      "id": "st00606-008",
+      "category": "sight",
+      "name": {
+        "ja": "長崎原爆資料館",
+        "en": "Nagasaki Atomic Bomb Museum",
+        "zh": "长崎原爆资料馆"
+      },
+      "desc": {
+        "ja": "駅から約826mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。入場は有料。",
+        "en": "Museum about 826 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约826米的博物馆·美术馆，入场收费，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 826,
+      "walk_min": 11,
+      "hours": "Mo-Su 08:30-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/718120975",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.7727523,
+      "lon": 129.8644719,
+      "official_url_pending": "https://www.city.nagasaki.lg.jp/peace/"
+    },
+    {
+      "id": "st00606-009",
+      "category": "sight",
+      "name": {
+        "ja": "原爆落下中心碑",
+        "en": "Hypocenter",
+        "zh": "长崎原爆落下中心地碑"
+      },
+      "desc": {
+        "ja": "駅から約932mにある記念碑。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Memorial about 932 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约932米的纪念碑，是该区域的代表性看点，适合安排进散步路线慢慢参观，具体信息以现场为准。"
+      },
+      "distance_m": 932,
+      "walk_min": 12,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1174875329",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.7737502,
+      "lon": 129.8632546
+    },
+    {
+      "id": "st00606-010",
+      "category": "sight",
+      "name": {
+        "ja": "爆心地碑",
+        "en": "Hypocenter Monument",
+        "zh": "原爆點"
+      },
+      "desc": {
+        "ja": "駅から約933mにある記念碑。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Monument about 933 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约933米的纪念碑，是该区域的代表性看点，适合安排进散步路线慢慢参观，具体信息以现场为准。"
+      },
+      "distance_m": 933,
+      "walk_min": 12,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/375933470",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.7737573,
+      "lon": 129.8632372
+    },
+    {
+      "id": "st00606-011",
+      "category": "park",
+      "name": {
+        "ja": "長崎市平和公園",
+        "en": "Nagasaki Peace Park",
+        "zh": "长崎市和平公园"
+      },
+      "desc": {
+        "ja": "駅から約1175mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1175 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1175米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1175,
+      "walk_min": 15,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/497061000",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.7759336,
+      "lon": 129.8636365
+    },
+    {
+      "id": "st00606-012",
+      "category": "sight",
+      "name": {
+        "ja": "Jan Paweł II",
+        "en": "Pope John Paul II",
+        "zh": "Jan Paweł II"
+      },
+      "desc": {
+        "ja": "駅から約1274mにある記念碑。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Memorial about 1274 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1274米的纪念碑，是该区域的代表性看点，适合安排进散步路线慢慢参观，具体信息以现场为准。"
+      },
+      "distance_m": 1274,
+      "walk_min": 16,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/5635848333",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.7761763,
+      "lon": 129.8679745
+    },
+    {
+      "id": "st00606-013",
+      "category": "sight",
+      "name": {
+        "ja": "平和祈念像",
+        "en": "Peace Memorial Statue",
+        "zh": "平和祈念像"
+      },
+      "desc": {
+        "ja": "駅から約1288mにある記念碑。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Memorial about 1288 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1288米的纪念碑，是该区域的代表性看点，适合安排进散步路线慢慢参观，具体信息以现场为准。"
+      },
+      "distance_m": 1288,
+      "walk_min": 17,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1950091467",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.7769421,
+      "lon": 129.8639597,
+      "official_url_pending": "https://scontent.fosl1-1.fna.fbcdn.net/v/t1.0-9/31960514_10212324044917133_1032641598317395968_o.jpg?_nc_cat=0&oh=55b41a3eeeb2c6db7b09aa9b6c532dc7&oe=5B84EB05"
+    },
+    {
+      "id": "st00606-014",
+      "category": "police",
+      "name": {
+        "ja": "長崎県警察本部",
+        "en": "长崎县 Police Headquarters",
+        "zh": "长崎县警察本部"
+      },
+      "desc": {
+        "ja": "駅から約1816mにある警察署。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 1816 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约1816米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往。"
+      },
+      "distance_m": 1816,
+      "walk_min": 23,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/561130219",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.7499144,
+      "lon": 129.8697239
+    },
+    {
+      "id": "st00606-015",
+      "category": "sight",
+      "name": {
+        "ja": "Twenty-Six Martyrs Museum",
+        "en": "Twenty-Six Martyrs Museum",
+        "zh": "Twenty-Six Martyrs Museum"
+      },
+      "desc": {
+        "ja": "駅から約1429mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 1429 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1429米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1429,
+      "walk_min": 18,
+      "hours": "09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/6380332926",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.75451,
+      "lon": 129.8716288
+    },
+    {
+      "id": "st00606-016",
+      "category": "park",
+      "name": {
+        "ja": "稲佐山公園",
+        "en": "Inasayama Park",
+        "zh": "稲佐山公园"
+      },
+      "desc": {
+        "ja": "駅から約1914mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1914 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1914米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1914,
+      "walk_min": 24,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/469891509",
+      "tel": "095-861-7742",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.7563236,
+      "lon": 129.8460417,
+      "official_url_pending": "http://inasayama.net/"
+    },
+    {
+      "id": "st00606-017",
+      "category": "shrine_temple",
+      "name": {
+        "ja": "悟真寺",
+        "en": "Goshinji",
+        "zh": "悟真寺"
+      },
+      "desc": {
+        "ja": "駅から約1473mにある寺院。街なかにありながら落ち着いた雰囲気で、参拝や散策に立ち寄れる。",
+        "en": "Buddhist temple about 1473 m from the station, a quiet stop for prayer or a stroll amid the town.",
+        "zh": "距站约1473米的寺院，闹市中保有清静，可参拜或顺路游览，感受当地的信仰与文化。"
+      },
+      "distance_m": 1473,
+      "walk_min": 19,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/5156016621",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.7521806,
+      "lon": 129.8619965
+    },
+    {
+      "id": "st00606-018",
+      "category": "shrine_temple",
+      "name": {
+        "ja": "福済寺",
+        "en": "Fukusaiji Temple",
+        "zh": "福济寺"
+      },
+      "desc": {
+        "ja": "駅から約1722mにある寺院。街なかにありながら落ち着いた雰囲気で、参拝や散策に立ち寄れる。",
+        "en": "Buddhist temple about 1722 m from the station, a quiet stop for prayer or a stroll amid the town.",
+        "zh": "距站约1722米的寺院，闹市中保有清静，可参拜或顺路游览，感受当地的信仰与文化。"
+      },
+      "distance_m": 1722,
+      "walk_min": 22,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/496831903",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.7532536,
+      "lon": 129.8749277
+    },
+    {
+      "id": "st00606-019",
+      "category": "sight",
+      "name": {
+        "ja": "長崎市永井隆記念館",
+        "en": "Nagai Takashi Memorial Museum",
+        "zh": "长崎市永井隆纪念馆"
+      },
+      "desc": {
+        "ja": "駅から約1519mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 1519 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1519米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1519,
+      "walk_min": 19,
+      "hours": "Mo-Su 09:00-17:00; Dec 29-Jan 03 closed (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4693930592",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.7789038,
+      "lon": 129.8656436
+    },
+    {
+      "id": "st00606-020",
+      "category": "shopping",
+      "name": {
+        "ja": "アミュプラザ長崎　本館",
+        "en": "Amu Plaza Nagasaki",
+        "zh": "Amu Plaza长崎"
+      },
+      "desc": {
+        "ja": "駅から約1679mにある商業施設。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Shopping mall about 1679 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1679米的商业设施，可购物用餐，也适合挑选纪念品，商品与价格以店内为准。"
+      },
+      "distance_m": 1679,
+      "walk_min": 21,
+      "hours": "Mo-Su 10:00-21:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/194531599",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 32.7516993,
+      "lon": 129.8710829,
+      "official_url_pending": "https://amu-n.co.jp/"
+    }
+  ],
+  "coverage": {
+    "poi_count": 20,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 223,
+    "floor_check": {
+      "medical": {
+        "candidates": 11,
+        "selected": 1
+      },
+      "bank_atm": {
+        "candidates": 7,
+        "selected": 1
+      },
+      "convenience": {
+        "candidates": 24,
+        "selected": 1
+      },
+      "post_office": {
+        "candidates": 14,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 9,
+        "selected": 1
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
