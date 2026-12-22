@@ -1,0 +1,509 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00764",
+    "name": {
+      "ja": "白糠",
+      "en": "Shiranuka",
+      "zh": "白糠"
+    },
+    "line_group": [
+      "根室本線",
+      "石勝線"
+    ],
+    "pref": "北海道",
+    "lat": 42.9561,
+    "lon": 144.07774
+  },
+  "generated_at": "2026-12-22T22:10:41Z",
+  "pois": [
+    {
+      "id": "st00764-001",
+      "category": "medical",
+      "name": {
+        "ja": "サツドラ",
+        "en": "Sapporo Drug Store",
+        "zh": "Satsudora"
+      },
+      "desc": {
+        "ja": "駅から約130mにある薬局。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 130 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约130米的药房，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 130,
+      "walk_min": 2,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/10177355756",
+      "tel": "+81 1547 9 2002",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9550013,
+      "lon": 144.0772001,
+      "official_url_pending": "https://satudora.jp/"
+    },
+    {
+      "id": "st00764-002",
+      "category": "food",
+      "name": {
+        "ja": "貴州屋(きしゅうや)",
+        "en": "貴州屋(kishiyuuya)",
+        "zh": "貴州屋(kishiyuuya)"
+      },
+      "desc": {
+        "ja": "駅から約183mにある飲食店。sushi料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 183 m from the station. Serves sushi cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约183米的餐馆主营sushi，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 183,
+      "walk_min": 3,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/11206991872",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9551208,
+      "lon": 144.0795413
+    },
+    {
+      "id": "st00764-003",
+      "category": "convenience",
+      "name": {
+        "ja": "セイコーマート",
+        "en": "Seicomart",
+        "zh": "セイコーマート便利店"
+      },
+      "desc": {
+        "ja": "セイコーマートのコンビニエンスストア。駅から約162mの場所にあり、00:00-24:00（JST）。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 162 m from the station. 00:00-24:00 (JST). Stocks meals, drinks and daily necessities.",
+        "zh": "距站约162米的便利店，00:00-24:00（JST），可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 162,
+      "walk_min": 3,
+      "hours": "00:00-24:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/10177440217",
+      "tel": "01547-2-3330",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9547048,
+      "lon": 144.0783133
+    },
+    {
+      "id": "st00764-004",
+      "category": "food",
+      "name": {
+        "ja": "食事処 エランドール",
+        "en": "食事処 erando-ru",
+        "zh": "食事処 エランドール"
+      },
+      "desc": {
+        "ja": "駅から約185mにある飲食店。食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 185 m from the station. Handy for a meal between sightseeing.",
+        "zh": "距站约185米的餐馆适合旅途中用餐，菜单与价格以店内展示内容为准，具体信息以现场为准。"
+      },
+      "distance_m": 185,
+      "walk_min": 3,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/11206991871",
+      "tel": "01547-2-2711",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9553486,
+      "lon": 144.075715
+    },
+    {
+      "id": "st00764-005",
+      "category": "bank_atm",
+      "name": {
+        "ja": "北海道銀行",
+        "en": "Hokkaido Bank",
+        "zh": "北海道银行"
+      },
+      "desc": {
+        "ja": "北海道銀行の支店。駅から約196mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 196 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约196米的银行网点，可办理存款、取款与ATM业务，方便旅途中管理资金，具体信息以现场为准。"
+      },
+      "distance_m": 196,
+      "walk_min": 3,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/438517216",
+      "tel": "+81 1547 2 2161",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9543704,
+      "lon": 144.0772801
+    },
+    {
+      "id": "st00764-006",
+      "category": "police",
+      "name": {
+        "ja": "釧路警察署白糠交番",
+        "en": "釧路白糠交番 Police Station",
+        "zh": "釧路警察署白糠交番"
+      },
+      "desc": {
+        "ja": "駅から約226mにある交番。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 226 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约226米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往，具体信息以现场为准。"
+      },
+      "distance_m": 226,
+      "walk_min": 3,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/542839954",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9548497,
+      "lon": 144.0799283
+    },
+    {
+      "id": "st00764-007",
+      "category": "food",
+      "name": {
+        "ja": "老麺 やはた",
+        "en": "老麺 yahata",
+        "zh": "老麺 Yahata"
+      },
+      "desc": {
+        "ja": "駅から約244mにある飲食店。ramen料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 244 m from the station. Serves ramen cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约244米的餐馆主营ramen，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 244,
+      "walk_min": 4,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/438517218",
+      "tel": "01547-2-2317",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9555114,
+      "lon": 144.0748551,
+      "official_url_pending": "https://city.hokkai.or.jp/~yahata/"
+    },
+    {
+      "id": "st00764-008",
+      "category": "public_service",
+      "name": {
+        "ja": "やまびこ会館 (やまびこ児童館)",
+        "en": "yamabiko会館 (yamabiko児童館)",
+        "zh": "Yamabiko会館 (yamabiko児童館)"
+      },
+      "desc": {
+        "ja": "駅から約274mにあるコミュニティ施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Community centre about 274 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约274米的社区设施，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 274,
+      "walk_min": 4,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/425953754",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9578611,
+      "lon": 144.0753889
+    },
+    {
+      "id": "st00764-009",
+      "category": "public_service",
+      "name": {
+        "ja": "白糠町役場 社会福祉センター社会教育課",
+        "en": "白糠町役場 社会福祉senta-社会教育課",
+        "zh": "白糠町役场 社会福祉センター社会教育課"
+      },
+      "desc": {
+        "ja": "駅から約291mにある役所・行政施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Civic office about 291 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约291米的行政机构，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 291,
+      "walk_min": 4,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/438518529",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9551927,
+      "lon": 144.0810954
+    },
+    {
+      "id": "st00764-010",
+      "category": "cafe",
+      "name": {
+        "ja": "アズハウス",
+        "en": "azuhausu",
+        "zh": "Azuhausu"
+      },
+      "desc": {
+        "ja": "駅から約302mにあるカフェ。コーヒーや軽食を楽しめ、散策の合間の休憩に向いている。10:00-19:00（JST）。",
+        "en": "Cafe about 302 m from the station for coffee and light meals between sightseeing.",
+        "zh": "距站约302米的咖啡馆，供应咖啡与简餐，适合歇脚小憩，也可以在此稍作休整，具体信息以现场为准。"
+      },
+      "distance_m": 302,
+      "walk_min": 4,
+      "hours": "10:00-19:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/11206991870",
+      "tel": "01547-2-3833",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9554767,
+      "lon": 144.0741312
+    },
+    {
+      "id": "st00764-011",
+      "category": "park",
+      "name": {
+        "ja": "橋北1区さくら公園",
+        "en": "橋北1区sakura公園",
+        "zh": "橋北1区sakura公園"
+      },
+      "desc": {
+        "ja": "駅から約1149mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1149 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1149米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1149,
+      "walk_min": 15,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1046383486",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9561934,
+      "lon": 144.0636211
+    },
+    {
+      "id": "st00764-012",
+      "category": "convenience",
+      "name": {
+        "ja": "セブン-イレブン",
+        "en": "7-Eleven",
+        "zh": "7-11便利店"
+      },
+      "desc": {
+        "ja": "セブン-イレブンのコンビニエンスストア。駅から約359mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 359 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约359米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 359,
+      "walk_min": 5,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/425583118",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9543609,
+      "lon": 144.0740278
+    },
+    {
+      "id": "st00764-013",
+      "category": "post_office",
+      "name": {
+        "ja": "白糠橋北簡易郵便局",
+        "en": "白糠桥北簡易 Post Office",
+        "zh": "白糠桥北簡易邮政局"
+      },
+      "desc": {
+        "ja": "駅から約1297mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 1297 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约1297米的邮局，可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片，具体信息以现场为准。"
+      },
+      "distance_m": 1297,
+      "walk_min": 17,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/4265872843",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9582264,
+      "lon": 144.0620668
+    },
+    {
+      "id": "st00764-014",
+      "category": "medical",
+      "name": {
+        "ja": "ツルハドラッグ",
+        "en": "Tsuruha",
+        "zh": "Tsuruhadoragu"
+      },
+      "desc": {
+        "ja": "駅から約492mにある薬局。体調を崩した際の受診や薬の購入に対応する。受付は09:00-21:00（JST）。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 492 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约492米的药房，09:00-21:00（JST），旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 492,
+      "walk_min": 7,
+      "hours": "09:00-21:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/10017626758",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9542023,
+      "lon": 144.0722854,
+      "official_url_pending": "https://www.tsuruha.co.jp/"
+    },
+    {
+      "id": "st00764-015",
+      "category": "park",
+      "name": {
+        "ja": "コミュニティ広場",
+        "en": "komiyunitei広場",
+        "zh": "コミュニティ广场"
+      },
+      "desc": {
+        "ja": "駅から約1228mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1228 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1228米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1228,
+      "walk_min": 16,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1046383485",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9567176,
+      "lon": 144.0626689
+    },
+    {
+      "id": "st00764-016",
+      "category": "sight",
+      "name": {
+        "ja": "北海道石炭採掘創始の碑",
+        "en": "北海道石炭採掘創始no碑",
+        "zh": "北海道石炭採掘創始no碑"
+      },
+      "desc": {
+        "ja": "駅から約1095mにある記念碑。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Memorial about 1095 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1095米的纪念碑，是该区域的代表性看点，适合安排进散步路线慢慢参观，具体信息以现场为准。"
+      },
+      "distance_m": 1095,
+      "walk_min": 14,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/4248715047",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.9541172,
+      "lon": 144.0909247
+    }
+  ],
+  "coverage": {
+    "poi_count": 16,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 32,
+    "floor_check": {
+      "medical": {
+        "candidates": 3,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 1,
+        "selected": 1
+      },
+      "convenience": {
+        "candidates": 3,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 2,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 1,
+        "selected": 1
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}

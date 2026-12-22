@@ -1,0 +1,579 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00771",
+    "name": {
+      "ja": "長都",
+      "en": "Osatsu",
+      "zh": "长都"
+    },
+    "line_group": [
+      "函館本線",
+      "室蘭本線"
+    ],
+    "pref": "北海道",
+    "lat": 42.85243,
+    "lon": 141.62269
+  },
+  "generated_at": "2026-12-22T22:10:41Z",
+  "pois": [
+    {
+      "id": "st00771-001",
+      "category": "park",
+      "name": {
+        "ja": "長都1号公園",
+        "en": "Osatsu No.1 Park",
+        "zh": "长都1号公园"
+      },
+      "desc": {
+        "ja": "駅から約149mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 149 m from the station, with paths and benches for a rest.",
+        "zh": "距站约149米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 149,
+      "walk_min": 2,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/613391351",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.8537664,
+      "lon": 141.6225129,
+      "official_url_pending": "https://web-ckk.com/"
+    },
+    {
+      "id": "st00771-002",
+      "category": "bank_atm",
+      "name": {
+        "ja": "ゆうちょ銀行",
+        "en": "Japan Post Bank",
+        "zh": "邮储银行"
+      },
+      "desc": {
+        "ja": "ゆうちょ銀行の支店。駅から約174mにあり、預け入れ・引き出しやATMの利用に対応する。窓口はMo-Fr 09:00-16:00; Sa,Su,PH off（JST）。",
+        "en": "Bank about 174 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约174米的银行网点，Mo-Fr 09:00-16:00, Sa, Su, PH off（JST），可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 174,
+      "walk_min": 3,
+      "hours": "Mo-Fr 09:00-16:00; Sa,Su,PH off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/13316193385",
+      "tel": "+81-123-24-2233",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.8527331,
+      "lon": 141.62479,
+      "official_url_pending": "https://www.jp-bank.japanpost.jp/"
+    },
+    {
+      "id": "st00771-003",
+      "category": "post_office",
+      "name": {
+        "ja": "千歳長都駅前郵便局",
+        "en": "Chitose Osatsu-Ekimae Post Office",
+        "zh": "千歳长都站前邮政局"
+      },
+      "desc": {
+        "ja": "駅から約176mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00; Sa,Su,PH off（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 176 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约176米的邮局，Mo-Fr 09:00-17:00, Sa, Su, PH off（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 176,
+      "walk_min": 3,
+      "hours": "Mo-Fr 09:00-17:00; Sa,Su,PH off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/613048906",
+      "tel": "+81-123-24-2233",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.8526835,
+      "lon": 141.6248157,
+      "official_url_pending": "https://www.post.japanpost.jp/"
+    },
+    {
+      "id": "st00771-004",
+      "category": "convenience",
+      "name": {
+        "ja": "セイコーマート",
+        "en": "Seicomart",
+        "zh": "セイコーマート便利店"
+      },
+      "desc": {
+        "ja": "セイコーマートのコンビニエンスストア。駅から約232mの場所にあり、06:00-00:00（JST）。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 232 m from the station. 06:00-00:00 (JST). Stocks meals, drinks and daily necessities.",
+        "zh": "距站约232米的便利店，06:00-00:00（JST），可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 232,
+      "walk_min": 3,
+      "hours": "06:00-00:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/613390828",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.853729,
+      "lon": 141.6249225,
+      "official_url_pending": "https://www.seicomart.co.jp/"
+    },
+    {
+      "id": "st00771-005",
+      "category": "park",
+      "name": {
+        "ja": "長都3号公園",
+        "en": "Osatsu No.3 Park",
+        "zh": "长都3号公园"
+      },
+      "desc": {
+        "ja": "駅から約238mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 238 m from the station, with paths and benches for a rest.",
+        "zh": "距站约238米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 238,
+      "walk_min": 3,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/613047115",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.8515596,
+      "lon": 141.6253594,
+      "official_url_pending": "https://web-ckk.com/"
+    },
+    {
+      "id": "st00771-006",
+      "category": "shopping",
+      "name": {
+        "ja": "フードD",
+        "en": "Food D",
+        "zh": "フードD"
+      },
+      "desc": {
+        "ja": "駅から約1769mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1769 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1769米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1769,
+      "walk_min": 23,
+      "hours": "Mo-Fr 09:30-20:00; Sa-Su 09:00-20:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/611214166",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.8453918,
+      "lon": 141.6421562,
+      "official_url_pending": "https://www.food-d.jp/"
+    },
+    {
+      "id": "st00771-007",
+      "category": "shopping",
+      "name": {
+        "ja": "ダイイチ 千歳店",
+        "en": "daiichi 千歳店",
+        "zh": "ダイイチ 千歳店"
+      },
+      "desc": {
+        "ja": "駅から約995mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 995 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约995米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 995,
+      "walk_min": 13,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/14179757431",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.8435215,
+      "lon": 141.6215051
+    },
+    {
+      "id": "st00771-008",
+      "category": "bank_atm",
+      "name": {
+        "ja": "苫小牧信用金庫",
+        "en": "Tomakomai Shinkin Bank",
+        "zh": "苫小牧信用金庫"
+      },
+      "desc": {
+        "ja": "苫小牧信用金庫の支店。駅から約467mにあり、預け入れ・引き出しやATMの利用に対応する。窓口はMo-Fr 09:00-12:30,13:30-15:00; Sa,Su,PH off（JST）。",
+        "en": "Bank about 467 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约467米的银行网点，Mo-Fr 09:00-12:30, 13:30-15:00, Sa, Su, PH off（JST），可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 467,
+      "walk_min": 6,
+      "hours": "Mo-Fr 09:00-12:30,13:30-15:00; Sa,Su,PH off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/613158207",
+      "tel": "+81-123-27-7233",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.8525607,
+      "lon": 141.6284154,
+      "official_url_pending": "https://www.shinkin.co.jp/tomashin/"
+    },
+    {
+      "id": "st00771-009",
+      "category": "medical",
+      "name": {
+        "ja": "くすりのもりた",
+        "en": "kusurinomorita",
+        "zh": "Kusurinomorita"
+      },
+      "desc": {
+        "ja": "駅から約1641mにある薬局。体調を崩した際の受診や薬の購入に対応する。受付はMo-Fr 08:30-19:00（JST）。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 1641 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1641米的药房，Mo-Fr 08:30-19:00（JST），旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1641,
+      "walk_min": 21,
+      "hours": "Mo-Fr 08:30-19:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/5784354812",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.8435613,
+      "lon": 141.6387835,
+      "official_url_pending": "http://www.moritapharmacy.com/"
+    },
+    {
+      "id": "st00771-010",
+      "category": "convenience",
+      "name": {
+        "ja": "ファミリーマート",
+        "en": "FamilyMart",
+        "zh": "全家便利店"
+      },
+      "desc": {
+        "ja": "ファミリーマートのコンビニエンスストア。駅から約790mの場所にあり、24時間営業。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 790 m from the station. open 24 hours. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约790米的便利店，全天24小时营业，可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 790,
+      "walk_min": 10,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/612789593",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.8579545,
+      "lon": 141.6287828,
+      "official_url_pending": "https://www.family.co.jp/"
+    },
+    {
+      "id": "st00771-011",
+      "category": "food",
+      "name": {
+        "ja": "bistro RUELLE ビストロリュエル",
+        "en": "bistro RUELLE bisutororiyueru",
+        "zh": "bistro RUELLE ビストロリュエル"
+      },
+      "desc": {
+        "ja": "駅から約1835mにある飲食店。french料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業はMo-Sa,PH 17:30-22:00; Su off; \"祝前日\" open（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1835 m from the station. Serves french cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1835米的餐馆主营french，适合旅途中用餐，Mo-Sa, PH 17:30-22:00, Su off, open（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1835,
+      "walk_min": 23,
+      "hours": "Mo-Sa,PH 17:30-22:00; Su off; \"祝前日\" open (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/6110653261",
+      "tel": "+81-123-25-3935",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.8364067,
+      "lon": 141.6280964,
+      "official_url_pending": "https://bistro-ruelle.com/"
+    },
+    {
+      "id": "st00771-012",
+      "category": "public_service",
+      "name": {
+        "ja": "しなの児童館",
+        "en": "shinano児童館",
+        "zh": "Shinano児童館"
+      },
+      "desc": {
+        "ja": "駅から約1758mにあるコミュニティ施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Community centre about 1758 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约1758米的社区设施，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 1758,
+      "walk_min": 22,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/5678734804",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.8372591,
+      "lon": 141.6287737,
+      "official_url_pending": "https://www.city.chitose.lg.jp/docs/95-59102-167-888.html"
+    },
+    {
+      "id": "st00771-013",
+      "category": "public_service",
+      "name": {
+        "ja": "千歳市北信濃コミュニティセンター",
+        "en": "千歳市北信濃komiyuniteisenta-",
+        "zh": "千歳市北信濃コミュニティセンター"
+      },
+      "desc": {
+        "ja": "駅から約1151mにあるコミュニティ施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Community centre about 1151 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约1151米的社区设施，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 1151,
+      "walk_min": 15,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/5678734802",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.8421399,
+      "lon": 141.6241905,
+      "official_url_pending": "https://chitose-choren.jp/community/kita-shinano/"
+    },
+    {
+      "id": "st00771-014",
+      "category": "food",
+      "name": {
+        "ja": "CoCo壱番屋",
+        "en": "CoCo ICHIBANYA",
+        "zh": "CoCo壱番屋"
+      },
+      "desc": {
+        "ja": "駅から約1383mにある飲食店。curry;japanese料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業は11:00-00:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1383 m from the station. Serves curry and japanese cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1383米的餐馆主营curry and japanese，适合旅途中用餐，11:00-00:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1383,
+      "walk_min": 18,
+      "hours": "11:00-00:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/5647846968",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.8409621,
+      "lon": 141.6292607,
+      "official_url_pending": "https://www.ichibanya.co.jp/"
+    },
+    {
+      "id": "st00771-015",
+      "category": "food",
+      "name": {
+        "ja": "イートアップ",
+        "en": "Eat Up",
+        "zh": "I-toapu"
+      },
+      "desc": {
+        "ja": "駅から約932mにある飲食店。食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 932 m from the station. Handy for a meal between sightseeing.",
+        "zh": "距站约932米的餐馆适合旅途中用餐，菜单与价格以店内展示内容为准，具体信息以现场为准。"
+      },
+      "distance_m": 932,
+      "walk_min": 12,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/5125754529",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.845648,
+      "lon": 141.61597,
+      "official_url_pending": "http://www.eatup.co.jp/"
+    },
+    {
+      "id": "st00771-016",
+      "category": "shopping",
+      "name": {
+        "ja": "業務スーパー",
+        "en": "Gyomu Super",
+        "zh": "業務スーパー"
+      },
+      "desc": {
+        "ja": "駅から約1572mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1572 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1572米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1572,
+      "walk_min": 20,
+      "hours": "09:00-22:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/5683427713",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.8382976,
+      "lon": 141.6229244,
+      "official_url_pending": "https://www.gyomusuper.jp/"
+    },
+    {
+      "id": "st00771-017",
+      "category": "medical",
+      "name": {
+        "ja": "市立千歳市民病院",
+        "en": "Chitose City Hospital",
+        "zh": "市立千歳市民病院"
+      },
+      "desc": {
+        "ja": "駅から約1688mにある病院。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Hospital about 1688 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1688米的医院，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1688,
+      "walk_min": 22,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/5784354811",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.8439574,
+      "lon": 141.6398748,
+      "official_url_pending": "https://chitose-shimin-hospital.jp/"
+    },
+    {
+      "id": "st00771-018",
+      "category": "police",
+      "name": {
+        "ja": "札幌方面千歳警察署 新富交番",
+        "en": "札幌方面千歳 新富交番 Police Station",
+        "zh": "札幌方面千歳警察署 新富交番"
+      },
+      "desc": {
+        "ja": "駅から約1861mにある交番。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 1861 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约1861米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往。"
+      },
+      "distance_m": 1861,
+      "walk_min": 24,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/5642894181",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 42.8363835,
+      "lon": 141.6291712,
+      "official_url_pending": "http://www.chitose-syo.police.pref.hokkaido.lg.jp/"
+    }
+  ],
+  "coverage": {
+    "poi_count": 18,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 94,
+    "floor_check": {
+      "medical": {
+        "candidates": 5,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 2,
+        "selected": 2
+      },
+      "convenience": {
+        "candidates": 9,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 1,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 1,
+        "selected": 1
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
