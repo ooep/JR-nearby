@@ -1,0 +1,632 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00582",
+    "name": {
+      "ja": "倉敷市",
+      "en": "Kurashiki-shi",
+      "zh": "倉敷市"
+    },
+    "line_group": [
+      "水島本線"
+    ],
+    "pref": "岡山県",
+    "lat": 34.60093,
+    "lon": 133.76484
+  },
+  "generated_at": "2026-12-22T21:08:48Z",
+  "pois": [
+    {
+      "id": "st00582-001",
+      "category": "shopping",
+      "name": {
+        "ja": "ポンパドウル",
+        "en": "Pompadour",
+        "zh": "Ponpadouru"
+      },
+      "desc": {
+        "ja": "駅から約199mにあるベーカリー。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Bakery about 199 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约199米的面包店，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 199,
+      "walk_min": 3,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/12558212801",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.6017859,
+      "lon": 133.7667549,
+      "official_url_pending": "https://www.pompadour.co.jp/"
+    },
+    {
+      "id": "st00582-002",
+      "category": "bank_atm",
+      "name": {
+        "ja": "香川銀行",
+        "en": "Kagawa Bank Kurashiki Branch",
+        "zh": "香川银行"
+      },
+      "desc": {
+        "ja": "香川銀行の支店。駅から約1622mにあり、預け入れ・引き出しやATMの利用に対応する。窓口はMo-Fr 09:00-15:00（JST）。",
+        "en": "Bank about 1622 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约1622米的银行网点，Mo-Fr 09:00-15:00（JST），可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 1622,
+      "walk_min": 21,
+      "hours": "Mo-Fr 09:00-15:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/6982142311",
+      "tel": "+81 86 422 5252",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.5878403,
+      "lon": 133.7570231,
+      "official_url_pending": "http://kagawabank.co.jp"
+    },
+    {
+      "id": "st00582-003",
+      "category": "convenience",
+      "name": {
+        "ja": "セブン-イレブン",
+        "en": "7-Eleven",
+        "zh": "7-11便利店"
+      },
+      "desc": {
+        "ja": "セブン-イレブンのコンビニエンスストア。駅から約114mの場所にあり、Mo-Su 06:00-00:00（JST）。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 114 m from the station. Mo-Su 06:00-00:00 (JST). Stocks meals, drinks and daily necessities.",
+        "zh": "距站约114米的便利店，Mo-Su 06:00-00:00（JST），可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 114,
+      "walk_min": 2,
+      "hours": "Mo-Su 06:00-00:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/5993390760",
+      "tel": "+81 86 425 3877",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.6015665,
+      "lon": 133.7658096,
+      "official_url_pending": "http://sej.co.jp"
+    },
+    {
+      "id": "st00582-004",
+      "category": "food",
+      "name": {
+        "ja": "とり鳥",
+        "en": "tori鳥",
+        "zh": "Tori鳥"
+      },
+      "desc": {
+        "ja": "駅から約313mにある飲食店。食事ができ、旅の合間の休憩にも使いやすい。営業は17:30-24:00; Su off（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 313 m from the station. Handy for a meal between sightseeing.",
+        "zh": "距站约313米的餐馆适合旅途中用餐，17:30-24:00, Su off（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 313,
+      "walk_min": 4,
+      "hours": "17:30-24:00; Su off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/6400050699",
+      "tel": "+81 86 427 7063",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.6013722,
+      "lon": 133.7682196,
+      "official_url_pending": "https://toritorikurashiki.owst.jp/"
+    },
+    {
+      "id": "st00582-005",
+      "category": "shopping",
+      "name": {
+        "ja": "天満屋ハピーズ",
+        "en": "天満屋hapi-zu",
+        "zh": "天満屋ハピーズ"
+      },
+      "desc": {
+        "ja": "駅から約273mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 273 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约273米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 273,
+      "walk_min": 4,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/3371493034",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.6033847,
+      "lon": 133.7650069
+    },
+    {
+      "id": "st00582-006",
+      "category": "food",
+      "name": {
+        "ja": "ふく杉",
+        "en": "fuku杉",
+        "zh": "Fuku杉"
+      },
+      "desc": {
+        "ja": "駅から約368mにある飲食店。japanese料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業は17:30-01:30; Sa-Su 11:30-14:00,17:30-01:30（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 368 m from the station. Serves japanese cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约368米的餐馆主营japanese，适合旅途中用餐，17:30-01:30, Sa-Su 11:30-14:00, 17:30-01:30（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 368,
+      "walk_min": 5,
+      "hours": "17:30-01:30; Sa-Su 11:30-14:00,17:30-01:30 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/3654081696",
+      "tel": "+81 86 441 7555",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.5991381,
+      "lon": 133.76822,
+      "official_url_pending": "https://fukusugi.owst.jp/"
+    },
+    {
+      "id": "st00582-007",
+      "category": "food",
+      "name": {
+        "ja": "イラヨイ夜市",
+        "en": "irayoi夜市",
+        "zh": "イラヨイ夜市"
+      },
+      "desc": {
+        "ja": "駅から約301mにある飲食店。食事ができ、旅の合間の休憩にも使いやすい。営業は12:00-14:30, 17:30-24:00; Su off（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 301 m from the station. Handy for a meal between sightseeing.",
+        "zh": "距站约301米的餐馆适合旅途中用餐，12:00-14:30, 17:30-24:00, Su off（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 301,
+      "walk_min": 4,
+      "hours": "12:00-14:30, 17:30-24:00; Su off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/6400050696",
+      "tel": "+81 86 425 3551",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.6013882,
+      "lon": 133.7680835,
+      "official_url_pending": "https://akr7504797540.owst.jp/"
+    },
+    {
+      "id": "st00582-008",
+      "category": "cafe",
+      "name": {
+        "ja": "美観neko",
+        "en": "neko cat cafe",
+        "zh": "美观neko"
+      },
+      "desc": {
+        "ja": "駅から約623mにあるカフェ。コーヒーや軽食を楽しめ、散策の合間の休憩に向いている。11:00-21:00; Mo off（JST）。",
+        "en": "Cafe about 623 m from the station for coffee and light meals between sightseeing.",
+        "zh": "距站约623米的咖啡馆，供应咖啡与简餐，适合歇脚小憩，也可以在此稍作休整，具体信息以现场为准。"
+      },
+      "distance_m": 623,
+      "walk_min": 8,
+      "hours": "11:00-21:00; Mo off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4803096721",
+      "tel": "+81 90 2804 1299",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.5966682,
+      "lon": 133.769257,
+      "official_url_pending": "http://mikanneko-299.com/"
+    },
+    {
+      "id": "st00582-009",
+      "category": "post_office",
+      "name": {
+        "ja": "倉敷郵便局",
+        "en": "Kurashiki Post Office",
+        "zh": "倉敷邮政局"
+      },
+      "desc": {
+        "ja": "駅から約697mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 697 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约697米的邮局，Mo-Fr 09:00-17:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 697,
+      "walk_min": 9,
+      "hours": "Mo-Fr 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/12642243150",
+      "tel": "+81-800-0800-111",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.6012114,
+      "lon": 133.7724514,
+      "official_url_pending": "https://www.post.japanpost.jp/cgi-shiten_search/shiten.php?id=15271"
+    },
+    {
+      "id": "st00582-010",
+      "category": "sight",
+      "name": {
+        "ja": "倉敷昆虫館",
+        "en": "Kurashiki Insectarium",
+        "zh": "倉敷昆虫馆"
+      },
+      "desc": {
+        "ja": "駅から約817mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 817 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约817米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 817,
+      "walk_min": 11,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423608944",
+      "tel": "+81 86 422 8207",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.603559,
+      "lon": 133.773171,
+      "official_url_pending": "https://www.shigei.or.jp/ento_museum/index.htm"
+    },
+    {
+      "id": "st00582-011",
+      "category": "medical",
+      "name": {
+        "ja": "マツモトキヨシ",
+        "en": "Matsumoto Kiyoshi",
+        "zh": "Matsumotokiyoshi"
+      },
+      "desc": {
+        "ja": "駅から約1540mにある薬局。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 1540 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1540米的药房，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1540,
+      "walk_min": 20,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6562063854",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.5884039,
+      "lon": 133.7720165,
+      "official_url_pending": "https://www.matsukiyo.co.jp/"
+    },
+    {
+      "id": "st00582-012",
+      "category": "sight",
+      "name": {
+        "ja": "加計美術館",
+        "en": "Kake Museum of Art",
+        "zh": "加計美术馆"
+      },
+      "desc": {
+        "ja": "駅から約840mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。入場は無料。",
+        "en": "Museum about 840 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约840米的博物馆·美术馆，免费开放，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 840,
+      "walk_min": 11,
+      "hours": "Mo-Su,PH 09:00-16:30 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/1423609234",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.595721,
+      "lon": 133.7714865,
+      "official_url_pending": "https://www.kusa.ac.jp/kakebi/"
+    },
+    {
+      "id": "st00582-013",
+      "category": "sight",
+      "name": {
+        "ja": "倉敷考古館",
+        "en": "Kurashiki Archaeological Museum",
+        "zh": "倉敷考古馆"
+      },
+      "desc": {
+        "ja": "駅から約842mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 842 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约842米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 842,
+      "walk_min": 11,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423608962",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.596038,
+      "lon": 133.771863
+    },
+    {
+      "id": "st00582-014",
+      "category": "sight",
+      "name": {
+        "ja": "Yebisu shopping mall (street)",
+        "en": "Yebisu shopping mall (street)",
+        "zh": "Yebisu shopping mall (street)"
+      },
+      "desc": {
+        "ja": "駅から約576mにある観光スポット。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Attraction about 576 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约576米的观光景点，是该区域的代表性看点，适合安排进散步路线慢慢参观，具体信息以现场为准。"
+      },
+      "distance_m": 576,
+      "walk_min": 8,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/12615302801",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.5983182,
+      "lon": 133.7702732
+    },
+    {
+      "id": "st00582-015",
+      "category": "sight",
+      "name": {
+        "ja": "UKIYO-E KURASHIKI",
+        "en": "UKIYO-E KURASHIKI",
+        "zh": "UKIYO-E KURASHIKI"
+      },
+      "desc": {
+        "ja": "駅から約914mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 914 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约914米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 914,
+      "walk_min": 12,
+      "hours": "Mo,We-Su,PH 10:00-18:00; Tu off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/12779023901",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.5965463,
+      "lon": 133.7732839,
+      "official_url_pending": "https://ukiyo-e-kurashiki.jp/"
+    },
+    {
+      "id": "st00582-016",
+      "category": "sight",
+      "name": {
+        "ja": "倉敷アイビースクエア",
+        "en": "Kurashiki Ivy Square",
+        "zh": "倉敷アイビースクエア"
+      },
+      "desc": {
+        "ja": "駅から約1053mにある観光スポット。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Attraction about 1053 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1053米的观光景点，是该区域的代表性看点，适合安排进散步路线慢慢参观，具体信息以现场为准。"
+      },
+      "distance_m": 1053,
+      "walk_min": 14,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/10855641105",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.5945975,
+      "lon": 133.7733913
+    },
+    {
+      "id": "st00582-017",
+      "category": "sight",
+      "name": {
+        "ja": "大山名人記念館",
+        "en": "Oyama Meijin Memorial Museum",
+        "zh": "大山名人紀念馆"
+      },
+      "desc": {
+        "ja": "駅から約1054mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 1054 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1054米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1054,
+      "walk_min": 14,
+      "hours": "09:00-17:15; We off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4838604422",
+      "tel": "+81 86 434 0003",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.5927545,
+      "lon": 133.7706601,
+      "official_url_pending": "https://arsk.jp/oyama/"
+    },
+    {
+      "id": "st00582-018",
+      "category": "police",
+      "name": {
+        "ja": "阿知交番 Police",
+        "en": "阿知交番 Police",
+        "zh": "阿知交番 Police"
+      },
+      "desc": {
+        "ja": "駅から約340mにある交番。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 340 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约340米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往，具体信息以现场为准。"
+      },
+      "distance_m": 340,
+      "walk_min": 5,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423608979",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.5994444,
+      "lon": 133.7680829
+    },
+    {
+      "id": "st00582-019",
+      "category": "convenience",
+      "name": {
+        "ja": "ローソン",
+        "en": "Lawson",
+        "zh": "罗森"
+      },
+      "desc": {
+        "ja": "ローソンのコンビニエンスストア。駅から約1508mの場所にあり、24時間営業。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 1508 m from the station. open 24 hours. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约1508米的便利店，全天24小时营业，可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 1508,
+      "walk_min": 19,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/803774460",
+      "tel": "+81 86 425 8554",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.5914497,
+      "lon": 133.7530581,
+      "official_url_pending": "https://www.lawson.co.jp/"
+    },
+    {
+      "id": "st00582-020",
+      "category": "shopping",
+      "name": {
+        "ja": "ecoeat",
+        "en": "ecoeat",
+        "zh": "ecoeat"
+      },
+      "desc": {
+        "ja": "駅から約267mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 267 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约267米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 267,
+      "walk_min": 4,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/13001251673",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 34.6032537,
+      "lon": 133.7641041,
+      "official_url_pending": "https://www.mottainai-shokuhin-center.org/store/ario-kurashiki/"
+    }
+  ],
+  "coverage": {
+    "poi_count": 20,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 377,
+    "floor_check": {
+      "medical": {
+        "candidates": 20,
+        "selected": 1
+      },
+      "bank_atm": {
+        "candidates": 3,
+        "selected": 1
+      },
+      "convenience": {
+        "candidates": 17,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 10,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 4,
+        "selected": 1
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00586",
+    "name": {
+      "ja": "肥前飯田",
+      "en": "Hizen-Iida",
+      "zh": "肥前飯田"
+    },
+    "line_group": [
+      "長崎本線"
+    ],
+    "pref": "佐賀県",
+    "lat": 33.05566,
+    "lon": 130.15887
+  },
+  "generated_at": "2026-12-22T21:08:49Z",
+  "pois": [
+    {
+      "id": "st00586-001",
+      "category": "police",
+      "name": {
+        "ja": "鹿島警察署七浦駐在所",
+        "en": "Nanaura Residential Police Box",
+        "zh": "鹿岛警察署七浦駐在所"
+      },
+      "desc": {
+        "ja": "駅から約1705mにある駐在所。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 1705 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约1705米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往。"
+      },
+      "distance_m": 1705,
+      "walk_min": 22,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423824195",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.0687576,
+      "lon": 130.1493513
+    },
+    {
+      "id": "st00586-002",
+      "category": "post_office",
+      "name": {
+        "ja": "七浦郵便局",
+        "en": "七浦 Post Office",
+        "zh": "七浦邮政局"
+      },
+      "desc": {
+        "ja": "駅から約1743mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 1743 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约1743米的邮局，可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片，具体信息以现场为准。"
+      },
+      "distance_m": 1743,
+      "walk_min": 22,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423797550",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.0691457,
+      "lon": 130.1493455
+    }
+  ],
+  "coverage": {
+    "poi_count": 2,
+    "radius_m": 2000,
+    "confidence": "low",
+    "gaps": [
+      "2公里圈内未检索到医疗机构候选",
+      "2公里圈内未检索到银行/ATM候选",
+      "2公里圈内未检索到便利店候选",
+      "2公里圈内未检索到观光案内所候选",
+      "站周边候选稀少，仅收录上述条目，商业与餐饮需前往邻近车站周边"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 3,
+    "floor_check": {
+      "medical": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "bank_atm": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "convenience": {
+        "candidates": 0,
+        "selected": 0
+      },
+      "post_office": {
+        "candidates": 1,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 1,
+        "selected": 1
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
