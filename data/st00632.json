@@ -1,0 +1,621 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00632",
+    "name": {
+      "ja": "南福岡",
+      "en": "Minami-Fukuoka",
+      "zh": "南福冈"
+    },
+    "line_group": [
+      "鹿児島本線"
+    ],
+    "pref": "福岡県",
+    "lat": 33.54228,
+    "lon": 130.46017
+  },
+  "generated_at": "2026-12-22T21:25:36Z",
+  "pois": [
+    {
+      "id": "st00632-001",
+      "category": "shopping",
+      "name": {
+        "ja": "マルキョウ 井尻店",
+        "en": "Marukyo Ijiri Shop",
+        "zh": "マルキョウ 井尻店"
+      },
+      "desc": {
+        "ja": "駅から約1675mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1675 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1675米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1675,
+      "walk_min": 21,
+      "hours": "Mo-Su 09:30-22:30 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/231224734",
+      "tel": "092-572-2660",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.5512608,
+      "lon": 130.4456531
+    },
+    {
+      "id": "st00632-002",
+      "category": "park",
+      "name": {
+        "ja": "日の出第２公園",
+        "en": "日no出第２公園",
+        "zh": "日no出第２公園"
+      },
+      "desc": {
+        "ja": "駅から約629mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 629 m from the station, with paths and benches for a rest.",
+        "zh": "距站约629米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 629,
+      "walk_min": 8,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1563743750",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.5450128,
+      "lon": 130.454223
+    },
+    {
+      "id": "st00632-003",
+      "category": "shrine_temple",
+      "name": {
+        "ja": "下の宮　住吉神社",
+        "en": "下no宮　住吉神社",
+        "zh": "下no宮 住吉神社"
+      },
+      "desc": {
+        "ja": "駅から約1409mにある神社。街なかにありながら落ち着いた雰囲気で、参拝や散策に立ち寄れる。",
+        "en": "Shinto shrine about 1409 m from the station, a quiet stop for prayer or a stroll amid the town.",
+        "zh": "距站约1409米的神社，闹市中保有清静，可参拜或顺路游览，感受当地的信仰与文化。"
+      },
+      "distance_m": 1409,
+      "walk_min": 18,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/14234020030",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.543181,
+      "lon": 130.4450097
+    },
+    {
+      "id": "st00632-004",
+      "category": "public_service",
+      "name": {
+        "ja": "ローレル会館",
+        "en": "ro-reru会館",
+        "zh": "ローレル会馆"
+      },
+      "desc": {
+        "ja": "駅から約275mにあるコミュニティ施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Community centre about 275 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约275米的社区设施，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 275,
+      "walk_min": 4,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/176989319",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.541489,
+      "lon": 130.4629817
+    },
+    {
+      "id": "st00632-005",
+      "category": "bank_atm",
+      "name": {
+        "ja": "西日本シティ銀行",
+        "en": "西日本shitei銀行",
+        "zh": "西日本シティ银行"
+      },
+      "desc": {
+        "ja": "西日本シティ銀行の支店。駅から約310mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 310 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约310米的银行网点，可办理存款、取款与ATM业务，方便旅途中管理资金，具体信息以现场为准。"
+      },
+      "distance_m": 310,
+      "walk_min": 4,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/177334068",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.5438689,
+      "lon": 130.4629173
+    },
+    {
+      "id": "st00632-006",
+      "category": "bank_atm",
+      "name": {
+        "ja": "福岡銀行",
+        "en": "福冈 Bank",
+        "zh": "福冈银行"
+      },
+      "desc": {
+        "ja": "福岡銀行の支店。駅から約420mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 420 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约420米的银行网点，可办理存款、取款与ATM业务，方便旅途中管理资金，具体信息以现场为准。"
+      },
+      "distance_m": 420,
+      "walk_min": 6,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/180571881",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.5445186,
+      "lon": 130.4638207
+    },
+    {
+      "id": "st00632-007",
+      "category": "food",
+      "name": {
+        "ja": "イベントバーエデン福岡",
+        "en": "ibentoba-eden福岡",
+        "zh": "イベントバーエデン福冈"
+      },
+      "desc": {
+        "ja": "駅から約392mにある飲食店。食事ができ、旅の合間の休憩にも使いやすい。営業はMo-Su 17:00-23:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 392 m from the station. Handy for a meal between sightseeing.",
+        "zh": "距站约392米的餐馆适合旅途中用餐，Mo-Su 17:00-23:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 392,
+      "walk_min": 5,
+      "hours": "Mo-Su 17:00-23:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/12603895889",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.5457403,
+      "lon": 130.4610004
+    },
+    {
+      "id": "st00632-008",
+      "category": "post_office",
+      "name": {
+        "ja": "福岡雑餉隈郵便局",
+        "en": "福冈雑餉隈 Post Office",
+        "zh": "福冈雑餉隈邮政局"
+      },
+      "desc": {
+        "ja": "駅から約656mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 656 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约656米的邮局，可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片，具体信息以现场为准。"
+      },
+      "distance_m": 656,
+      "walk_min": 9,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423781680",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.547796,
+      "lon": 130.462695
+    },
+    {
+      "id": "st00632-009",
+      "category": "shopping",
+      "name": {
+        "ja": "ナフコ",
+        "en": "nafuko",
+        "zh": "Nafuko"
+      },
+      "desc": {
+        "ja": "駅から約901mにある商業施設。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Shopping mall about 901 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约901米的商业设施，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 901,
+      "walk_min": 12,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/277626460",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.5471535,
+      "lon": 130.4679391
+    },
+    {
+      "id": "st00632-010",
+      "category": "convenience",
+      "name": {
+        "ja": "セブン-イレブン",
+        "en": "7-Eleven",
+        "zh": "7-11便利店"
+      },
+      "desc": {
+        "ja": "セブン-イレブンのコンビニエンスストア。駅から約536mの場所にあり、24時間営業。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 536 m from the station. open 24 hours. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约536米的便利店，全天24小时营业，可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 536,
+      "walk_min": 7,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/584158844",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.5462361,
+      "lon": 130.4568738
+    },
+    {
+      "id": "st00632-011",
+      "category": "convenience",
+      "name": {
+        "ja": "ローソン",
+        "en": "Lawson",
+        "zh": "罗森"
+      },
+      "desc": {
+        "ja": "ローソンのコンビニエンスストア。駅から約653mの場所にあり、24時間営業。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 653 m from the station. open 24 hours. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约653米的便利店，全天24小时营业，可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 653,
+      "walk_min": 9,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/13061131594",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.544512,
+      "lon": 130.4666816
+    },
+    {
+      "id": "st00632-012",
+      "category": "police",
+      "name": {
+        "ja": "福岡県春日警察署",
+        "en": "福冈县春日 Police Station",
+        "zh": "福冈县春日警察署"
+      },
+      "desc": {
+        "ja": "駅から約1352mにある警察署。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 1352 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约1352米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往。"
+      },
+      "distance_m": 1352,
+      "walk_min": 17,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/4995086624",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.5329359,
+      "lon": 130.4695079
+    },
+    {
+      "id": "st00632-013",
+      "category": "medical",
+      "name": {
+        "ja": "府川医院 Fukawa Clinic General Internal Medicine (English Speaking)",
+        "en": "府川医院 Fukawa Clinic General Internal Medicine (English Speaking)",
+        "zh": "府川医院 Fukawa Clinic General Internal Medicine (English Speaking)"
+      },
+      "desc": {
+        "ja": "駅から約1659mにあるクリニック。体調を崩した際の受診や薬の購入に対応する。受付はMo-Fr 08:30-18:00; Sa 08:30-17:00（JST）。旅先でも頼れる医療施設。",
+        "en": "Clinic about 1659 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1659米的诊所，Mo-Fr 08:30-18:00, Sa 08:30-17:00（JST），旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1659,
+      "walk_min": 21,
+      "hours": "Mo-Fr 08:30-18:00; Sa 08:30-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/12863737401",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.5519619,
+      "lon": 130.4465473,
+      "official_url_pending": "https://fukawa-cl.jp/"
+    },
+    {
+      "id": "st00632-014",
+      "category": "medical",
+      "name": {
+        "ja": "ココカラファイン",
+        "en": "Cocokara Fine",
+        "zh": "Kokokarafuain"
+      },
+      "desc": {
+        "ja": "駅から約640mにある薬局。体調を崩した際の受診や薬の購入に対応する。受付は09:00-21:00（JST）。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 640 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约640米的药房，09:00-21:00（JST），旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 640,
+      "walk_min": 8,
+      "hours": "09:00-21:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/13061131595",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.5447152,
+      "lon": 130.4664263
+    },
+    {
+      "id": "st00632-015",
+      "category": "sight",
+      "name": {
+        "ja": "福岡市埋蔵文化財センター",
+        "en": "福岡市埋蔵文化財senta-",
+        "zh": "福冈市埋蔵文化財センター"
+      },
+      "desc": {
+        "ja": "駅から約1483mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 1483 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1483米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1483,
+      "walk_min": 19,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/1423780639",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.555478,
+      "lon": 130.462501
+    },
+    {
+      "id": "st00632-016",
+      "category": "shopping",
+      "name": {
+        "ja": "イオン大野城ショッピングセンター",
+        "en": "ion大野城shiyopingusenta-",
+        "zh": "イオン大野城ショッピングセンター"
+      },
+      "desc": {
+        "ja": "駅から約1542mにある商業施設。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Shopping mall about 1542 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1542米的商业设施，可购物用餐，也适合挑选纪念品，商品与价格以店内为准。"
+      },
+      "distance_m": 1542,
+      "walk_min": 20,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/628954177",
+      "tel": "092-572-2100",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.5380175,
+      "lon": 130.476002,
+      "official_url_pending": "https://onojo.aeonkyushu.com/"
+    },
+    {
+      "id": "st00632-017",
+      "category": "food",
+      "name": {
+        "ja": "サイゼリヤ イオン大野城SC店",
+        "en": "saizeriya ion大野城SC店",
+        "zh": "サイゼリヤ イオン大野城SC店"
+      },
+      "desc": {
+        "ja": "駅から約1555mにある飲食店。italian料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業は11:00-22:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1555 m from the station. Serves italian cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1555米的餐馆主营italian，适合旅途中用餐，11:00-22:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1555,
+      "walk_min": 20,
+      "hours": "11:00-22:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/6154596912",
+      "tel": "092-588-6330",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.5382642,
+      "lon": 130.4762418,
+      "official_url_pending": "https://www.saizeriya.co.jp/restaurant/shop_detail.php?cd=995"
+    },
+    {
+      "id": "st00632-018",
+      "category": "food",
+      "name": {
+        "ja": "新記冰室",
+        "en": "Sun Kee Cafe",
+        "zh": "新纪冰室"
+      },
+      "desc": {
+        "ja": "駅から約1633mにある飲食店。cantonese;chinese料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1633 m from the station. Serves cantonese and chinese cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1633米的餐馆主营cantonese and chinese，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1633,
+      "walk_min": 21,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/10130938139",
+      "tel": "+81 92 707 9168",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.5471584,
+      "lon": 130.4435511,
+      "official_url_pending": "https://www.sunkeecafejp.com/"
+    },
+    {
+      "id": "st00632-019",
+      "category": "public_service",
+      "name": {
+        "ja": "Royal Chester Fukuoka",
+        "en": "Royal Chester Fukuoka",
+        "zh": "Royal Chester Fukuoka"
+      },
+      "desc": {
+        "ja": "駅から約1143mにあるコミュニティ施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Community centre about 1143 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约1143米的社区设施，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 1143,
+      "walk_min": 15,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/495124811",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.5420413,
+      "lon": 130.4725023
+    },
+    {
+      "id": "st00632-020",
+      "category": "park",
+      "name": {
+        "ja": "日の出児童遊園",
+        "en": "日no出児童遊園",
+        "zh": "日no出児童遊園"
+      },
+      "desc": {
+        "ja": "駅から約666mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 666 m from the station, with paths and benches for a rest.",
+        "zh": "距站约666米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 666,
+      "walk_min": 9,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1563743751",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 33.54491,
+      "lon": 130.4537155
+    }
+  ],
+  "coverage": {
+    "poi_count": 20,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 278,
+    "floor_check": {
+      "medical": {
+        "candidates": 18,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 6,
+        "selected": 2
+      },
+      "convenience": {
+        "candidates": 41,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 11,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 5,
+        "selected": 1
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
