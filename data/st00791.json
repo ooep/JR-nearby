@@ -1,0 +1,635 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00791",
+    "name": {
+      "ja": "函館",
+      "en": "Hakodate",
+      "zh": "函馆"
+    },
+    "line_group": [
+      "函館本線",
+      "室蘭本線",
+      "道南いさりび鉄道線"
+    ],
+    "pref": "北海道",
+    "lat": 41.77405,
+    "lon": 140.72598
+  },
+  "generated_at": "2026-12-22T22:19:43Z",
+  "pois": [
+    {
+      "id": "st00791-001",
+      "category": "cafe",
+      "name": {
+        "ja": "タリーズコーヒー 函館駅店",
+        "en": "Tully's Coffee",
+        "zh": "タリーズコーヒー 函馆站店"
+      },
+      "desc": {
+        "ja": "駅から約47mにあるカフェ。コーヒーや軽食を楽しめ、散策の合間の休憩に向いている。Mo-Su 07:30-19:00（JST）。",
+        "en": "Cafe about 47 m from the station for coffee and light meals between sightseeing.",
+        "zh": "距站约47米的咖啡馆，供应咖啡与简餐，适合歇脚小憩，也可以在此稍作休整，具体信息以现场为准。"
+      },
+      "distance_m": 47,
+      "walk_min": 1,
+      "hours": "Mo-Su 07:30-19:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/14165166401",
+      "tel": "0138-24-3855",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7736953,
+      "lon": 140.726297,
+      "official_url_pending": "https://shop.tullys.co.jp/detail/5170885"
+    },
+    {
+      "id": "st00791-002",
+      "category": "convenience",
+      "name": {
+        "ja": "セブン-イレブン",
+        "en": "7-Eleven",
+        "zh": "7-11便利店"
+      },
+      "desc": {
+        "ja": "セブン-イレブンのコンビニエンスストア。駅から約403mの場所にあり、24時間営業。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 403 m from the station. open 24 hours. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约403米的便利店，全天24小时营业，可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 403,
+      "walk_min": 6,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/550528274",
+      "tel": "+81 138 22 8112",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7707446,
+      "lon": 140.7239738,
+      "official_url_pending": "https://www.sej.co.jp/shop/"
+    },
+    {
+      "id": "st00791-003",
+      "category": "police",
+      "name": {
+        "ja": "函館西警察署 函館駅前交番",
+        "en": "Hakodate Ekimae Police Box",
+        "zh": "函馆西警察署 函馆站前交番"
+      },
+      "desc": {
+        "ja": "駅から約210mにある交番。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 210 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约210米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往，具体信息以现场为准。"
+      },
+      "distance_m": 210,
+      "walk_min": 3,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2651640317",
+      "tel": "+81 138-22-4736",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7726,
+      "lon": 140.7276111
+    },
+    {
+      "id": "st00791-004",
+      "category": "bank_atm",
+      "name": {
+        "ja": "北洋銀行",
+        "en": "North Pacific Bank",
+        "zh": "北洋银行"
+      },
+      "desc": {
+        "ja": "北洋銀行の支店。駅から約221mにあり、預け入れ・引き出しやATMの利用に対応する。窓口はMo-Fr 09:00-15:00（JST）。",
+        "en": "Bank about 221 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约221米的银行网点，Mo-Fr 09:00-15:00（JST），可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 221,
+      "walk_min": 3,
+      "hours": "Mo-Fr 09:00-15:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2664631378",
+      "tel": "+81 138 23 8511",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7723566,
+      "lon": 140.7273861,
+      "official_url_pending": "https://www.hokuyobank.co.jp/"
+    },
+    {
+      "id": "st00791-005",
+      "category": "food",
+      "name": {
+        "ja": "よさこい",
+        "en": "YOSAKOI for seafood dishes",
+        "zh": "Yosakoi"
+      },
+      "desc": {
+        "ja": "駅から約229mにある飲食店。japanese;regional料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業はMo-Su 06:00-14:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 229 m from the station. Serves japanese and regional cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约229米的餐馆主营japanese and regional，适合旅途中用餐，Mo-Su 06:00-14:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 229,
+      "walk_min": 3,
+      "hours": "Mo-Su 06:00-14:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2315842170",
+      "tel": "+81 138 23 3751",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7724756,
+      "lon": 140.7241948,
+      "official_url_pending": "http://www.sakaeyanet.com"
+    },
+    {
+      "id": "st00791-006",
+      "category": "sight",
+      "name": {
+        "ja": "市立函館博物館郷土資料館 旧金森洋物店",
+        "en": "Ichijo Hakodate Museum Local Museum Former Kanemori Yoko",
+        "zh": "舊金森洋物店"
+      },
+      "desc": {
+        "ja": "駅から約1404mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 1404 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1404米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1404,
+      "walk_min": 18,
+      "hours": "Tu-Su 09:00-16:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/5840008498",
+      "tel": "+81 138 23 3095",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7660733,
+      "lon": 140.7128502,
+      "official_url_pending": "https://www.city.hakodate.hokkaido.jp/docs/2015121000073/"
+    },
+    {
+      "id": "st00791-007",
+      "category": "sight",
+      "name": {
+        "ja": "函館市青函連絡船記念館 摩周丸",
+        "en": "Ferry Memorial Ship Mashu-maru",
+        "zh": "摩周丸號"
+      },
+      "desc": {
+        "ja": "駅から約358mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。入場は有料。",
+        "en": "Museum about 358 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约358米的博物馆·美术馆，入场收费，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 358,
+      "walk_min": 5,
+      "hours": "Mo-Su 08:30-18:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/263925780",
+      "tel": "+81 138 27 2500",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7729563,
+      "lon": 140.7219166,
+      "official_url_pending": "https://mashumaru.com/"
+    },
+    {
+      "id": "st00791-008",
+      "category": "post_office",
+      "name": {
+        "ja": "函館中央郵便局",
+        "en": "Hakodate Chuo Post Office",
+        "zh": "函馆中央邮政局"
+      },
+      "desc": {
+        "ja": "駅から約660mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。24時間営業。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 660 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约660米的邮局，全天24小时营业，可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 660,
+      "walk_min": 9,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2664640426",
+      "tel": "+81 138 22 9125",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7739571,
+      "lon": 140.7339376
+    },
+    {
+      "id": "st00791-009",
+      "category": "sight",
+      "name": {
+        "ja": "箱館高田屋嘉兵衛資料館",
+        "en": "Museum of Kahei Takadaya",
+        "zh": "箱馆高田屋嘉兵衛资料馆"
+      },
+      "desc": {
+        "ja": "駅から約1142mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 1142 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1142米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1142,
+      "walk_min": 15,
+      "hours": "Fr-We 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/6041563587",
+      "tel": "+81 138 27 5226",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7658488,
+      "lon": 140.7176916
+    },
+    {
+      "id": "st00791-010",
+      "category": "police",
+      "name": {
+        "ja": "函館西警察署",
+        "en": "Hakodate-Nishi Police Station",
+        "zh": "函馆西警察署"
+      },
+      "desc": {
+        "ja": "駅から約1215mにある警察署。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 1215 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约1215米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往。"
+      },
+      "distance_m": 1215,
+      "walk_min": 16,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/261185629",
+      "tel": "+81-138-42-0110",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7841464,
+      "lon": 140.7315734,
+      "official_url_pending": "https://www.police.pref.hokkaido.lg.jp/00ps/h-nishi-syo/"
+    },
+    {
+      "id": "st00791-011",
+      "category": "sight",
+      "name": {
+        "ja": "北海道坂本龍馬記念館",
+        "en": "Hokkaido Sakamoto Ryoma Museum",
+        "zh": "北海道坂本龙马纪念馆"
+      },
+      "desc": {
+        "ja": "駅から約1280mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 1280 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1280米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1280,
+      "walk_min": 16,
+      "hours": "Mo-Su,PH 08:00-18:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2474762683",
+      "tel": "+81 138 24 1115",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7639259,
+      "lon": 140.7186288,
+      "official_url_pending": "https://www.ryoma1115.com/"
+    },
+    {
+      "id": "st00791-012",
+      "category": "medical",
+      "name": {
+        "ja": "函館赤十字病院",
+        "en": "Hakodate Red Cross Hospital",
+        "zh": "函馆赤十字病院"
+      },
+      "desc": {
+        "ja": "駅から約1330mにある病院。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Hospital about 1330 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1330米的医院，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1330,
+      "walk_min": 17,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/261020510",
+      "tel": "+81 138 51 5315",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7784713,
+      "lon": 140.7408883,
+      "official_url_pending": "http://www.hakodate.jrc.or.jp/"
+    },
+    {
+      "id": "st00791-013",
+      "category": "sight",
+      "name": {
+        "ja": "北島三郎記念館",
+        "en": "Kitajima Saburo Museum",
+        "zh": "北岛三郎纪念馆"
+      },
+      "desc": {
+        "ja": "駅から約1338mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Museum about 1338 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1338米的博物馆·美术馆，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1338,
+      "walk_min": 17,
+      "hours": "Mo-Su 09:00-18:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/5350254021",
+      "tel": "+81 138 26 3600",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7667255,
+      "lon": 140.7131817
+    },
+    {
+      "id": "st00791-014",
+      "category": "sight",
+      "name": {
+        "ja": "函館市北方民族資料館",
+        "en": "Hakodate Museum of Northern Peoples",
+        "zh": "北方民族资料馆"
+      },
+      "desc": {
+        "ja": "駅から約1397mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。入場は有料。",
+        "en": "Museum about 1397 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1397米的博物馆·美术馆，入场收费，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1397,
+      "walk_min": 18,
+      "hours": "Mo-Su 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2519645004",
+      "tel": "+81 138 22 4128",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7672054,
+      "lon": 140.7118498,
+      "official_url_pending": "http://www.zaidan-hakodate.com/hoppominzoku/#sisetu"
+    },
+    {
+      "id": "st00791-015",
+      "category": "sight",
+      "name": {
+        "ja": "舊英國領事館",
+        "en": "Former British Consulate of Hakodate",
+        "zh": "舊英国領事馆"
+      },
+      "desc": {
+        "ja": "駅から約1552mにある博物館・美術館。周辺を代表する見どころの一つで、散策の目的地にしやすい。入場は有料。",
+        "en": "Museum about 1552 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1552米的博物馆·美术馆，入场收费，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1552,
+      "walk_min": 20,
+      "hours": "Mo-Su 09:00-19:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4591148625",
+      "tel": "+81 138 27 8159",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7659793,
+      "lon": 140.7107059,
+      "official_url_pending": "http://kakodate-kankou.com/british/"
+    },
+    {
+      "id": "st00791-016",
+      "category": "shrine_temple",
+      "name": {
+        "ja": "東本願寺函館別院",
+        "en": "Ōtani Hongan-ji Hakodate Betsu-in",
+        "zh": "东本願寺"
+      },
+      "desc": {
+        "ja": "駅から約1569mにある寺院。街なかにありながら落ち着いた雰囲気で、参拝や散策に立ち寄れる。",
+        "en": "Buddhist temple about 1569 m from the station, a quiet stop for prayer or a stroll amid the town.",
+        "zh": "距站约1569米的寺院，闹市中保有清静，可参拜或顺路游览，感受当地的信仰与文化。"
+      },
+      "distance_m": 1569,
+      "walk_min": 20,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/5841516985",
+      "tel": "+81 138-22-0134",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7630683,
+      "lon": 140.7141044,
+      "official_url_pending": "https://www.higashihonganji.or.jp/"
+    },
+    {
+      "id": "st00791-017",
+      "category": "park",
+      "name": {
+        "ja": "元町公園",
+        "en": "Motomachi Park",
+        "zh": "元町公园"
+      },
+      "desc": {
+        "ja": "駅から約1664mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1664 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1664米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1664,
+      "walk_min": 21,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/41128611",
+      "tel": "+81 138 27 3333",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7655013,
+      "lon": 140.7095144,
+      "official_url_pending": "https://www.hakonavi.ne.jp/"
+    },
+    {
+      "id": "st00791-018",
+      "category": "sight",
+      "name": {
+        "ja": "旧函館区公会堂",
+        "en": "Old Hakodate Public Hall",
+        "zh": "舊函馆区公會堂"
+      },
+      "desc": {
+        "ja": "駅から約1734mにある観光スポット。周辺を代表する見どころの一つで、散策の目的地にしやすい。",
+        "en": "Attraction about 1734 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1734米的观光景点，是该区域的代表性看点，适合安排进散步路线慢慢参观，具体信息以现场为准。"
+      },
+      "distance_m": 1734,
+      "walk_min": 22,
+      "hours": "Mo-Su 09:00-19:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2519645005",
+      "tel": "+81 138 22 1001",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7650377,
+      "lon": 140.7089208,
+      "official_url_pending": "http://www.zaidan-hakodate.com/koukaido/"
+    },
+    {
+      "id": "st00791-019",
+      "category": "shrine_temple",
+      "name": {
+        "ja": "船魂神社",
+        "en": "Funadama Shrine",
+        "zh": "船魂神社"
+      },
+      "desc": {
+        "ja": "駅から約1772mにある神社。街なかにありながら落ち着いた雰囲気で、参拝や散策に立ち寄れる。",
+        "en": "Shinto shrine about 1772 m from the station, a quiet stop for prayer or a stroll amid the town.",
+        "zh": "距站约1772米的神社，闹市中保有清静，可参拜或顺路游览，感受当地的信仰与文化。"
+      },
+      "distance_m": 1772,
+      "walk_min": 23,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/4508571711",
+      "tel": "+81 138 23 2306",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7634249,
+      "lon": 140.7100491,
+      "official_url_pending": "https://www.funadama.com/"
+    },
+    {
+      "id": "st00791-020",
+      "category": "shrine_temple",
+      "name": {
+        "ja": "函館護国神社",
+        "en": "Hakodate Gokoku-jinja Shrine",
+        "zh": "函馆護国神社"
+      },
+      "desc": {
+        "ja": "駅から約1944mにある神社。街なかにありながら落ち着いた雰囲気で、参拝や散策に立ち寄れる。",
+        "en": "Shinto shrine about 1944 m from the station, a quiet stop for prayer or a stroll amid the town.",
+        "zh": "距站约1944米的神社，闹市中保有清静，可参拜或顺路游览，感受当地的信仰与文化。"
+      },
+      "distance_m": 1944,
+      "walk_min": 25,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/4508527990",
+      "tel": "+81 138 23 0950",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7593028,
+      "lon": 140.7133798,
+      "official_url_pending": "http://hakodate-gokoku.jp/"
+    }
+  ],
+  "coverage": {
+    "poi_count": 20,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 351,
+    "floor_check": {
+      "medical": {
+        "candidates": 11,
+        "selected": 1
+      },
+      "bank_atm": {
+        "candidates": 9,
+        "selected": 1
+      },
+      "convenience": {
+        "candidates": 29,
+        "selected": 1
+      },
+      "post_office": {
+        "candidates": 12,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 4,
+        "selected": 2
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}

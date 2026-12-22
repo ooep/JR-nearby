@@ -1,0 +1,602 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00790",
+    "name": {
+      "ja": "五稜郭",
+      "en": "Goryōkaku",
+      "zh": "五稜郭"
+    },
+    "line_group": [
+      "函館本線",
+      "室蘭本線",
+      "道南いさりび鉄道線"
+    ],
+    "pref": "北海道",
+    "lat": 41.80347,
+    "lon": 140.73354
+  },
+  "generated_at": "2026-12-22T22:19:43Z",
+  "pois": [
+    {
+      "id": "st00790-001",
+      "category": "cafe",
+      "name": {
+        "ja": "コミュニティー喫茶ミオ",
+        "en": "komiyunitei-喫茶mio",
+        "zh": "コミュニティー喫茶ミオ"
+      },
+      "desc": {
+        "ja": "駅から約1607mにあるカフェ。コーヒーや軽食を楽しめ、散策の合間の休憩に向いている。",
+        "en": "Cafe about 1607 m from the station for coffee and light meals between sightseeing.",
+        "zh": "距站约1607米的咖啡馆，供应咖啡与简餐，适合歇脚小憩，也可以在此稍作休整，具体信息以现场为准。"
+      },
+      "distance_m": 1607,
+      "walk_min": 21,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/261183458",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7903777,
+      "lon": 140.741756
+    },
+    {
+      "id": "st00790-002",
+      "category": "medical",
+      "name": {
+        "ja": "産婦人科白鳥クリニック",
+        "en": "Sanka gynecology Hakucho Clinic",
+        "zh": "産婦人科白鸟クリニック"
+      },
+      "desc": {
+        "ja": "駅から約1369mにある病院。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Hospital about 1369 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1369米的医院，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1369,
+      "walk_min": 18,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/2666377852",
+      "tel": "+81 138 44 5588",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7954124,
+      "lon": 140.7460312,
+      "official_url_pending": "https://www1.ncv.ne.jp/~swan5588/"
+    },
+    {
+      "id": "st00790-003",
+      "category": "park",
+      "name": {
+        "ja": "八幡公園",
+        "en": "Yahata Park",
+        "zh": "八幡公园"
+      },
+      "desc": {
+        "ja": "駅から約1333mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 1333 m from the station, with paths and benches for a rest.",
+        "zh": "距站约1333米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 1333,
+      "walk_min": 17,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/484901567",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7918403,
+      "lon": 140.7374388
+    },
+    {
+      "id": "st00790-004",
+      "category": "park",
+      "name": {
+        "ja": "港公園",
+        "en": "Minato Park",
+        "zh": "港公园"
+      },
+      "desc": {
+        "ja": "駅から約633mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 633 m from the station, with paths and benches for a rest.",
+        "zh": "距站约633米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 633,
+      "walk_min": 8,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/604671875",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.8022188,
+      "lon": 140.7260921
+    },
+    {
+      "id": "st00790-005",
+      "category": "onsen_sento",
+      "name": {
+        "ja": "富岡温泉センター",
+        "en": "富岡温泉senta-",
+        "zh": "富冈温泉センター"
+      },
+      "desc": {
+        "ja": "駅から約794mにある銭湯・温浴施設。歩き疲れた一日の終わりに湯船で体を温められる。",
+        "en": "Public bathhouse about 794 m from the station, a warm soak after a long day of walking.",
+        "zh": "距站约794米的钱汤·洗浴设施，走累一天后可泡个热水澡放松，入浴礼仪以馆内提示为准。"
+      },
+      "distance_m": 794,
+      "walk_min": 10,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/603490215",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.8060231,
+      "lon": 140.7424881
+    },
+    {
+      "id": "st00790-006",
+      "category": "shopping",
+      "name": {
+        "ja": "ラルズマート",
+        "en": "Ralse Mart",
+        "zh": "Raruzuma-to"
+      },
+      "desc": {
+        "ja": "駅から約1061mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1061 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1061米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1061,
+      "walk_min": 14,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/261174488",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7965371,
+      "lon": 140.7423316
+    },
+    {
+      "id": "st00790-007",
+      "category": "convenience",
+      "name": {
+        "ja": "セブンイレブン函館田家町店",
+        "en": "7-Eleven Hakodate Choau Point",
+        "zh": "セブンイレブン函馆田家町店"
+      },
+      "desc": {
+        "ja": "セブンイレブン函館田家町店のコンビニエンスストア。駅から約1097mの場所にあり、24時間営業。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 1097 m from the station. open 24 hours. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约1097米的便利店，全天24小时营业，可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 1097,
+      "walk_min": 14,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/261020839",
+      "tel": "+81 138 43 4333",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7976456,
+      "lon": 140.7442278,
+      "official_url_pending": "https://www.sej.co.jp/"
+    },
+    {
+      "id": "st00790-008",
+      "category": "bank_atm",
+      "name": {
+        "ja": "道南うみ街信用金庫 ばんだい支店",
+        "en": "道南umi街信用金庫 bandai支店",
+        "zh": "道南umi街信用金庫 Bandai支店"
+      },
+      "desc": {
+        "ja": "道南うみ街信用金庫 ばんだい支店の支店。駅から約1617mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 1617 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约1617米的银行网点，可办理存款、取款与ATM业务，方便旅途中管理资金，具体信息以现场为准。"
+      },
+      "distance_m": 1617,
+      "walk_min": 21,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/8327464899",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7889449,
+      "lon": 140.7343859
+    },
+    {
+      "id": "st00790-009",
+      "category": "convenience",
+      "name": {
+        "ja": "セイコーマート",
+        "en": "Seicomart",
+        "zh": "セイコーマート便利店"
+      },
+      "desc": {
+        "ja": "セイコーマートのコンビニエンスストア。駅から約1306mの場所にあり、Mo-Su 06:00-00:00（JST）。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 1306 m from the station. Mo-Su 06:00-00:00 (JST). Stocks meals, drinks and daily necessities.",
+        "zh": "距站约1306米的便利店，Mo-Su 06:00-00:00（JST），可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 1306,
+      "walk_min": 17,
+      "hours": "Mo-Su 06:00-00:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/261183335",
+      "tel": "+81 138 42 1522",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7980477,
+      "lon": 140.7475136,
+      "official_url_pending": "https://www.seicomart.co.jp/storemap/index.cgi?nbr=22167"
+    },
+    {
+      "id": "st00790-010",
+      "category": "post_office",
+      "name": {
+        "ja": "函館白鳥郵便局",
+        "en": "Hakodate ShiratorI Post Office",
+        "zh": "函馆白鸟邮政局"
+      },
+      "desc": {
+        "ja": "駅から約1329mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 1329 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约1329米的邮局，Mo-Fr 09:00-17:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 1329,
+      "walk_min": 17,
+      "hours": "Mo-Fr 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/261020036",
+      "tel": "+81 138 42 9360",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7960885,
+      "lon": 140.7461502,
+      "official_url_pending": "http://map.japanpost.jp/p/search/dtl/300194107000"
+    },
+    {
+      "id": "st00790-011",
+      "category": "police",
+      "name": {
+        "ja": "函館中央警察署",
+        "en": "Hakodate-chuo Police Station",
+        "zh": "函馆中央警察署"
+      },
+      "desc": {
+        "ja": "駅から約1741mにある警察署。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 1741 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约1741米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往。"
+      },
+      "distance_m": 1741,
+      "walk_min": 22,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/261019048",
+      "tel": "+81-138-54-0110",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7959951,
+      "lon": 140.7519977,
+      "official_url_pending": "https://www.police.pref.hokkaido.lg.jp/00ps/h-chuo-syo/"
+    },
+    {
+      "id": "st00790-012",
+      "category": "police",
+      "name": {
+        "ja": "北海道警察 函館方面本部",
+        "en": "Hokkaido Hakodate-Area Police Headquarters",
+        "zh": "北海道警察 函馆方面本部"
+      },
+      "desc": {
+        "ja": "駅から約1741mにある警察署。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 1741 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约1741米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往。"
+      },
+      "distance_m": 1741,
+      "walk_min": 22,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1533150925",
+      "tel": "+81-138-31-0110",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7959951,
+      "lon": 140.7519977,
+      "official_url_pending": "https://www.police.pref.hokkaido.lg.jp/00ps/hakodatehonbu/"
+    },
+    {
+      "id": "st00790-013",
+      "category": "public_service",
+      "name": {
+        "ja": "函館市中央図書館",
+        "en": "Hakodate City Central Library",
+        "zh": "函馆市中央图书馆"
+      },
+      "desc": {
+        "ja": "駅から約1765mにある図書館。手続きや調べ物、休憩に利用できる公共の施設。詳細は現地の案内を参照。",
+        "en": "Library about 1765 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约1765米的图书馆，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 1765,
+      "walk_min": 23,
+      "hours": "09:30-20:00; We off; Fr[-1] off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/261020513",
+      "tel": "+81-138-35-5500",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7981869,
+      "lon": 140.7536144,
+      "official_url_pending": "https://hakodate-lib.jp/"
+    },
+    {
+      "id": "st00790-014",
+      "category": "medical",
+      "name": {
+        "ja": "佐藤皮膚科・ 循環器内科医院",
+        "en": "Sato Dermatology · Cardiovascular Medicioe Clinic",
+        "zh": "佐藤皮膚科・ 循环器内科医院"
+      },
+      "desc": {
+        "ja": "駅から約1791mにある病院。体調を崩した際の受診や薬の購入に対応する。受付はMo-Fr 10:00-19:00; Sa 09:00-12:00（JST）。旅先でも頼れる医療施設。",
+        "en": "Hospital about 1791 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1791米的医院，Mo-Fr 10:00-19:00, Sa 09:00-12:00（JST），旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1791,
+      "walk_min": 23,
+      "hours": "Mo-Fr 10:00-19:00; Sa 09:00-12:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2666540314",
+      "tel": "+81 138 55 7005",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7947842,
+      "lon": 140.7517291,
+      "official_url_pending": "https://satoh-hifukajyunkankinaika.com/"
+    },
+    {
+      "id": "st00790-015",
+      "category": "shrine_temple",
+      "name": {
+        "ja": "最上寺",
+        "en": "Saijoji",
+        "zh": "最上寺"
+      },
+      "desc": {
+        "ja": "駅から約1893mにある寺院。街なかにありながら落ち着いた雰囲気で、参拝や散策に立ち寄れる。",
+        "en": "Buddhist temple about 1893 m from the station, a quiet stop for prayer or a stroll amid the town.",
+        "zh": "距站约1893米的寺院，闹市中保有清静，可参拜或顺路游览，感受当地的信仰与文化。"
+      },
+      "distance_m": 1893,
+      "walk_min": 24,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/4805838261",
+      "tel": "+81 138-56-0572",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7953532,
+      "lon": 140.7536187
+    },
+    {
+      "id": "st00790-016",
+      "category": "food",
+      "name": {
+        "ja": "天金",
+        "en": "TENKIN",
+        "zh": "天金"
+      },
+      "desc": {
+        "ja": "駅から約1895mにある飲食店。friture料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業はMo-Su 11:30-14:00, 17:00-21:30（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1895 m from the station. Serves friture cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1895米的餐馆主营friture，适合旅途中用餐，Mo-Su 11:30-14:00, 17:00-21:30（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1895,
+      "walk_min": 24,
+      "hours": "Mo-Su 11:30-14:00, 17:00-21:30 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4801220197",
+      "tel": "+81 138 55 2686",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7942921,
+      "lon": 140.752804,
+      "official_url_pending": "https://r.gnavi.co.jp/eny61tvm0000/"
+    },
+    {
+      "id": "st00790-017",
+      "category": "food",
+      "name": {
+        "ja": "よし庵",
+        "en": "Yoshi-An",
+        "zh": "Yoshi庵"
+      },
+      "desc": {
+        "ja": "駅から約688mにある飲食店。seafood料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業は17:00-23:00; Mo off（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 688 m from the station. Serves seafood cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约688米的餐馆主营seafood，适合旅途中用餐，17:00-23:00, Mo off（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 688,
+      "walk_min": 9,
+      "hours": "17:00-23:00; Mo off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/8336739747",
+      "tel": "+81-138-42-7611",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7972907,
+      "lon": 140.7339594
+    },
+    {
+      "id": "st00790-018",
+      "category": "food",
+      "name": {
+        "ja": "ラッキーピエロ 五稜郭公園前店",
+        "en": "Lucky Pierrot Goryokakukoenmae",
+        "zh": "ラッキーピエロ 五稜郭公园前店"
+      },
+      "desc": {
+        "ja": "駅から約1919mにある飲食店。burger料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業はMo-Su 10:00-00:30（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1919 m from the station. Serves burger cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1919米的餐馆主营burger，适合旅途中用餐，Mo-Su 10:00-00:30（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1919,
+      "walk_min": 24,
+      "hours": "Mo-Su 10:00-00:30 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/2514003473",
+      "tel": "+81 138 55 4424",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7943425,
+      "lon": 140.7531821,
+      "official_url_pending": "http://luckypierrot.jp/shop/goryokaku"
+    },
+    {
+      "id": "st00790-019",
+      "category": "sight",
+      "name": {
+        "ja": "五稜郭タワー",
+        "en": "Goryokaku Tower",
+        "zh": "五稜郭塔"
+      },
+      "desc": {
+        "ja": "駅から約1957mにある展望スポット。周辺を代表する見どころの一つで、散策の目的地にしやすい。入場は有料。",
+        "en": "Viewpoint about 1957 m from the station, one of the area's highlights and an easy destination.",
+        "zh": "距站约1957米的观景点，入场收费，是该区域的代表性看点，适合安排进散步路线慢慢参观。"
+      },
+      "distance_m": 1957,
+      "walk_min": 25,
+      "hours": "Mo-Su 09:00-18:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/585398984",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 41.7946434,
+      "lon": 140.7539653,
+      "official_url_pending": "https://www.goryokaku-tower.co.jp/"
+    }
+  ],
+  "coverage": {
+    "poi_count": 19,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 140,
+    "floor_check": {
+      "medical": {
+        "candidates": 9,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 2,
+        "selected": 1
+      },
+      "convenience": {
+        "candidates": 19,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 4,
+        "selected": 1
+      },
+      "police": {
+        "candidates": 3,
+        "selected": 2
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
