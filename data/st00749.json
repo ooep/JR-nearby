@@ -1,0 +1,632 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00749",
+    "name": {
+      "ja": "稲穂",
+      "en": "Inaho",
+      "zh": "稲穂"
+    },
+    "line_group": [
+      "函館本線",
+      "室蘭本線"
+    ],
+    "pref": "北海道",
+    "lat": 43.12806,
+    "lon": 141.22307
+  },
+  "generated_at": "2026-12-22T22:05:02Z",
+  "pois": [
+    {
+      "id": "st00749-001",
+      "category": "convenience",
+      "name": {
+        "ja": "セブン-イレブン",
+        "en": "7-Eleven",
+        "zh": "7-11便利店"
+      },
+      "desc": {
+        "ja": "セブン-イレブンのコンビニエンスストア。駅から約368mの場所にあり。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 368 m from the station. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约368米的便利店，可购买便当、饮品、零食与日用品，旅途补给很方便，具体信息以现场为准。"
+      },
+      "distance_m": 368,
+      "walk_min": 5,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/961682857",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.1247522,
+      "lon": 141.2230264,
+      "official_url_pending": "https://www.sej.co.jp/"
+    },
+    {
+      "id": "st00749-002",
+      "category": "convenience",
+      "name": {
+        "ja": "ファミリーマート",
+        "en": "FamilyMart",
+        "zh": "全家便利店"
+      },
+      "desc": {
+        "ja": "ファミリーマートのコンビニエンスストア。駅から約387mの場所にあり、24時間営業。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 387 m from the station. open 24 hours. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约387米的便利店，全天24小时营业，可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 387,
+      "walk_min": 5,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/192237076",
+      "tel": "+81 11 686 1050",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.1258615,
+      "lon": 141.2267688,
+      "official_url_pending": "https://www.family.co.jp/"
+    },
+    {
+      "id": "st00749-003",
+      "category": "bank_atm",
+      "name": {
+        "ja": "ゆうちょ銀行",
+        "en": "Japan Post Bank",
+        "zh": "邮储银行"
+      },
+      "desc": {
+        "ja": "ゆうちょ銀行のATM。駅から約392mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 392 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约392米的银行网点，00:05-23:55（JST），可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 392,
+      "walk_min": 5,
+      "hours": "00:05-23:55 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/10606091975",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.1258729,
+      "lon": 141.226856,
+      "official_url_pending": "https://www.jp-bank.japanpost.jp/"
+    },
+    {
+      "id": "st00749-004",
+      "category": "bank_atm",
+      "name": {
+        "ja": "E-net",
+        "en": "E-net",
+        "zh": "E-net"
+      },
+      "desc": {
+        "ja": "E-netのATM。駅から約940mにあり、預け入れ・引き出しやATMの利用に対応する。",
+        "en": "Bank about 940 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约940米的银行网点，全天24小时营业，可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 940,
+      "walk_min": 12,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/10606085687",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.1297272,
+      "lon": 141.211712,
+      "official_url_pending": "https://www.enetcom.co.jp/"
+    },
+    {
+      "id": "st00749-005",
+      "category": "medical",
+      "name": {
+        "ja": "ツルハドラッグ",
+        "en": "Tsuruha",
+        "zh": "Tsuruhadoragu"
+      },
+      "desc": {
+        "ja": "駅から約980mにある薬局。体調を崩した際の受診や薬の購入に対応する。受付は09:00-22:00（JST）。旅先でも頼れる医療施設。",
+        "en": "Pharmacy about 980 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约980米的药房，09:00-22:00（JST），旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 980,
+      "walk_min": 13,
+      "hours": "09:00-22:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/10047070791",
+      "tel": "+81 11 699 8268",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.1293613,
+      "lon": 141.2350103,
+      "official_url_pending": "https://www.tsuruha.co.jp/"
+    },
+    {
+      "id": "st00749-006",
+      "category": "food",
+      "name": {
+        "ja": "たいち",
+        "en": "taichi",
+        "zh": "Taichi"
+      },
+      "desc": {
+        "ja": "駅から約1916mにある飲食店。ramen料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業は21:30-06:30（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1916 m from the station. Serves ramen cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1916米的餐馆主营ramen，适合旅途中用餐，21:30-06:30（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1916,
+      "walk_min": 24,
+      "hours": "21:30-06:30 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/5075172121",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.118963,
+      "lon": 141.243123
+    },
+    {
+      "id": "st00749-007",
+      "category": "shopping",
+      "name": {
+        "ja": "コープさっぽろ",
+        "en": "Coop Sapporo",
+        "zh": "Ko-pusaporo"
+      },
+      "desc": {
+        "ja": "駅から約1209mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1209 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1209米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1209,
+      "walk_min": 16,
+      "hours": "Mo-Sa 10:00-22:00; Su 09:00-22:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/154421720",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.1333525,
+      "lon": 141.2100618,
+      "official_url_pending": "https://www.sapporo.coop/"
+    },
+    {
+      "id": "st00749-008",
+      "category": "post_office",
+      "name": {
+        "ja": "手稲曙通郵便局",
+        "en": "Teine akebonodori Post office",
+        "zh": "手稲曙通邮政局"
+      },
+      "desc": {
+        "ja": "駅から約1100mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 1100 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约1100米的邮局，Mo-Fr 09:00-17:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 1100,
+      "walk_min": 14,
+      "hours": "Mo-Fr 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/11497261571",
+      "tel": "+81 11 681 3906",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.1310212,
+      "lon": 141.2360082,
+      "official_url_pending": "https://www.post.japanpost.jp/"
+    },
+    {
+      "id": "st00749-009",
+      "category": "shopping",
+      "name": {
+        "ja": "ジェイ・アール生鮮市場",
+        "en": "JR Seisen Ichiba",
+        "zh": "ジェイ・アール生鮮市场"
+      },
+      "desc": {
+        "ja": "駅から約1707mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 1707 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1707米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 1707,
+      "walk_min": 22,
+      "hours": "10:00-19:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/5113931324",
+      "tel": "+81 11 695 3901",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.125073,
+      "lon": 141.2437,
+      "official_url_pending": "https://jr-seisen.jp/"
+    },
+    {
+      "id": "st00749-010",
+      "category": "food",
+      "name": {
+        "ja": "マクドナルド",
+        "en": "McDonald's",
+        "zh": "麦当劳"
+      },
+      "desc": {
+        "ja": "駅から約1140mにある飲食店。burger料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1140 m from the station. Serves burger cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1140米的餐馆主营burger，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1140,
+      "walk_min": 15,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/190274952",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.1381035,
+      "lon": 141.2202493,
+      "official_url_pending": "https://www.mcdonalds.co.jp/"
+    },
+    {
+      "id": "st00749-011",
+      "category": "park",
+      "name": {
+        "ja": "手稲ぎょうせい公園",
+        "en": "手稲giyousei公園",
+        "zh": "手稲giyousei公園"
+      },
+      "desc": {
+        "ja": "駅から約209mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 209 m from the station, with paths and benches for a rest.",
+        "zh": "距站约209米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 209,
+      "walk_min": 3,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/169228153",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.1272247,
+      "lon": 141.2207613
+    },
+    {
+      "id": "st00749-012",
+      "category": "food",
+      "name": {
+        "ja": "ラーメンさんぱち",
+        "en": "Sanpachi Ramen",
+        "zh": "Ra-mensanpachi"
+      },
+      "desc": {
+        "ja": "駅から約1565mにある飲食店。noodle;ramen料理を提供する食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1565 m from the station. Serves noodle and ramen cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约1565米的餐馆主营noodle and ramen，适合旅途中用餐，菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 1565,
+      "walk_min": 20,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6282179435",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.1386811,
+      "lon": 141.2104229
+    },
+    {
+      "id": "st00749-013",
+      "category": "public_service",
+      "name": {
+        "ja": "曙図書館",
+        "en": "Akebono Library",
+        "zh": "曙图书馆"
+      },
+      "desc": {
+        "ja": "駅から約1384mにある図書館。手続きや調べ物、休憩に利用できる公共の施設。詳細は現地の案内を参照。",
+        "en": "Library about 1384 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约1384米的图书馆，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 1384,
+      "walk_min": 18,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/169314311",
+      "tel": "+81-11-685-4946",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.1264987,
+      "lon": 141.2399878,
+      "official_url_pending": "https://www.city.sapporo.jp/toshokan/sisetu/akebono/akebono.html"
+    },
+    {
+      "id": "st00749-014",
+      "category": "shopping",
+      "name": {
+        "ja": "パストラル星置",
+        "en": "Pastoral Hoshioki",
+        "zh": "パストラル星置"
+      },
+      "desc": {
+        "ja": "駅から約1416mにある商業施設。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Shopping mall about 1416 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1416米的商业设施，可购物用餐，也适合挑选纪念品，商品与价格以店内为准。"
+      },
+      "distance_m": 1416,
+      "walk_min": 18,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/1091301395",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.1389169,
+      "lon": 141.2139565
+    },
+    {
+      "id": "st00749-015",
+      "category": "public_service",
+      "name": {
+        "ja": "星置地区センター図書室",
+        "en": "星置地区senta-図書室",
+        "zh": "星置地区センター图书室"
+      },
+      "desc": {
+        "ja": "駅から約1543mにある図書館。手続きや調べ物、休憩に利用できる公共の施設。詳細は現地の案内を参照。",
+        "en": "Library about 1543 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约1543米的图书馆，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 1543,
+      "walk_min": 20,
+      "hours": "Tu-Sa 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/10047151358",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.1382893,
+      "lon": 141.2102292,
+      "official_url_pending": "https://www.city.sapporo.jp/toshokan/sisetu/hosioki-s.html"
+    },
+    {
+      "id": "st00749-016",
+      "category": "police",
+      "name": {
+        "ja": "札幌方面手稲警察署稲穂交番",
+        "en": "札幌方面手稲稲穂交番 Police Station",
+        "zh": "札幌方面手稲警察署稲穂交番"
+      },
+      "desc": {
+        "ja": "駅から約830mにある交番。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 830 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约830米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往，具体信息以现场为准。"
+      },
+      "distance_m": 830,
+      "walk_min": 11,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/169209197",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.1285224,
+      "lon": 141.2128584
+    },
+    {
+      "id": "st00749-017",
+      "category": "park",
+      "name": {
+        "ja": "いなほりす公園",
+        "en": "inahorisu公園",
+        "zh": "Inahorisu公園"
+      },
+      "desc": {
+        "ja": "駅から約455mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 455 m from the station, with paths and benches for a rest.",
+        "zh": "距站约455米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 455,
+      "walk_min": 6,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/169228370",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.1303033,
+      "lon": 141.218377
+    },
+    {
+      "id": "st00749-018",
+      "category": "cafe",
+      "name": {
+        "ja": "コメダ珈琲店",
+        "en": "Komeda's Coffee",
+        "zh": "コメダ珈琲店"
+      },
+      "desc": {
+        "ja": "駅から約1604mにあるカフェ。コーヒーや軽食を楽しめ、散策の合間の休憩に向いている。07:00-23:00（JST）。",
+        "en": "Cafe about 1604 m from the station for coffee and light meals between sightseeing.",
+        "zh": "距站约1604米的咖啡馆，供应咖啡与简餐，适合歇脚小憩，也可以在此稍作休整，具体信息以现场为准。"
+      },
+      "distance_m": 1604,
+      "walk_min": 21,
+      "hours": "07:00-23:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/10046259088",
+      "tel": "+81 11 691 6007",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.1252242,
+      "lon": 141.2424457,
+      "official_url_pending": "https://www.komeda.co.jp/"
+    },
+    {
+      "id": "st00749-019",
+      "category": "medical",
+      "name": {
+        "ja": "手稲渓仁会病院",
+        "en": "Teine Keijinkai Hospital",
+        "zh": "手稲溪仁会病院"
+      },
+      "desc": {
+        "ja": "駅から約1756mにある病院。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Hospital about 1756 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1756米的医院，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1756,
+      "walk_min": 22,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/10046226891",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.1221097,
+      "lon": 141.2431078,
+      "official_url_pending": "https://www.keijinkai.com/teine/"
+    },
+    {
+      "id": "st00749-020",
+      "category": "post_office",
+      "name": {
+        "ja": "手稲前田郵便局",
+        "en": "Teine Maeda Post Office",
+        "zh": "手稲前田邮政局"
+      },
+      "desc": {
+        "ja": "駅から約1765mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00; PH off（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 1765 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约1765米的邮局，Mo-Fr 09:00-17:00, PH off（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 1765,
+      "walk_min": 23,
+      "hours": "Mo-Fr 09:00-17:00; PH off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/10046758696",
+      "tel": "+81 11 681 0091",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.1360072,
+      "lon": 141.2418996,
+      "official_url_pending": "https://www.post.japanpost.jp/"
+    }
+  ],
+  "coverage": {
+    "poi_count": 20,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 149,
+    "floor_check": {
+      "medical": {
+        "candidates": 10,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 6,
+        "selected": 2
+      },
+      "convenience": {
+        "candidates": 17,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 3,
+        "selected": 2
+      },
+      "police": {
+        "candidates": 3,
+        "selected": 1
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}

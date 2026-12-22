@@ -1,0 +1,636 @@
+{
+  "schema": "station.v1",
+  "station": {
+    "id": "st00755",
+    "name": {
+      "ja": "琴似",
+      "en": "Kotoni",
+      "zh": "琴似"
+    },
+    "line_group": [
+      "札幌市営地下鉄東西線"
+    ],
+    "pref": "北海道",
+    "lat": 43.07547,
+    "lon": 141.30446
+  },
+  "generated_at": "2026-12-22T22:05:03Z",
+  "pois": [
+    {
+      "id": "st00755-001",
+      "category": "park",
+      "name": {
+        "ja": "二十四軒さいわい公園",
+        "en": "Nijyuyonken saiwai park",
+        "zh": "二十四軒saiwai公園"
+      },
+      "desc": {
+        "ja": "駅から約522mにある公園・緑地。ベンチや遊歩道があり、散策や休憩に利用できる。",
+        "en": "Park or green space about 522 m from the station, with paths and benches for a rest.",
+        "zh": "距站约522米的公园绿地，设有步道与长椅，适合散步休息，也可以在此放松身心，具体信息以现场为准。"
+      },
+      "distance_m": 522,
+      "walk_min": 7,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/167921760",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.0709502,
+      "lon": 141.3061874,
+      "official_url_pending": "https://www2.wagmap.jp/sapporo_koen/Portal"
+    },
+    {
+      "id": "st00755-002",
+      "category": "food",
+      "name": {
+        "ja": "ケンタッキーフライドチキン",
+        "en": "KFC",
+        "zh": "肯德基"
+      },
+      "desc": {
+        "ja": "駅から約113mにある飲食店。chicken料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業は10:00-22:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 113 m from the station. Serves chicken cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约113米的餐馆主营chicken，适合旅途中用餐，10:00-22:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 113,
+      "walk_min": 2,
+      "hours": "10:00-22:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/9938574657",
+      "tel": "+81 11 644 2729",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.0759052,
+      "lon": 141.3032072,
+      "official_url_pending": "https://www.kfc.co.jp/"
+    },
+    {
+      "id": "st00755-003",
+      "category": "convenience",
+      "name": {
+        "ja": "ローソン",
+        "en": "Lawson",
+        "zh": "罗森"
+      },
+      "desc": {
+        "ja": "ローソンのコンビニエンスストア。駅から約130mの場所にあり、24時間営業。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 130 m from the station. open 24 hours. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约130米的便利店，全天24小时营业，可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 130,
+      "walk_min": 2,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/9938315086",
+      "tel": "+81 11 614 8713",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.0745821,
+      "lon": 141.3055088,
+      "official_url_pending": "https://www.lawson.co.jp/"
+    },
+    {
+      "id": "st00755-004",
+      "category": "convenience",
+      "name": {
+        "ja": "ファミリーマート",
+        "en": "FamilyMart",
+        "zh": "全家便利店"
+      },
+      "desc": {
+        "ja": "ファミリーマートのコンビニエンスストア。駅から約152mの場所にあり、24時間営業。弁当や飲み物、日用品の調達に便利。",
+        "en": "Convenience store about 152 m from the station. open 24 hours. Stocks meals, drinks and daily necessities.",
+        "zh": "距站约152米的便利店，全天24小时营业，可购买便当、饮品、零食与日用品，旅途补给很方便。"
+      },
+      "distance_m": 152,
+      "walk_min": 2,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/9936400213",
+      "tel": "+81 11 633 9526",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.0768266,
+      "lon": 141.304215,
+      "official_url_pending": "https://www.family.co.jp/"
+    },
+    {
+      "id": "st00755-005",
+      "category": "post_office",
+      "name": {
+        "ja": "琴似二条郵便局",
+        "en": "Kotoni nijo Post Office",
+        "zh": "琴似二条邮政局"
+      },
+      "desc": {
+        "ja": "駅から約183mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00; PH off（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 183 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约183米的邮局，Mo-Fr 09:00-17:00, PH off（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 183,
+      "walk_min": 3,
+      "hours": "Mo-Fr 09:00-17:00; PH off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/4641776489",
+      "tel": "+81 11 621 9872",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.0759864,
+      "lon": 141.3023202,
+      "official_url_pending": "https://www.post.japanpost.jp/"
+    },
+    {
+      "id": "st00755-006",
+      "category": "bank_atm",
+      "name": {
+        "ja": "空知信用金庫",
+        "en": "Sorachi Shinkin Bank",
+        "zh": "空知信用金庫"
+      },
+      "desc": {
+        "ja": "空知信用金庫の支店。駅から約213mにあり、預け入れ・引き出しやATMの利用に対応する。窓口はMo-Fr 09:00-15:00; PH off（JST）。",
+        "en": "Bank about 213 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约213米的银行网点，Mo-Fr 09:00-15:00, PH off（JST），可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 213,
+      "walk_min": 3,
+      "hours": "Mo-Fr 09:00-15:00; PH off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/9892560893",
+      "tel": "+81 11 644 4422",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.0773756,
+      "lon": 141.3042314
+    },
+    {
+      "id": "st00755-007",
+      "category": "shrine_temple",
+      "name": {
+        "ja": "円静寺",
+        "en": "Enjo temple",
+        "zh": "円静寺"
+      },
+      "desc": {
+        "ja": "駅から約465mにある寺院。街なかにありながら落ち着いた雰囲気で、参拝や散策に立ち寄れる。",
+        "en": "Buddhist temple about 465 m from the station, a quiet stop for prayer or a stroll amid the town.",
+        "zh": "距站约465米的寺院，闹市中保有清静，可参拜或顺路游览，感受当地的信仰与文化，具体信息以现场为准。"
+      },
+      "distance_m": 465,
+      "walk_min": 6,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/9922605856",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.0770322,
+      "lon": 141.3097753,
+      "official_url_pending": "https://onishi.or.jp/otera/3-24/"
+    },
+    {
+      "id": "st00755-008",
+      "category": "public_service",
+      "name": {
+        "ja": "札幌市西区八軒まちづくりセンター",
+        "en": "札幌市西区八軒machizukurisenta-",
+        "zh": "札幌市西区八軒machizukurisenta-"
+      },
+      "desc": {
+        "ja": "駅から約843mにあるコミュニティ施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Community centre about 843 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约843米的社区设施，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 843,
+      "walk_min": 11,
+      "hours": "Mo-Fr 08:45-17:15; PH off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/9895296470",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.0821393,
+      "lon": 141.3094011,
+      "official_url_pending": "https://www.city.sapporo.jp/nishi/hachiken/index.html"
+    },
+    {
+      "id": "st00755-009",
+      "category": "food",
+      "name": {
+        "ja": "モスバーガー",
+        "en": "MOS Burger",
+        "zh": "摩斯汉堡"
+      },
+      "desc": {
+        "ja": "駅から約176mにある飲食店。burger料理を提供する食事ができ、旅の合間の休憩にも使いやすい。営業は07:00-22:00（JST）。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 176 m from the station. Serves burger cuisine. Handy for a meal between sightseeing.",
+        "zh": "距站约176米的餐馆主营burger，适合旅途中用餐，07:00-22:00（JST），菜单与价格以店内展示内容为准。"
+      },
+      "distance_m": 176,
+      "walk_min": 3,
+      "hours": "07:00-22:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/9892553612",
+      "tel": "+81 11 640 6060",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.0769949,
+      "lon": 141.3038998,
+      "official_url_pending": "https://www.mos.jp/"
+    },
+    {
+      "id": "st00755-010",
+      "category": "cafe",
+      "name": {
+        "ja": "サッポロ珈琲館",
+        "en": "saporo珈琲館",
+        "zh": "サッポロ珈琲馆"
+      },
+      "desc": {
+        "ja": "駅から約377mにあるカフェ。コーヒーや軽食を楽しめ、散策の合間の休憩に向いている。09:00-20:00（JST）。",
+        "en": "Cafe about 377 m from the station for coffee and light meals between sightseeing.",
+        "zh": "距站约377米的咖啡馆，供应咖啡与简餐，适合歇脚小憩，也可以在此稍作休整，具体信息以现场为准。"
+      },
+      "distance_m": 377,
+      "walk_min": 5,
+      "hours": "09:00-20:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/9936400212",
+      "tel": "+81 11 644 3139",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.0787165,
+      "lon": 141.3058102,
+      "official_url_pending": "https://sapporocoffeekan.co.jp/"
+    },
+    {
+      "id": "st00755-011",
+      "category": "police",
+      "name": {
+        "ja": "札幌方面西警察署 二十四軒交番",
+        "en": "Sapporo Area Nishi Police Station, Niujuyonken Police Box",
+        "zh": "札幌方面西警察署 二十四軒交番"
+      },
+      "desc": {
+        "ja": "駅から約687mにある交番。道案内や落とし物の相談、緊急時の駆け込みに対応する窓口。",
+        "en": "Police facility about 687 m from the station, for directions, lost property and emergencies.",
+        "zh": "距站约687米的警务点，可问路、咨询失物招领与紧急求助，遇到困难时可随时前往，具体信息以现场为准。"
+      },
+      "distance_m": 687,
+      "walk_min": 9,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6648365177",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.073533,
+      "lon": 141.3124974,
+      "official_url_pending": "http://www.nishi-syo.police.pref.hokkaido.lg.jp/"
+    },
+    {
+      "id": "st00755-012",
+      "category": "shopping",
+      "name": {
+        "ja": "CiiNA CiiNA 琴似",
+        "en": "CiiNA CiiNA 琴似",
+        "zh": "CiiNA CiiNA 琴似"
+      },
+      "desc": {
+        "ja": "駅から約596mにある商業施設。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Shopping mall about 596 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约596米的商业设施，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 596,
+      "walk_min": 8,
+      "hours": "Mo-Su 10:00-20:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/167926563",
+      "tel": "+81 11 676 5808",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.0807085,
+      "lon": 141.3060152,
+      "official_url_pending": "https://ciina-ciina.com/kotoni/"
+    },
+    {
+      "id": "st00755-013",
+      "category": "post_office",
+      "name": {
+        "ja": "札幌八軒一条郵便局",
+        "en": "Sapporo Hachiken ichi jo Post Office",
+        "zh": "札幌八軒一条邮政局"
+      },
+      "desc": {
+        "ja": "駅から約775mにある郵便局。郵便物や荷物の発送、貯金の取り扱いに対応する。Mo-Fr 09:00-17:00（JST）。旅先からの郵便発送にも利用できる。",
+        "en": "Post office about 775 m from the station, handling mail, parcels and banking.",
+        "zh": "距站约775米的邮局，Mo-Fr 09:00-17:00（JST），可办理邮件、包裹寄送与储蓄业务，也可购买邮票与明信片。"
+      },
+      "distance_m": 775,
+      "walk_min": 10,
+      "hours": "Mo-Fr 09:00-17:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/9895296466",
+      "tel": "+81 011 622 6080",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.0816227,
+      "lon": 141.3089316,
+      "official_url_pending": "https://www.post.japanpost.jp/"
+    },
+    {
+      "id": "st00755-014",
+      "category": "public_service",
+      "name": {
+        "ja": "西区民センター",
+        "en": "西区民senta-",
+        "zh": "西区民センター"
+      },
+      "desc": {
+        "ja": "駅から約402mにあるコミュニティ施設。手続きや調べ物、休憩に利用できる公共の施設。",
+        "en": "Community centre about 402 m from the station, a public facility for procedures, reading or a rest.",
+        "zh": "距站约402米的社区设施，可办理事务、查阅资料或短暂休息，开放时间以现场公示为准。"
+      },
+      "distance_m": 402,
+      "walk_min": 6,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/167925826",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.0742096,
+      "lon": 141.2998175,
+      "official_url_pending": "https://www.city.sapporo.jp/nishi/shisetsu/kumin_center.html"
+    },
+    {
+      "id": "st00755-015",
+      "category": "medical",
+      "name": {
+        "ja": "宮の森記念病院",
+        "en": "Miyanomori Memorial Hospital",
+        "zh": "宮no森記念病院"
+      },
+      "desc": {
+        "ja": "駅から約1477mにある病院。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Hospital about 1477 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1477米的医院，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1477,
+      "walk_min": 19,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/6363714320",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.0622405,
+      "lon": 141.3028886,
+      "official_url_pending": "https://www.miyanomori.or.jp/"
+    },
+    {
+      "id": "st00755-016",
+      "category": "bank_atm",
+      "name": {
+        "ja": "北洋銀行",
+        "en": "North Pacific Bank",
+        "zh": "北洋银行"
+      },
+      "desc": {
+        "ja": "北洋銀行の支店。駅から約154mにあり、預け入れ・引き出しやATMの利用に対応する。窓口はMo-Fr 09:00-15:00; PH off（JST）。",
+        "en": "Bank about 154 m from the station, with deposit/withdrawal and ATM services.",
+        "zh": "距站约154米的银行网点，Mo-Fr 09:00-15:00, PH off（JST），可办理存款、取款与ATM业务，方便旅途中管理资金。"
+      },
+      "distance_m": 154,
+      "walk_min": 2,
+      "hours": "Mo-Fr 09:00-15:00; PH off (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/9989429572",
+      "tel": "+81 11 631 5126",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.0760934,
+      "lon": 141.3027605,
+      "official_url_pending": "https://www.hokuyobank.co.jp/"
+    },
+    {
+      "id": "st00755-017",
+      "category": "shopping",
+      "name": {
+        "ja": "イオン札幌西町ショッピングセンター",
+        "en": "ÆON SAPPORO-NISHIMACHI SHOPPING CENTER",
+        "zh": "イオン札幌西町ショッピングセンター"
+      },
+      "desc": {
+        "ja": "駅から約1302mにある商業施設。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Shopping mall about 1302 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约1302米的商业设施，可购物用餐，也适合挑选纪念品，商品与价格以店内为准。"
+      },
+      "distance_m": 1302,
+      "walk_min": 17,
+      "hours": "Mo-Su 08:00-23:00 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/way/167924986",
+      "tel": null,
+      "tel_source": "unknown",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.0781879,
+      "lon": 141.2888722,
+      "official_url_pending": "https://www.aeon-hokkaido.jp/aeon/shop/nishimachi/"
+    },
+    {
+      "id": "st00755-018",
+      "category": "food",
+      "name": {
+        "ja": "札幌市中央卸売市場",
+        "en": "Sapporo Central Wholesale Market",
+        "zh": "札幌市中央卸売市场"
+      },
+      "desc": {
+        "ja": "駅から約1354mにある飲食店。食事ができ、旅の合間の休憩にも使いやすい。メニューや予算は店頭で確認を。",
+        "en": "Restaurant about 1354 m from the station. Handy for a meal between sightseeing.",
+        "zh": "距站约1354米的餐馆适合旅途中用餐，菜单与价格以店内展示内容为准，具体信息以现场为准。"
+      },
+      "distance_m": 1354,
+      "walk_min": 17,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/way/167322332",
+      "tel": "+81 116113111",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.0738873,
+      "lon": 141.3209911,
+      "official_url_pending": "https://www.sapporo-market.gr.jp/"
+    },
+    {
+      "id": "st00755-019",
+      "category": "medical",
+      "name": {
+        "ja": "静和記念病院",
+        "en": "Seiwa Memorial Hospital",
+        "zh": "静和纪念病院"
+      },
+      "desc": {
+        "ja": "駅から約1603mにある病院。体調を崩した際の受診や薬の購入に対応する。旅先でも頼れる医療施設。",
+        "en": "Hospital about 1603 m from the station, for illness or prescriptions while traveling.",
+        "zh": "距站约1603米的医院，旅途中身体不适时可就近就诊或购买药品，建议提前确认开诊时间。"
+      },
+      "distance_m": 1603,
+      "walk_min": 21,
+      "hours": null,
+      "hours_source": "unknown",
+      "url": "https://www.openstreetmap.org/node/9894278420",
+      "tel": "+81 11 611 1111",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.0813731,
+      "lon": 141.3224701,
+      "official_url_pending": "http://seiwa-mh.jp/new/"
+    },
+    {
+      "id": "st00755-020",
+      "category": "shopping",
+      "name": {
+        "ja": "マックスバリュ",
+        "en": "MaxValu",
+        "zh": "Makusubariyu"
+      },
+      "desc": {
+        "ja": "駅から約177mにあるスーパーマーケット。買い物や食事に立ち寄れ、土産選びにも使える。営業時間や品ぞろえは店頭で確認を。",
+        "en": "Supermarket about 177 m from the station for shopping, meals and souvenirs.",
+        "zh": "距站约177米的超市，可购物用餐，也适合挑选纪念品，商品与价格以店内为准，具体信息以现场为准。"
+      },
+      "distance_m": 177,
+      "walk_min": 3,
+      "hours": "24時間営業 24/7 (JST)",
+      "hours_source": "osm",
+      "url": "https://www.openstreetmap.org/node/1792618445",
+      "tel": "+81 11 641 3961",
+      "tel_source": "osm",
+      "price_level": null,
+      "source": [
+        "osm"
+      ],
+      "verified_at": "2026-11-04",
+      "lat": 43.0769272,
+      "lon": 141.3035946,
+      "official_url_pending": "https://www.aeon-hokkaido.jp/"
+    }
+  ],
+  "coverage": {
+    "poi_count": 20,
+    "radius_m": 2000,
+    "confidence": "high",
+    "gaps": [
+      "2公里圈内未检索到观光案内所候选"
+    ],
+    "fetch_truncated": false,
+    "selected_cap": 20,
+    "candidate_count": 365,
+    "floor_check": {
+      "medical": {
+        "candidates": 50,
+        "selected": 2
+      },
+      "bank_atm": {
+        "candidates": 45,
+        "selected": 2
+      },
+      "convenience": {
+        "candidates": 46,
+        "selected": 2
+      },
+      "post_office": {
+        "candidates": 13,
+        "selected": 2
+      },
+      "police": {
+        "candidates": 6,
+        "selected": 1
+      },
+      "tourist_info": {
+        "candidates": 0,
+        "selected": 0
+      }
+    }
+  }
+}
